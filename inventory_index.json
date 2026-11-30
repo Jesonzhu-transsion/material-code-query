@@ -9,7 +9,7 @@
       "Good": 2
     },
     "Nigeria-MWH": {
-      "Good": 9
+      "Good": 2
     },
     "Carlcare-Warri": {
       "Good": 3
@@ -24,9 +24,6 @@
       "Good": 1
     },
     "L4 Device Repair": {
-      "Good": 1
-    },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
       "Good": 1
     },
     "ASC-M-Midas Touch Lagos": {
@@ -66,7 +63,7 @@
       "Good": 1
     },
     "Carlcare-Abuja": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Bluegate Bamboo Mushin-TypeB": {
       "Good": 1
@@ -244,7 +241,7 @@
       "Good": 4
     },
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 3
     },
     "ASC-M-Matga Service": {
       "Good": 6
@@ -253,7 +250,7 @@
       "Good": 7
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
-      "Good": 7
+      "Good": 12
     },
     "ASC-M-Jenzabar Limited": {
       "Good": 4
@@ -265,7 +262,7 @@
       "Good": 2
     },
     "Carlcare-Kano": {
-      "Good": 34
+      "Good": 33
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 5
@@ -353,7 +350,7 @@
       "Good": 1
     },
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 3
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 3
@@ -600,7 +597,7 @@
       "Good": 2
     },
     "Nigeria-MWH": {
-      "Good": 6
+      "Good": 2
     },
     "ASC-M-Matga Service": {
       "Good": 6
@@ -760,7 +757,7 @@
       "Good": 2
     },
     "ASC-M-Zedglobal Services": {
-      "Good": 4
+      "Good": 3
     },
     "ASC-M-Midas touch Jos": {
       "Good": 1
@@ -806,7 +803,7 @@
       "Good": 2
     },
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Matga Service": {
       "Good": 4
@@ -1210,7 +1207,7 @@
       "Good": 1
     },
     "ASC-M-Device Hub Limited": {
-      "Good": 22
+      "Good": 21
     },
     "ASC-M-Greenfield Gadgets Solution Orlu": {
       "Good": 2
@@ -1323,7 +1320,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 1
+      "Good": 4
     },
     "Carlcare-Port-harcourt": {
       "Good": 1
@@ -1540,7 +1537,7 @@
     "_material_group": "17201",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 64
+      "Good": 63
     },
     "ASC-M-Great Mind Telecom Service": {
       "Good": 1
@@ -1772,7 +1769,7 @@
     "_material_group": "250",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Matga Service": {
       "Good": 2
@@ -2456,7 +2453,7 @@
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Benin-MWH": {
       "Good": 0
@@ -3018,7 +3015,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -3284,7 +3281,7 @@
       "Good": 4
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 4
     },
     "Carlcare-Port-harcourt": {
       "Good": 2
@@ -3382,7 +3379,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 18
+      "Good": 17
     },
     "Carlcare-Warri": {
       "Good": 3
@@ -3418,7 +3415,7 @@
       "Good": 1
     },
     "Carlcare-Abuja": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-MIDAS TOUCH KANO": {
       "Good": 2
@@ -3725,7 +3722,7 @@
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 16
+      "Good": 15
     },
     "Carlcare-Kano": {
       "Good": 5
@@ -3787,7 +3784,7 @@
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -4295,7 +4292,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 10
     },
     "Carlcare-Abuja": {
       "Good": 1
@@ -4608,7 +4605,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 2
     },
     "L4 PCBA Repair": {
       "Good": 1
@@ -4803,7 +4800,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 5
     }
   },
   "38103475": {
@@ -5060,7 +5057,7 @@
     "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 7
+      "Good": 6
     },
     "Benin-MWH": {
       "Good": 5
@@ -5271,9 +5268,6 @@
       "Good": 1
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
-      "Good": 1
-    },
-    "ASC-M-Breva Enterprises Limited Lagos": {
       "Good": 1
     }
   },
@@ -5621,7 +5615,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 3
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 1
@@ -7124,7 +7118,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 3
     },
     "Carlcare-Abuja": {
       "Good": 1
@@ -7374,7 +7368,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Kraaft Technology & services": {
       "Good": 1
@@ -7936,7 +7930,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     }
   },
   "38106203": {
@@ -8087,6 +8081,9 @@
     "Carlcare-CV(Computer Village)": {
       "Good": 4
     },
+    "ASC-M-Zikniks Enterprises Limited": {
+      "Good": 1
+    },
     "Carlcare-Benin": {
       "Good": 4
     },
@@ -8161,7 +8158,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Warri": {
       "Good": 3
@@ -8672,7 +8669,7 @@
       "Good": 23
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 2
     }
   },
   "21102500": {
@@ -8933,7 +8930,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     }
   },
   "38104235": {
@@ -9223,7 +9220,7 @@
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 0
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 1
@@ -10218,7 +10215,7 @@
     "_material_group": "174",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 1
@@ -11593,9 +11590,6 @@
     "ASC-M-Innive Technologies (Itel Homes)": {
       "Good": 1
     },
-    "ASRP-SmartPhone Global": {
-      "Good": 1
-    },
     "ASC-M-Tonijam Nig.Ltd": {
       "Good": 2
     },
@@ -11837,7 +11831,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 12
+      "Good": 8
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
@@ -11998,7 +11992,7 @@
       "Good": 0
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 5
+      "Good": 6
     },
     "ASC-M-Gifted hands Tech": {
       "Good": 1
@@ -12270,7 +12264,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 3
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -12443,7 +12437,7 @@
     "_material_group": "146",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 6
+      "Good": 5
     },
     "L4 PCBA Repair": {
       "Good": 12
@@ -13040,9 +13034,6 @@
     },
     "ASC-M-Gifted hands Tech": {
       "Good": 1
-    },
-    "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 0
     }
   },
   "21302973": {
@@ -13255,7 +13246,7 @@
       "Good": 2
     },
     "L4 PCBA Repair": {
-      "Good": 4
+      "Good": 8
     }
   },
   "23201436": {
@@ -13987,7 +13978,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Benin-MWH": {
       "Good": 10
@@ -15002,7 +14993,7 @@
       "Good": 48
     },
     "Carlcare-Onitsha": {
-      "Good": 3
+      "Good": 2
     },
     "ASRP-T.Comm Surulere": {
       "Good": 1
@@ -15033,9 +15024,6 @@
     },
     "ASC-M-Haslida Concept": {
       "Good": 5
-    },
-    "ASRP-Harizonal & Sons Communication": {
-      "Good": 1
     },
     "ASC-Ets Technology World": {
       "Good": 1
@@ -15084,7 +15072,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Onitsha": {
       "Good": 11
@@ -15828,7 +15816,7 @@
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 51
+      "Good": 50
     }
   },
   "37600257": {
@@ -16816,9 +16804,6 @@
     },
     "Carlcare-Port-harcourt": {
       "Good": 9
-    },
-    "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 2
     }
   },
   "12204445": {
@@ -16903,7 +16888,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 15
+      "Good": 14
     },
     "Carlcare-Onitsha": {
       "Good": 4
@@ -17575,6 +17560,9 @@
     },
     "ASRP-SmartPhone Global": {
       "Good": 1
+    },
+    "ASC-M-Monday Mega Enterprise": {
+      "Good": 1
     }
   },
   "17201447": {
@@ -17788,7 +17776,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 8
+      "Good": 7
     },
     "Benin-MWH": {
       "Good": 1
@@ -18143,7 +18131,7 @@
       "Good": 2
     },
     "L4 PCBA Repair": {
-      "Good": 2
+      "Good": 3
     }
   },
   "21302678": {
@@ -18232,7 +18220,7 @@
     "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 18
+      "Good": 14
     },
     "ASC-M-Matga Service": {
       "Good": 3
@@ -18838,7 +18826,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 2
@@ -19648,7 +19636,7 @@
     "_material_group": "174",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     }
   },
   "38102534": {
@@ -19807,7 +19795,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 18
+      "Good": 0
     },
     "ASC-M-Matga Service": {
       "Good": 3
@@ -19843,7 +19831,7 @@
       "Good": 1
     },
     "Carlcare-Kano": {
-      "Good": 5
+      "Good": 4
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 13
@@ -19929,9 +19917,6 @@
     "Carlcare-Port-harcourt": {
       "Good": 4
     },
-    "ASC-M-Matga Service Oye": {
-      "Good": 1
-    },
     "ASC-M-Breva Enterprises Limited Lagos": {
       "Good": 2
     },
@@ -20006,7 +19991,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 218
+      "Good": 211
     },
     "Carlcare-Warri": {
       "Good": 4
@@ -20929,7 +20914,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 3
     },
     "Carlcare-Port-harcourt": {
       "Good": 12
@@ -21035,6 +21020,9 @@
     },
     "L4 Device Repair": {
       "Good": 7
+    },
+    "ASC-M-Zikniks Enterprises Limited": {
+      "Good": 0
     },
     "ASC-M-Device Hub Limited": {
       "Good": 1
@@ -21403,7 +21391,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "Benin-MWH": {
       "Good": 3
@@ -21461,7 +21449,7 @@
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 0
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 1
@@ -21568,7 +21556,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Innive Technologies Ikotun": {
       "Good": 1
@@ -21651,7 +21639,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 84
+      "Good": 82
     },
     "Carlcare-Warri": {
       "Good": 8
@@ -21934,7 +21922,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 13
+      "Good": 12
     },
     "ASC-M-Great Mind Telecom Service": {
       "Good": 1
@@ -22254,7 +22242,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Onitsha": {
       "Good": 10
@@ -22834,7 +22822,7 @@
     "_material_group": "144",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 165
+      "Good": 164
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -25087,7 +25075,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 3
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -25186,7 +25174,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 1
@@ -26011,7 +25999,7 @@
       "Good": 2
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Innive Technologies Alaba": {
       "Good": 1
@@ -26169,7 +26157,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 2
     }
   },
   "37500065": {
@@ -26534,9 +26522,6 @@
     "ASC-M-Midas Touch Akure": {
       "Good": 1
     },
-    "Carlcare-Abuja": {
-      "Good": 0
-    },
     "ASC-M-Midas Touch Kaduna": {
       "Good": 3
     }
@@ -26657,7 +26642,7 @@
     "_material_group": "196",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Golden Eagle Technology Limited Festac": {
       "Good": 1
@@ -26775,7 +26760,7 @@
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Switrat Limited": {
       "Good": 1
@@ -27279,7 +27264,7 @@
     "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 111
+      "Good": 110
     },
     "ASC-M-Femtech Offa": {
       "Good": 1
@@ -27349,7 +27334,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "Benin-MWH": {
       "Good": 2
@@ -27585,7 +27570,7 @@
       "Good": 1
     },
     "ASC-M-Ifix Repair Hub": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 1
@@ -28131,13 +28116,13 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 705
+      "Good": 684
     },
     "ASC-M-Zikniks Enterprises Limited": {
       "Good": 2
     },
     "Carlcare-Ibadan": {
-      "Good": 1
+      "Good": 0
     }
   },
   "38104300": {
@@ -29046,7 +29031,7 @@
       "Good": 9
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 8
     },
     "Carlcare-Port-harcourt": {
       "Good": 2
@@ -29659,7 +29644,7 @@
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 100
+      "Good": 88
     }
   },
   "12003171": {
@@ -29803,7 +29788,7 @@
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 12
+      "Good": 10
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -30025,7 +30010,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-KONAMI": {
       "Good": 1
@@ -30112,6 +30097,9 @@
     },
     "ASC-M-Midas touch Jos": {
       "Good": 1
+    },
+    "ASRP-SmartPhone Global": {
+      "Good": 2
     }
   },
   "37200460": {
@@ -30505,7 +30493,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 36
+      "Good": 33
     },
     "Carlcare-Onitsha": {
       "Good": 2
@@ -30773,7 +30761,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 40
+      "Good": 36
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 3
@@ -31832,7 +31820,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Onitsha": {
       "Good": 8
@@ -31905,7 +31893,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 1
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -32073,7 +32061,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 7
+      "Good": 6
     },
     "ASC-M-Zikniks Enterprises Limited": {
       "Good": 2
@@ -32153,7 +32141,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 9
+      "Good": 8
     },
     "ASC-M-Matga Service": {
       "Good": 4
@@ -32268,7 +32256,7 @@
     "_material_group": "7100",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 0
     }
   },
   "19301105": {
@@ -32782,9 +32770,6 @@
     "Carlcare-Warri": {
       "Good": 4
     },
-    "ASC-M-Greenfield Gadgets Solution Aba": {
-      "Good": 1
-    },
     "Benin-MWH": {
       "Good": 1
     },
@@ -32831,9 +32816,6 @@
       "Good": 2
     },
     "ASC-M-Zedglobal Services": {
-      "Good": 1
-    },
-    "ASC-M-MMS Dot Global Ventures Limited": {
       "Good": 1
     },
     "ASC-M-Breva Enterprises Limited Ilorin": {
@@ -33115,7 +33097,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 13
+      "Good": 12
     },
     "ASC-M-TELEPHONE STORE": {
       "Good": 2
@@ -33128,7 +33110,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 313
+      "Good": 308
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -33159,9 +33141,6 @@
     },
     "ASC-M-Innive Technologies Ikotun": {
       "Good": 4
-    },
-    "ASRP-Snappy Fix": {
-      "Good": 6
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 2
@@ -33598,7 +33577,7 @@
     "_material_group": "170",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 0
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -33637,7 +33616,7 @@
       "Good": 4
     },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Delinks Matrix Ikorodu": {
       "Good": 2
@@ -33700,7 +33679,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Zedglobal Services": {
       "Good": 1
@@ -33963,7 +33942,7 @@
       "Good": 4
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     },
     "Carlcare-Abuja": {
       "Good": 1
@@ -34469,7 +34448,7 @@
       "Good": 1
     },
     "Carlcare-Onitsha": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Kano": {
       "Good": 8
@@ -34690,7 +34669,7 @@
       "Good": 1
     },
     "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 4
+      "Good": 3
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 2
@@ -35127,7 +35106,7 @@
     "_material_group": "100",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Kano": {
       "Good": 1
@@ -35521,7 +35500,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Benin-MWH": {
       "Good": 2
@@ -36837,7 +36816,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 8
+      "Good": 5
     },
     "ASC-M-Matga Service": {
       "Good": 2
@@ -37043,7 +37022,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 4
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 2
@@ -37144,7 +37123,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 28
+      "Good": 27
     }
   },
   "12104709": {
@@ -37174,7 +37153,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 15
+      "Good": 1
     },
     "Carlcare-Warri": {
       "Good": 4
@@ -37294,6 +37273,9 @@
     "ASRP-Mecca Media Ltd": {
       "Good": 1
     },
+    "ASRP-Kal care Service": {
+      "Good": 1
+    },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 2
     },
@@ -37397,7 +37379,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 7
+      "Good": 6
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -37484,6 +37466,19 @@
       "Good": 15
     },
     "Carlcare-Abuja": {
+      "Good": 1
+    }
+  },
+  "12110897": {
+    "_desc": "Homemade PCBA MB H897 K2 256G+12G V1.2",
+    "_model": "KJ6 256+12",
+    "_brand": "TECNO-SP",
+    "_material_group": "121",
+    "_material_grade": "A",
+    "Nigeria-MWH": {
+      "Good": 1
+    },
+    "ASC-M-Crescita Global Resources Ltd": {
       "Good": 1
     }
   },
@@ -37790,7 +37785,7 @@
     "_material_group": "156",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 6
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 3
@@ -37924,7 +37919,7 @@
       "Good": 9
     },
     "ASC-M-Device Hub Limited": {
-      "Good": 8
+      "Good": 7
     },
     "ASC-M-Sgv Ict Ltd": {
       "Good": 1
@@ -38676,7 +38671,7 @@
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 16
+      "Good": 15
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 1
@@ -39439,7 +39434,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 9
+      "Good": 8
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 2
@@ -39577,7 +39572,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 1
     }
   },
   "10317522": {
@@ -39643,7 +39638,7 @@
     "_material_group": "174",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 431
+      "Good": 427
     },
     "ASC-M-Matga Service": {
       "Good": 5
@@ -39653,6 +39648,9 @@
     },
     "Carlcare-Warri": {
       "Good": 8
+    },
+    "ASC-M-Greenfield Gadgets Solution Aba": {
+      "Good": 3
     },
     "Carlcare-Onitsha": {
       "Good": 32
@@ -39705,9 +39703,6 @@
     "ASC-M-Midas Touch Sokoto": {
       "Good": 21
     },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
-    },
     "ASC-M-Beecasual Ventures": {
       "Good": 5
     },
@@ -39726,9 +39721,6 @@
     "ASC-M-Delink Matrix Lakowe": {
       "Good": 4
     },
-    "ASC-M-Carosammy Concept Ltd": {
-      "Good": 1
-    },
     "ASC-Ets Technology World": {
       "Good": 1
     },
@@ -39739,9 +39731,6 @@
       "Good": 2
     },
     "ASC-M-Zedglobal Services": {
-      "Good": 1
-    },
-    "ASC-M-MMS Dot Global Ventures Limited": {
       "Good": 1
     },
     "ASC-M-Adehero Service": {
@@ -39760,13 +39749,13 @@
       "Good": 4
     },
     "Carlcare-Abuja": {
-      "Good": 14
+      "Good": 13
     },
     "ASC-M-Midas Touch Kaduna": {
       "Good": 10
     },
     "ASC-M-Bluegate Bamboo Mushin-TypeB": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-MIDAS TOUCH KANO": {
       "Good": 3
@@ -39775,7 +39764,7 @@
       "Good": 3
     },
     "ASRP-Kal care Service": {
-      "Good": 1
+      "Good": 3
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
       "Good": 1
@@ -39984,7 +39973,7 @@
       "Good": 6
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 5
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 3
@@ -40082,13 +40071,13 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Femtech Offa": {
       "Good": 2
     },
     "Carlcare-Ibadan": {
-      "Good": 6
+      "Good": 5
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 1
@@ -40276,7 +40265,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "Benin-MWH": {
       "Good": 1
@@ -40433,7 +40422,7 @@
       "Good": 12
     },
     "Carlcare-CV(Computer Village)": {
-      "Good": 31
+      "Good": 30
     },
     "ASC-M-Reedlim Global Enterprise Gombe": {
       "Good": 1
@@ -40716,7 +40705,7 @@
     "_material_group": "146",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     }
   },
   "12707064": {
@@ -40880,7 +40869,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
@@ -41001,7 +40990,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -41362,7 +41351,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 38
+      "Good": 36
     },
     "Carlcare-Warri": {
       "Good": 3
@@ -41541,7 +41530,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 40
+      "Good": 36
     },
     "Carlcare-Warri": {
       "Good": 5
@@ -41677,9 +41666,6 @@
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 3
-    },
-    "Carlcare-Port-harcourt": {
-      "Good": 1
     }
   },
   "37200435": {
@@ -41863,7 +41849,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 0
     }
   },
   "19401299": {
@@ -42618,9 +42604,6 @@
     "Carlcare-Abuja": {
       "Good": 12
     },
-    "NGSI03761-D'Care Concept Limited(Amukoko)": {
-      "Good": 1
-    },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
       "Good": 1
     },
@@ -42628,6 +42611,9 @@
       "Good": 4
     },
     "ASC-M-Innive Technologies (Itel Homes)": {
+      "Good": 1
+    },
+    "ASRP-SmartPhone Global": {
       "Good": 1
     }
   },
@@ -43382,7 +43368,7 @@
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 0
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 1
@@ -43728,7 +43714,7 @@
       "Good": 3
     },
     "Carlcare-Abuja": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Port-harcourt": {
       "Good": 6
@@ -44350,7 +44336,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 13
+      "Good": 12
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -44375,6 +44361,9 @@
     },
     "ASC-M-Midas Touch Kaduna": {
       "Good": 2
+    },
+    "ASRP-Kal care Service": {
+      "Good": 1
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 1
@@ -44640,7 +44629,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 2
     },
     "L4 Device Repair": {
       "Good": 3
@@ -44914,7 +44903,7 @@
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 3
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -45123,9 +45112,6 @@
     "ASC-M-Intaj Dynamic": {
       "Good": 1
     },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 6
-    },
     "ASC-M-Beecasual Ventures": {
       "Good": 5
     },
@@ -45134,9 +45120,6 @@
     },
     "Carlcare-Benin": {
       "Good": 14
-    },
-    "ASC-M-Carosammy Concept Ltd": {
-      "Good": 1
     },
     "ASC-M-MIDAS TOUCH KANO": {
       "Good": 1
@@ -45367,7 +45350,7 @@
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     }
   },
   "21002404": {
@@ -45496,7 +45479,7 @@
       "Good": 3
     },
     "Carlcare-Abuja": {
-      "Good": 3
+      "Good": 2
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 4
@@ -45739,7 +45722,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 4
     }
   },
   "21400138": {
@@ -46018,9 +46001,6 @@
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 2
-    },
-    "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 0
     }
   },
   "38101555": {
@@ -46623,7 +46603,7 @@
     "_material_group": "192",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1231
+      "Good": 1229
     },
     "ASC-M-Jenzabar Limited": {
       "Good": 1
@@ -46663,9 +46643,6 @@
     },
     "Carlcare-Abuja": {
       "Good": 2
-    },
-    "ASRP-Kal care Service": {
-      "Good": 0
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 10
@@ -47267,7 +47244,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 445
+      "Good": 444
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -47529,7 +47506,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Great Mind Telecom Service": {
       "Good": 1
@@ -47859,7 +47836,7 @@
       "Good": 16
     },
     "L4 PCBA Repair": {
-      "Good": 2
+      "Good": 4
     }
   },
   "23503579": {
@@ -47909,7 +47886,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Yisab Communication Nigeria": {
       "Good": 1
@@ -47927,7 +47904,7 @@
       "Good": 3
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     },
     "ASC-M-Midas Touch Kaduna": {
       "Good": 1
@@ -48837,7 +48814,7 @@
       "Good": 2
     },
     "L4 PCBA Repair": {
-      "Good": 12
+      "Good": 13
     }
   },
   "CRT10040": {
@@ -49849,6 +49826,9 @@
     },
     "L4 PCBA Repair": {
       "Good": 1
+    },
+    "ASC-M-Breva Enterprises Limited Lagos": {
+      "Good": 1
     }
   },
   "37600305": {
@@ -50242,7 +50222,7 @@
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Carosammy Concept Ltd": {
       "Good": 1
@@ -50255,7 +50235,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 0
     },
     "ASC-M-Kraaft Technology & services": {
       "Good": 2
@@ -50343,7 +50323,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 10353
+      "Good": 10349
     },
     "ASC-M-Matga Service": {
       "Good": 62
@@ -50355,7 +50335,7 @@
       "Good": 54
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
-      "Good": 16
+      "Good": 15
     },
     "ASRP-Vinchino Global Ventures": {
       "Good": 1
@@ -50367,7 +50347,7 @@
       "Good": 1
     },
     "ASC-M-Femtech Offa": {
-      "Good": 26
+      "Good": 24
     },
     "Carlcare-Kano": {
       "Good": 418
@@ -50414,6 +50394,9 @@
     "ASC-M-Greenfield Gadgets Solution Orlu": {
       "Good": 8
     },
+    "ASC-M-Carosammy Concept Ltd": {
+      "Good": 9
+    },
     "ASC-M-Delinks Matrix Ikorodu": {
       "Good": 1
     },
@@ -50447,9 +50430,6 @@
     "Carlcare-Abuja": {
       "Good": 150
     },
-    "NGSI03761-D'Care Concept Limited(Amukoko)": {
-      "Good": 1
-    },
     "ASC-M-MIDAS TOUCH KANO": {
       "Good": 3
     },
@@ -50466,13 +50446,16 @@
       "Good": 101
     },
     "Carlcare-Port-harcourt": {
-      "Good": 401
+      "Good": 395
     },
     "NGSI03752-IF-Tech Nigeria Limited(Shagamu)": {
       "Good": 9
     },
     "ASC-M-Matga Service Oye": {
       "Good": 17
+    },
+    "ASC-M-Breva Enterprises Limited Lagos": {
+      "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Uyo": {
       "Good": 16
@@ -50973,7 +50956,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 4
@@ -51269,7 +51252,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     }
   },
   "38102550": {
@@ -52507,7 +52490,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     }
   },
   "17201714": {
@@ -52904,7 +52887,7 @@
       "Good": 16
     },
     "L4 PCBA Repair": {
-      "Good": 2
+      "Good": 4
     }
   },
   "21205446": {
@@ -53505,7 +53488,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     }
   },
   "17201742": {
@@ -54104,7 +54087,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 4
     },
     "ASC-M-Crescita Global Resources Ltd": {
       "Good": 1
@@ -55410,13 +55393,10 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1161
+      "Good": 1159
     },
     "Carlcare-Warri": {
       "Good": 3
-    },
-    "ASC-M-Greenfield Gadgets Solution Aba": {
-      "Good": 1
     },
     "Carlcare-Onitsha": {
       "Good": 56
@@ -55617,6 +55597,9 @@
     },
     "ASC-Ets Technology World": {
       "Good": 1
+    },
+    "ASC-M-Zedglobal Services": {
+      "Good": 1
     }
   },
   "12201348": {
@@ -55766,7 +55749,7 @@
     "_material_group": "251",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 24
+      "Good": 23
     }
   },
   "23502269": {
@@ -56121,7 +56104,7 @@
     "_material_group": "174",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 2
     },
     "L4 PCBA Repair": {
       "Good": 2
@@ -56789,9 +56772,6 @@
     "Nigeria-MWH": {
       "Good": 17
     },
-    "ASC-M-Greenfield Gadgets Solution Aba": {
-      "Good": 1
-    },
     "ASC-M-Kraaft Technology & services": {
       "Good": 1
     },
@@ -57225,7 +57205,7 @@
       "Good": 14
     },
     "L4 PCBA Repair": {
-      "Good": 4
+      "Good": 6
     }
   },
   "38501195": {
@@ -57368,7 +57348,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Adehero Service": {
       "Good": 1
@@ -57827,7 +57807,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 0
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -58211,9 +58191,6 @@
     "Carlcare-CV(Computer Village)": {
       "Good": 8
     },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
-    },
     "ASC-M-Beecasual Ventures": {
       "Good": 2
     },
@@ -58233,7 +58210,7 @@
       "Good": 24
     },
     "Carlcare-Abuja": {
-      "Good": 5
+      "Good": 4
     },
     "ASC-M-Midas Touch Kaduna": {
       "Good": 3
@@ -59487,6 +59464,16 @@
       "Good": 54
     }
   },
+  "12110262": {
+    "_desc": "PCBA MB H894 B1 256G+8G V1.4",
+    "_model": "CK7n 256+8",
+    "_brand": "TECNO-SP",
+    "_material_group": "121",
+    "_material_grade": "A",
+    "Nigeria-MWH": {
+      "Good": 1
+    }
+  },
   "12204446": {
     "_desc": "PF Bat cov asm X6837 HORIZON GOLD",
     "_model": "X6837 256+8",
@@ -59598,7 +59585,7 @@
     "_material_group": "7337",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 32
+      "Good": 29
     }
   },
   "17601413": {
@@ -60084,7 +60071,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 1
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -60190,7 +60177,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 236
+      "Good": 234
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -60413,7 +60400,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 125
+      "Good": 120
     },
     "ASC-M-Matga Service": {
       "Good": 8
@@ -60491,7 +60478,7 @@
       "Good": 2
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 16
+      "Good": 15
     },
     "Carlcare-Port-harcourt": {
       "Good": 23
@@ -60820,7 +60807,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 2
     },
     "Benin-MWH": {
       "Good": 0
@@ -60932,7 +60919,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 463
+      "Good": 454
     },
     "Carlcare-Onitsha": {
       "Good": 2
@@ -61194,7 +61181,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Onitsha": {
       "Good": 2
@@ -61862,7 +61849,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 63
+      "Good": 51
     },
     "Carlcare-Warri": {
       "Good": 5
@@ -62145,7 +62132,7 @@
       "Good": 3
     },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
-      "Good": 3
+      "Good": 4
     }
   },
   "37301659": {
@@ -62165,7 +62152,7 @@
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-TELEPHONE STORE": {
       "Good": 1
@@ -62326,6 +62313,9 @@
       "Good": 727
     },
     "ASC-M-Great Mind Telecom Service": {
+      "Good": 1
+    },
+    "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 1
     },
     "ASRP-Vinchino Global Ventures": {
@@ -62662,6 +62652,9 @@
     "Nigeria-MWH": {
       "Good": 7
     },
+    "ASC-M-Zedglobal Services": {
+      "Good": 1
+    },
     "ASC-M-Innive Technologies Alaba": {
       "Good": 1
     }
@@ -62834,7 +62827,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 1
     }
   },
   "12109061": {
@@ -63147,7 +63140,7 @@
     "_material_group": "146",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Ibadan": {
       "Good": 1
@@ -63358,7 +63351,7 @@
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 88
+      "Good": 87
     },
     "Carlcare-Ibadan": {
       "Good": 2
@@ -63678,7 +63671,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 929
+      "Good": 926
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -64904,6 +64897,9 @@
     "_material_grade": "B",
     "Nigeria-MWH": {
       "Good": 2
+    },
+    "ASRP-Kal care Service": {
+      "Good": 1
     }
   },
   "CPM10017": {
@@ -65061,7 +65057,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 65
+      "Good": 63
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 3
@@ -65332,7 +65328,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 15
+      "Good": 2
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -65353,7 +65349,7 @@
       "Good": 14
     },
     "Carlcare-CV(Computer Village)": {
-      "Good": 12
+      "Good": 11
     },
     "ASC-M-Innive Technologies Ikotun": {
       "Good": 3
@@ -65378,9 +65374,6 @@
     },
     "ASC-M-Device Hub Limited": {
       "Good": 9
-    },
-    "ASC-M-Delink Matrix Lakowe": {
-      "Good": 1
     },
     "ASC-M-Carosammy Concept Ltd": {
       "Good": 1
@@ -65431,7 +65424,7 @@
       "Good": 1
     },
     "Carlcare-Port-harcourt": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-New Moon Unique Link": {
       "Good": 4
@@ -65924,7 +65917,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 4
@@ -65963,7 +65956,7 @@
       "Good": 4
     },
     "Carlcare-Abuja": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 2
@@ -66286,7 +66279,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -66320,9 +66313,6 @@
     },
     "Carlcare-Ibadan": {
       "Good": 3
-    },
-    "Carlcare-Abuja": {
-      "Good": 0
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
       "Good": 2
@@ -66598,9 +66588,6 @@
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 2
-    },
-    "ASC-M-Device Hub Limited": {
-      "Good": 1
     },
     "ASC-M-Delink Matrix Lakowe": {
       "Good": 2
@@ -68280,7 +68267,7 @@
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 4
@@ -68422,7 +68409,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Matga Service": {
       "Good": 2
@@ -68858,7 +68845,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 0
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -69746,7 +69733,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 8
+      "Good": 7
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -69970,7 +69957,7 @@
     "_material_group": "144",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 9
@@ -69989,9 +69976,6 @@
     },
     "L4 PCBA Repair": {
       "Good": 116
-    },
-    "Carlcare-Abuja": {
-      "Good": 1
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 1
@@ -71133,7 +71117,7 @@
     "_material_group": "174",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 2
@@ -71346,7 +71330,7 @@
     "_material_group": "170",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 18
+      "Good": 15
     },
     "ASC-M-Great Mind Telecom Service": {
       "Good": 1
@@ -71497,7 +71481,7 @@
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 4
     }
   },
   "12107161": {
@@ -72573,7 +72557,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 1
@@ -72676,7 +72660,7 @@
       "Good": 1
     },
     "Carlcare-Kano": {
-      "Good": 18
+      "Good": 17
     },
     "ASRP-T.Comm": {
       "Good": 2
@@ -73629,7 +73613,7 @@
       "Good": 1
     },
     "Carlcare-Ibadan": {
-      "Good": 9
+      "Good": 8
     },
     "Carlcare-Abuja": {
       "Good": 4
@@ -73648,7 +73632,7 @@
     "_material_group": "100",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -74185,7 +74169,7 @@
     "_material_group": "146",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 3
     }
   },
   "23505120": {
@@ -74515,7 +74499,7 @@
       "Good": 1
     },
     "ASC-M-Triple Sea Integrated Services Ltd": {
-      "Good": 2
+      "Good": 1
     }
   },
   "21303566": {
@@ -75422,7 +75406,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 215
+      "Good": 211
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 10
@@ -76035,7 +76019,7 @@
       "Good": 1
     },
     "Carlcare-Abuja": {
-      "Good": 2
+      "Good": 1
     },
     "ASRP-SmartPhone Global": {
       "Good": 1
@@ -76087,7 +76071,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 50
+      "Good": 48
     }
   },
   "17600747": {
@@ -76136,7 +76120,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Kraaft Technology & services": {
       "Good": 1
@@ -76475,9 +76459,6 @@
     "Carlcare-Ibadan": {
       "Good": 1
     },
-    "Carlcare-Abuja": {
-      "Good": 0
-    },
     "ASC-M-MIDAS TOUCH KANO": {
       "Good": 3
     },
@@ -76572,7 +76553,7 @@
       "Good": 4
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     },
     "ASC-M-Tonijam Nig.Ltd": {
       "Good": 1
@@ -76682,7 +76663,7 @@
       "Good": 2
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 5
+      "Good": 4
     }
   },
   "23307705": {
@@ -76948,7 +76929,7 @@
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     }
   },
   "21002647": {
@@ -77290,7 +77271,7 @@
       "Good": 2
     },
     "Carlcare-Abuja": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Midas Touch Kaduna": {
       "Good": 2
@@ -77845,9 +77826,6 @@
       "Good": 3
     },
     "Carlcare-Warri": {
-      "Good": 1
-    },
-    "ASC-M-Jenzabar Limited": {
       "Good": 1
     },
     "ASC-M-Kraaft Technology & services": {
@@ -79032,7 +79010,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 2
     },
     "Carlcare-Onitsha": {
       "Good": 2
@@ -79688,7 +79666,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 92
+      "Good": 90
     },
     "Carlcare-Ibadan": {
       "Good": 5
@@ -79814,7 +79792,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 3
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -79847,7 +79825,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 8
+      "Good": 10
     },
     "ASC-M-Darigo 03 Communication Ltd": {
       "Good": 1
@@ -79934,7 +79912,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 2
     }
   },
   "38102502": {
@@ -80010,7 +79988,7 @@
     "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 9
+      "Good": 8
     },
     "ASRP-Mosie Solid Hub": {
       "Good": 2
@@ -80113,7 +80091,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -80143,9 +80121,6 @@
       "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 1
-    },
-    "ASC-M-Matga Service Oye": {
       "Good": 1
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
@@ -80510,6 +80485,22 @@
       "Good": 2
     }
   },
+  "12109957": {
+    "_desc": "PCBA MB H6127 Al2 128G+8G V1.2",
+    "_model": "KI5q 128+8",
+    "_brand": "TECNO-SP",
+    "_material_group": "121",
+    "_material_grade": "A",
+    "Nigeria-MWH": {
+      "Good": 2
+    },
+    "Carlcare-Kano": {
+      "Good": 5
+    },
+    "Niger-MWH": {
+      "Good": 0
+    }
+  },
   "12703505": {
     "_desc": "121B PCBA MB SP559 B1 16GB+1GB V1.1 RP",
     "_model": "B1g 16+1",
@@ -80584,6 +80575,9 @@
       "Good": 1
     },
     "ASC-M-Bluegate Bamboo Mushin-TypeB": {
+      "Good": 1
+    },
+    "ASRP-Kal care Service": {
       "Good": 1
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
@@ -81036,7 +81030,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 454
+      "Good": 453
     },
     "Carlcare-Warri": {
       "Good": 4
@@ -82056,7 +82050,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 3
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -82137,7 +82131,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 679
+      "Good": 674
     },
     "ASC-M-Matga Service": {
       "Good": 2
@@ -82166,9 +82160,6 @@
     "ASC-M-Innive Technologies Ikotun": {
       "Good": 29
     },
-    "ASRP-Snappy Fix": {
-      "Good": 5
-    },
     "ASC-M-Intaj Dynamic": {
       "Good": 20
     },
@@ -82189,6 +82180,9 @@
     },
     "ASC-M-Device Hub Limited": {
       "Good": 1
+    },
+    "ASC-M-Carosammy Concept Ltd": {
+      "Good": 19
     },
     "ASRP-REWJIDO UNIVERSAL SERVICES": {
       "Good": 1
@@ -82420,7 +82414,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 174
+      "Good": 173
     },
     "Carlcare-Warri": {
       "Good": 4
@@ -82801,7 +82795,7 @@
       "Good": 77
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 12
     }
   },
   "25101916": {
@@ -82914,7 +82908,7 @@
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 4
@@ -84159,7 +84153,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -85195,7 +85189,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 86
+      "Good": 76
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -85520,6 +85514,9 @@
     "_material_grade": "B",
     "Nigeria-MWH": {
       "Good": 17
+    },
+    "ASC-M-Greenfield Gadgets Solution Aba": {
+      "Good": 1
     },
     "ASC-M-Triple Sea Integrated Services Ltd": {
       "Good": 2
@@ -85955,9 +85952,6 @@
     "Nigeria-MWH": {
       "Good": 8
     },
-    "ASC-M-Jenzabar Limited": {
-      "Good": 1
-    },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
     }
@@ -86033,7 +86027,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 7
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 1
@@ -86369,7 +86363,7 @@
       "Good": 13
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 3
     }
   },
   "37300181": {
@@ -87380,7 +87374,7 @@
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 89
+      "Good": 87
     },
     "Carlcare-Kano": {
       "Good": 4
@@ -87504,7 +87498,7 @@
     "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 3
     },
     "Carlcare-Kano": {
       "Good": 1
@@ -87648,7 +87642,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 3
     },
     "Carlcare-Benin": {
       "Good": 2
@@ -88322,7 +88316,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -88595,7 +88589,7 @@
     "_material_group": "196",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -88716,7 +88710,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 81
+      "Good": 80
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -89449,7 +89443,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 1
+      "Good": 4
     },
     "Carlcare-Abuja": {
       "Good": 3
@@ -89841,7 +89835,7 @@
     "_material_group": "174",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Benin-MWH": {
       "Good": 3
@@ -91501,7 +91495,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 112
+      "Good": 97
     },
     "ASC-M-Matga Service": {
       "Good": 30
@@ -91514,9 +91508,6 @@
     },
     "Carlcare-Onitsha": {
       "Good": 97
-    },
-    "ASC-M-Femtech Offa": {
-      "Good": 4
     },
     "Carlcare-Kano": {
       "Good": 230
@@ -91535,9 +91526,6 @@
     },
     "ASC-M-Midas Touch Sokoto": {
       "Good": 32
-    },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 8
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 3
@@ -91558,7 +91546,7 @@
       "Good": 100
     },
     "Carlcare-Ibadan": {
-      "Good": 91
+      "Good": 87
     },
     "Carlcare-Abuja": {
       "Good": 136
@@ -91566,26 +91554,20 @@
     "ASC-M-Midas Touch Kaduna": {
       "Good": 8
     },
-    "NGSI03761-D'Care Concept Limited(Amukoko)": {
-      "Good": 1
-    },
     "ASC-M-Bluegate Bamboo Mushin-TypeB": {
       "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 62
+      "Good": 60
     },
     "Carlcare-Port-harcourt": {
-      "Good": 183
+      "Good": 172
     },
     "ASC-M-Matga Service Oye": {
       "Good": 31
     },
     "ASC-M-Innive Technologies (Itel Homes)": {
       "Good": 82
-    },
-    "ASRP-SmartPhone Global": {
-      "Good": 1
     },
     "ASC-M-Gifted hands Tech": {
       "Good": 2
@@ -91844,7 +91826,7 @@
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 100
+      "Good": 99
     }
   },
   "12205550": {
@@ -91922,7 +91904,7 @@
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     }
   },
   "37300354": {
@@ -92103,7 +92085,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 0
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 82
@@ -93229,7 +93211,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 20
+      "Good": 19
     }
   },
   "19401389": {
@@ -94574,7 +94556,7 @@
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -95131,7 +95113,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 73
+      "Good": 72
     },
     "ASC-M-Matga Service": {
       "Good": 3
@@ -95496,7 +95478,7 @@
       "Good": 12
     },
     "L4 PCBA Repair": {
-      "Good": 6
+      "Good": 8
     },
     "Carlcare-Port-harcourt": {
       "Good": 3
@@ -95730,7 +95712,7 @@
       "Good": 9
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 2
     }
   },
   "21302974": {
@@ -97123,6 +97105,9 @@
     "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 2
     },
+    "ASC-M-Zedglobal Services": {
+      "Good": 1
+    },
     "Carlcare-Ibadan": {
       "Good": 202
     },
@@ -97268,7 +97253,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 7
+      "Good": 6
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
@@ -97439,6 +97424,16 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 261
+    }
+  },
+  "12706676": {
+    "_desc": "121BPCBA MB H6931 T1 256G+8G V1.2 RP",
+    "_model": "KJ5n 256+8",
+    "_brand": "TECNO-SP",
+    "_material_group": "121",
+    "_material_grade": "B",
+    "Nigeria-MWH": {
+      "Good": 1
     }
   },
   "37600259": {
@@ -98547,7 +98542,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     }
   },
   "38101900": {
@@ -99811,7 +99806,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-KONAMI": {
       "Good": 1
@@ -100019,7 +100014,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 4
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 2
@@ -100232,7 +100227,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 3
@@ -101385,7 +101380,7 @@
       "Good": 1
     },
     "Carlcare-Kano": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Golden Eagle Technology Limited Festac": {
       "Good": 2
@@ -101454,7 +101449,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Haven Buddy Integrated Concept": {
       "Good": 1
@@ -101561,7 +101556,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 3
     }
   },
   "21204885": {
@@ -101691,9 +101686,6 @@
     },
     "ASC-M-TELEPHONE STORE": {
       "Good": 2
-    },
-    "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 0
     }
   },
   "12702723": {
@@ -102150,7 +102142,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 6
+      "Good": 4
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -102226,9 +102218,6 @@
       "Good": 1
     },
     "ASC-M-Midas Touch Sokoto": {
-      "Good": 1
-    },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
       "Good": 1
     },
     "Carlcare-Benin": {
@@ -102397,7 +102386,7 @@
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 79
+      "Good": 77
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -102854,7 +102843,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Zedglobal Services": {
       "Good": 1
@@ -102991,7 +102980,7 @@
       "Good": 2
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     }
   },
   "23802492": {
@@ -103131,7 +103120,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -103360,7 +103349,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Kraaft Technology & services": {
       "Good": 2
@@ -103434,7 +103423,7 @@
       "Good": 1
     },
     "Carlcare-Port-harcourt": {
-      "Good": 14
+      "Good": 12
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
       "Good": 2
@@ -103561,7 +103550,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -103899,7 +103888,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 15
+      "Good": 14
     },
     "ASC-M-Great Mind Telecom Service": {
       "Good": 1
@@ -103994,7 +103983,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 6
+      "Good": 5
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -104013,6 +104002,9 @@
     },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 1
+    },
+    "ASC-M-Delinks Matrix Ikorodu": {
+      "Good": 0
     },
     "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 1
@@ -104658,7 +104650,7 @@
       "Good": 1
     },
     "ASC-M-Zikniks Enterprises Limited": {
-      "Good": 8
+      "Good": 4
     },
     "Carlcare-Benin": {
       "Good": 1
@@ -104910,9 +104902,6 @@
     "Carlcare-Warri": {
       "Good": 1
     },
-    "ASC-M-Greenfield Gadgets Solution Aba": {
-      "Good": 1
-    },
     "Carlcare-Onitsha": {
       "Good": 1
     },
@@ -105065,7 +105054,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 7
+      "Good": 0
     },
     "ASC-M-Matga Service": {
       "Good": 2
@@ -105626,7 +105615,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 69
+      "Good": 68
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 2
@@ -105730,6 +105719,9 @@
     "ASC-M-Ifix Repair Hub": {
       "Good": 1
     },
+    "ASRP-Kal care Service": {
+      "Good": 1
+    },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 10
     },
@@ -105756,6 +105748,9 @@
     },
     "ASC-M-Gifted hands Tech": {
       "Good": 1
+    },
+    "ASC-M-Otonadia Limited": {
+      "Good": 3
     },
     "ASC-M-Innive Technologies Alaba": {
       "Good": 1
@@ -106025,7 +106020,7 @@
     "_material_group": "196",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 6
+      "Good": 0
     },
     "ASC-M-Matga Service": {
       "Good": 2
@@ -106157,7 +106152,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 19
+      "Good": 18
     },
     "Carlcare-Kano": {
       "Good": 2
@@ -106546,7 +106541,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-KONAMI": {
       "Good": 1
@@ -106877,7 +106872,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "L4 Device Repair": {
       "Good": 5
@@ -107143,7 +107138,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 2
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
@@ -107678,7 +107673,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 64
+      "Good": 63
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -107883,7 +107878,7 @@
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 111
+      "Good": 109
     },
     "Carlcare-Warri": {
       "Good": 4
@@ -108291,7 +108286,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 8
+      "Good": 7
     },
     "Carlcare-Port-harcourt": {
       "Good": 0
@@ -108507,7 +108502,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 6
+      "Good": 5
     },
     "ASC-M-Matga Service": {
       "Good": 25
@@ -108522,7 +108517,7 @@
       "Good": 3
     },
     "Carlcare-Kano": {
-      "Good": 201
+      "Good": 200
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 198
@@ -108579,7 +108574,7 @@
       "Good": 12
     },
     "Carlcare-Port-harcourt": {
-      "Good": 133
+      "Good": 132
     },
     "ASC-M-Innive Technologies (Itel Homes)": {
       "Good": 8
@@ -109297,7 +109292,7 @@
       "Good": 45
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 9
     }
   },
   "17001342": {
@@ -109307,7 +109302,7 @@
     "_material_group": "170",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 6
+      "Good": 5
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 3
@@ -109472,7 +109467,7 @@
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -109545,7 +109540,7 @@
       "Good": 4
     },
     "Carlcare-Port-harcourt": {
-      "Good": 3
+      "Good": 1
     }
   },
   "12702079": {
@@ -109679,6 +109674,9 @@
     },
     "Carlcare-Abuja": {
       "Good": 1
+    },
+    "ASRP-Kal care Service": {
+      "Good": 1
     }
   },
   "12115468": {
@@ -109730,7 +109728,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 7
+      "Good": 4
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -110283,7 +110281,7 @@
     "_material_group": "122",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASRP-SmartPhone Global": {
       "Good": 1
@@ -110429,9 +110427,6 @@
     },
     "Carlcare-Ibadan": {
       "Good": 2
-    },
-    "Carlcare-Abuja": {
-      "Good": 0
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 2
@@ -110581,6 +110576,9 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 44
+    },
+    "ASC-M-Zedglobal Services": {
+      "Good": 1
     }
   },
   "12107935": {
@@ -110664,7 +110662,7 @@
       "Good": 4
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 2
     }
   },
   "12707366": {
@@ -110690,7 +110688,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 11
+      "Good": 9
     },
     "Carlcare-Kano": {
       "Good": 1
@@ -110791,10 +110789,10 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 3
     },
     "ASC-M-Matga Service": {
-      "Good": 5
+      "Good": 4
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -110969,7 +110967,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 0
     },
     "Carlcare-Onitsha": {
       "Good": 0
@@ -111107,7 +111105,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 2
     },
     "ASC-M-Kraaft Technology & services": {
       "Good": 1
@@ -111482,7 +111480,7 @@
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 100
+      "Good": 95
     }
   },
   "19401199": {
@@ -111686,7 +111684,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 14
+      "Good": 13
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 3
@@ -111755,7 +111753,7 @@
       "Good": 14
     },
     "Carlcare-Abuja": {
-      "Good": 5
+      "Good": 3
     },
     "ASC-M-Midas Touch Kaduna": {
       "Good": 4
@@ -111940,9 +111938,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 0
-    },
-    "NGSI03761-D'Care Concept Limited(Amukoko)": {
-      "Good": 1
     }
   },
   "12202814": {
@@ -112333,7 +112328,7 @@
       "Good": 3
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 2
     }
   },
   "14201373": {
@@ -112346,7 +112341,7 @@
       "Good": 58
     },
     "L4 PCBA Repair": {
-      "Good": 9
+      "Good": 12
     }
   },
   "21202696": {
@@ -113128,7 +113123,7 @@
     "_material_group": "174",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 0
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -114219,7 +114214,7 @@
       "Good": 3
     },
     "L4 PCBA Repair": {
-      "Good": 6
+      "Good": 14
     },
     "Carlcare-Port-harcourt": {
       "Good": 4
@@ -114742,6 +114737,9 @@
     "ASC-M-MIDAS TOUCH KANO": {
       "Good": 1
     },
+    "ASRP-Kal care Service": {
+      "Good": 1
+    },
     "ASRP-NEXT CARE LIMITED": {
       "Good": 5
     },
@@ -114749,7 +114747,7 @@
       "Good": 4
     },
     "ASC-M-Triple Sea Integrated Services Ltd": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 5
@@ -114968,7 +114966,7 @@
     "_material_group": "250",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 35
+      "Good": 30
     },
     "Carlcare-Kano": {
       "Good": 20
@@ -115078,7 +115076,7 @@
       "Good": 20
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 3
     }
   },
   "19501068": {
@@ -115360,9 +115358,6 @@
     },
     "ASC-M-Tonijam Nig.Ltd": {
       "Good": 3
-    },
-    "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 0
     }
   },
   "23201985": {
@@ -115772,6 +115767,9 @@
     "ASC-M-Ifix Repair Hub": {
       "Good": 2
     },
+    "ASRP-Kal care Service": {
+      "Good": 1
+    },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 2
     },
@@ -115954,7 +115952,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     },
     "ASC-M-TELEPHONE STORE": {
       "Good": 1
@@ -116206,7 +116204,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Ibadan": {
       "Good": 1
@@ -116273,7 +116271,7 @@
       "Good": 18
     },
     "L4 PCBA Repair": {
-      "Good": 4
+      "Good": 5
     }
   },
   "10308844": {
@@ -116779,7 +116777,7 @@
     "_material_group": "17201",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 21
+      "Good": 20
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
@@ -117395,7 +117393,7 @@
       "Good": 1
     },
     "Carlcare-Ibadan": {
-      "Good": 3
+      "Good": 1
     },
     "Carlcare-Abuja": {
       "Good": 6
@@ -117597,7 +117595,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 6
     }
   },
   "12204414": {
@@ -117826,7 +117824,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 4
@@ -119561,7 +119559,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     },
     "ASC-M-Bluegate Bamboo Mushin-TypeB": {
       "Good": 1
@@ -119686,7 +119684,7 @@
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 31
+      "Good": 12
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -120213,7 +120211,7 @@
     "_material_group": "250",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 68
+      "Good": 63
     },
     "ASC-M-Matga Service": {
       "Good": 5
@@ -120328,7 +120326,7 @@
       "Good": 84
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     },
     "Carlcare-Port-harcourt": {
       "Good": 2
@@ -120555,7 +120553,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Greenfield Gadgets Solution Enugu": {
       "Good": 1
@@ -121075,7 +121073,7 @@
     "_material_group": "250",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 0
     },
     "ASC-M-Kraaft Technology & services": {
       "Good": 1
@@ -121324,7 +121322,7 @@
       "Good": 4
     },
     "Carlcare-Onitsha": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 2
@@ -121661,7 +121659,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 2
     }
   },
   "17600217": {
@@ -121859,7 +121857,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     }
   },
   "17201706": {
@@ -121927,7 +121925,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 77
+      "Good": 75
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 15
@@ -121936,7 +121934,7 @@
       "Good": 4
     },
     "Carlcare-Onitsha": {
-      "Good": 7
+      "Good": 6
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 5
@@ -122768,7 +122766,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 2
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -123104,9 +123102,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 6
-    },
-    "ASRP-Mosie Solid Hub": {
-      "Good": 2
     },
     "ASC-M-Intaj Dynamic": {
       "Good": 1
@@ -123511,7 +123506,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 2
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -123800,7 +123795,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 0
     },
     "Benin-MWH": {
       "Good": 5
@@ -123961,7 +123956,7 @@
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 11
+      "Good": 8
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -124025,6 +124020,16 @@
     },
     "Carlcare-Abuja": {
       "Good": 2
+    }
+  },
+  "12706548": {
+    "_desc": "121BPCBA MB H897 W1 256G+8G V1.2 RP",
+    "_model": "KJ6 256+8",
+    "_brand": "TECNO-SP",
+    "_material_group": "121",
+    "_material_grade": "B",
+    "Nigeria-MWH": {
+      "Good": 1
     }
   },
   "19401225": {
@@ -124395,7 +124400,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 8
+      "Good": 7
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -124832,7 +124837,7 @@
     "_material_group": "174",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 6
+      "Good": 3
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -125010,7 +125015,7 @@
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 1
@@ -125345,7 +125350,7 @@
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 87
+      "Good": 86
     }
   },
   "17601150": {
@@ -125383,7 +125388,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 9
+      "Good": 8
     },
     "Carlcare-Onitsha": {
       "Good": 6
@@ -125722,7 +125727,7 @@
     "_material_group": "146",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 115
+      "Good": 114
     },
     "Benin-MWH": {
       "Good": 6
@@ -125860,7 +125865,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 5
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -125974,7 +125979,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 91
+      "Good": 90
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -126276,7 +126281,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-KONAMI": {
       "Good": 1
@@ -126306,7 +126311,7 @@
       "Good": 6
     },
     "Carlcare-Abuja": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 2
@@ -126574,7 +126579,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 6
+      "Good": 4
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -126603,9 +126608,6 @@
     "Carlcare-Benin": {
       "Good": 2
     },
-    "ASC-M-Carosammy Concept Ltd": {
-      "Good": 0
-    },
     "ASC-Ets Technology World": {
       "Good": 1
     },
@@ -126622,7 +126624,7 @@
       "Good": 4
     },
     "Carlcare-Abuja": {
-      "Good": 18
+      "Good": 17
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 2
@@ -126996,7 +126998,7 @@
       "Good": 1
     },
     "Carlcare-Kano": {
-      "Good": 3
+      "Good": 2
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
@@ -127128,7 +127130,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 1
     },
     "ASRP-Mosie Solid Hub": {
       "Good": 1
@@ -127583,6 +127585,9 @@
     "_material_grade": "B",
     "Nigeria-MWH": {
       "Good": 8
+    },
+    "ASC-M-Greenfield Gadgets Solution Aba": {
+      "Good": 3
     }
   },
   "23202005": {
@@ -129551,7 +129556,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 21
+      "Good": 20
     },
     "ASC-M-Greenfield Gadgets Solution Enugu": {
       "Good": 1
@@ -130162,7 +130167,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     }
   },
   "19101102": {
@@ -130856,7 +130861,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     }
   },
   "17201964": {
@@ -131204,7 +131209,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 10
+      "Good": 7
     },
     "ASC-M-Matga Service": {
       "Good": 4
@@ -131717,7 +131722,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 13
+      "Good": 8
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 2
@@ -131726,7 +131731,7 @@
       "Good": 4
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
-      "Good": 13
+      "Good": 4
     },
     "ASC-M-Jenzabar Limited": {
       "Good": 1
@@ -132918,7 +132923,7 @@
     "_material_group": "170",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 32
+      "Good": 31
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -132998,6 +133003,9 @@
     "ASC-M-Ifix Repair Hub": {
       "Good": 4
     },
+    "ASRP-Kal care Service": {
+      "Good": 1
+    },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 3
     },
@@ -133037,7 +133045,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 2
@@ -133167,7 +133175,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 10
+      "Good": 9
     },
     "L4 Device Repair": {
       "Good": 3
@@ -134121,9 +134129,12 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 4
     },
     "Carlcare-Ibadan": {
+      "Good": 1
+    },
+    "ASRP-Kal care Service": {
       "Good": 1
     }
   },
@@ -134641,7 +134652,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -135157,7 +135168,7 @@
       "Good": 10
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 2
     },
     "Carlcare-Abuja": {
       "Good": 2
@@ -135244,7 +135255,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 2
     },
     "Carlcare-Abuja": {
       "Good": 3
@@ -135348,7 +135359,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 14
+      "Good": 11
     },
     "ASC-M-Matga Service": {
       "Good": 3
@@ -135458,7 +135469,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 45
+      "Good": 40
     },
     "ASC-M-Matga Service": {
       "Good": 3
@@ -135473,7 +135484,7 @@
       "Good": 4
     },
     "Carlcare-Kano": {
-      "Good": 9
+      "Good": 8
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 3
@@ -135510,9 +135521,6 @@
     },
     "ASC-M-Sixth Sixth Technologies": {
       "Good": 2
-    },
-    "ASC-M-MMS Dot Global Ventures Limited": {
-      "Good": 1
     },
     "ASC-M-Midas touch Jos": {
       "Good": 1
@@ -136242,7 +136250,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 3
@@ -136716,7 +136724,7 @@
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     }
   },
   "37000186": {
@@ -137271,7 +137279,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 3
@@ -137832,7 +137840,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 111
+      "Good": 109
     },
     "Benin-MWH": {
       "Good": 2
@@ -137848,6 +137856,9 @@
     },
     "ASC-M-Bluegate Bamboo Ajah-TypeB": {
       "Good": 1
+    },
+    "ASC-M-Zedglobal Services": {
+      "Good": 4
     },
     "Carlcare-Ibadan": {
       "Good": 10
@@ -138065,7 +138076,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     }
   },
   "37600731": {
@@ -139183,7 +139194,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 672
+      "Good": 671
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 1
@@ -139268,7 +139279,7 @@
       "Good": 1
     },
     "Carlcare-Kano": {
-      "Good": 24
+      "Good": 23
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 3
@@ -139526,7 +139537,7 @@
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-Ets Technology World": {
       "Good": 1
@@ -140068,7 +140079,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 7
+      "Good": 5
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 3
@@ -140187,7 +140198,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 400
+      "Good": 399
     },
     "ASC-M-Great Mind Telecom Service": {
       "Good": 1
@@ -140214,9 +140225,6 @@
       "Good": 8
     },
     "ASRP-Ajele Communication(Yaba Tech)": {
-      "Good": 1
-    },
-    "NGSI03761-D'Care Concept Limited(Amukoko)": {
       "Good": 1
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
@@ -140443,10 +140451,10 @@
     "_material_group": "17201",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 3
     },
     "Carlcare-CV(Computer Village)": {
-      "Good": 3
+      "Good": 2
     },
     "L4 Device Repair": {
       "Good": 2
@@ -140714,7 +140722,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 15
+      "Good": 11
     },
     "Carlcare-Onitsha": {
       "Good": 2
@@ -140790,7 +140798,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Matga Service": {
       "Good": 2
@@ -140966,7 +140974,7 @@
       "Good": 1
     },
     "Carlcare-Port-harcourt": {
-      "Good": 8
+      "Good": 1
     },
     "ASC-M-Innive Technologies (Itel Homes)": {
       "Good": 1
@@ -141054,7 +141062,7 @@
     "_material_group": "17402",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -141105,7 +141113,7 @@
       "Good": 2
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     },
     "Carlcare-Abuja": {
       "Good": 3
@@ -141176,7 +141184,7 @@
       "Good": 10
     },
     "ASC-M-Don-Yellow Tech": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Femtech Offa": {
       "Good": 1
@@ -142345,7 +142353,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -143423,13 +143431,7 @@
     "ASC-M-Haven Buddy Integrated Concept": {
       "Good": 1
     },
-    "ASRP-Snappy Fix": {
-      "Good": 1
-    },
     "ASC-M-Delink Matrix Lakowe": {
-      "Good": 1
-    },
-    "NGSI03761-D'Care Concept Limited(Amukoko)": {
       "Good": 1
     },
     "ASC-M-Innive Technologies (Itel Homes)": {
@@ -143511,7 +143513,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 41
+      "Good": 37
     },
     "Carlcare-Abuja": {
       "Good": 4
@@ -143729,7 +143731,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -144010,7 +144012,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 0
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -144034,7 +144036,7 @@
       "Good": 3
     },
     "Carlcare-Benin": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Delinks Matrix Ikorodu": {
       "Good": 3
@@ -144928,7 +144930,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 52
+      "Good": 50
     },
     "Carlcare-Onitsha": {
       "Good": 3
@@ -145498,7 +145500,7 @@
       "Good": 3
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     }
   },
   "38105213": {
@@ -146592,7 +146594,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 1
     },
     "ASC-M-Matga Service": {
       "Good": 4
@@ -146654,7 +146656,7 @@
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 25
+      "Good": 24
     },
     "Carlcare-Warri": {
       "Good": 5
@@ -146829,7 +146831,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 0
@@ -147887,7 +147889,7 @@
       "Good": 2
     },
     "ASC-M-Matga Service": {
-      "Good": 3
+      "Good": 2
     }
   },
   "12115602": {
@@ -147897,7 +147899,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-KONAMI": {
       "Good": 2
@@ -148018,7 +148020,7 @@
       "Good": 7
     },
     "Carlcare-Onitsha": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Kraaft Technology & services": {
       "Good": 3
@@ -149251,7 +149253,7 @@
       "Good": 3
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Port-harcourt": {
       "Good": 4
@@ -149430,7 +149432,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 42
+      "Good": 43
     },
     "Carlcare-Abuja": {
       "Good": 2
@@ -150246,7 +150248,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 5
@@ -150340,7 +150342,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 4
     },
     "ASC-M-Yisab Communication Nigeria": {
       "Good": 1
@@ -150481,7 +150483,7 @@
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 6
+      "Good": 5
     },
     "Carlcare-Ibadan": {
       "Good": 2
@@ -151082,9 +151084,6 @@
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 2
-    },
-    "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 0
     }
   },
   "90401350": {
@@ -151603,7 +151602,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 11
+      "Good": 8
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -151805,7 +151804,7 @@
       "Good": 4
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     },
     "ASC-M-Techwitch Ltd.": {
       "Good": 0
@@ -152046,7 +152045,7 @@
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 14
+      "Good": 13
     },
     "ASC-M-Matga Service": {
       "Good": 2
@@ -152250,7 +152249,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 2
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -152880,7 +152879,7 @@
       "Good": 75
     },
     "L4 PCBA Repair": {
-      "Good": 8
+      "Good": 12
     }
   },
   "19401109": {
@@ -153400,9 +153399,6 @@
     },
     "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 2
-    },
-    "ASC-M-MMS Dot Global Ventures Limited": {
-      "Good": 1
     },
     "ASC-M-Sgv Ict Ltd": {
       "Good": 1
@@ -154096,9 +154092,6 @@
     "ASC-M-Matga Service": {
       "Good": 4
     },
-    "ASC-M-Greenfield Gadgets Solution Aba": {
-      "Good": 1
-    },
     "Carlcare-Onitsha": {
       "Good": 2
     },
@@ -154467,9 +154460,6 @@
     "ASC-M-Midas Touch Kaduna": {
       "Good": 5
     },
-    "ASC-M-Bluegate Bamboo Mushin-TypeB": {
-      "Good": 1
-    },
     "ASC-M-MIDAS TOUCH KANO": {
       "Good": 5
     },
@@ -154492,7 +154482,7 @@
       "Good": 5
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 6
+      "Good": 4
     },
     "ASC-M-Greenfield Gadgets Solution Uyo": {
       "Good": 0
@@ -154967,7 +154957,7 @@
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 47
+      "Good": 46
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 1
@@ -155889,7 +155879,7 @@
     "_material_group": "170",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 6
+      "Good": 5
     },
     "ASC-M-Matga Service": {
       "Good": 7
@@ -156195,7 +156185,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     }
   },
   "12706714": {
@@ -156508,7 +156498,7 @@
       "Good": 17
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 4
     }
   },
   "23101420": {
@@ -156568,9 +156558,6 @@
     },
     "ASC-M-Innive Technologies (Itel Homes)": {
       "Good": 1
-    },
-    "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 0
     }
   },
   "12016309": {
@@ -156768,7 +156755,7 @@
       "Good": 6
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     },
     "NGSI03772-Klanyjay Services Brand(Giwa)": {
       "Good": 2
@@ -156807,6 +156794,9 @@
       "Good": 2
     },
     "L4 PCBA Repair": {
+      "Good": 1
+    },
+    "ASRP-Kal care Service": {
       "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
@@ -157385,7 +157375,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -157558,7 +157548,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 5
@@ -158104,9 +158094,6 @@
     "ASC-M-Intaj Dynamic": {
       "Good": 3
     },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
-    },
     "ASC-M-Beecasual Ventures": {
       "Good": 3
     },
@@ -158301,7 +158288,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 12
+      "Good": 9
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 3
@@ -158640,13 +158627,13 @@
     "ASC-M-Greenfield Gadgets Solution Nsukka": {
       "Good": 2
     },
-    "ASC-M-Next Care Sabo": {
-      "Good": 1
-    },
     "ASC-M-Midas Touch Sokoto": {
       "Good": 4
     },
     "ASC-M-Zikniks Enterprises Maiduguri": {
+      "Good": 1
+    },
+    "ASC-M-Zikniks Enterprises Limited": {
       "Good": 1
     },
     "Carlcare-Benin": {
@@ -158922,9 +158909,6 @@
     "Carlcare-Kano": {
       "Good": 4
     },
-    "ASC-M-Next Care Sabo": {
-      "Good": 1
-    },
     "ASC-M-Zikniks Enterprises Maiduguri": {
       "Good": 1
     },
@@ -159032,7 +159016,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
@@ -160623,7 +160607,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 33
+      "Good": 30
     },
     "ASC-M-KONAMI": {
       "Good": 0
@@ -160709,7 +160693,7 @@
       "Good": 21
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 6
     },
     "Carlcare-Port-harcourt": {
       "Good": 3
@@ -161178,7 +161162,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 6
+      "Good": 5
     },
     "ASC-M-Kraaft Technology & services": {
       "Good": 2
@@ -161394,7 +161378,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 1
     },
     "ASC-M-Haven Buddy Integrated Concept": {
       "Good": 1
@@ -161962,7 +161946,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 1
+      "Good": 2
     },
     "ASC-M-MIDAS TOUCH KANO": {
       "Good": 1
@@ -162013,7 +161997,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 9
+      "Good": 4
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -162257,7 +162241,7 @@
       "Good": 6
     },
     "ASC-M-Matga Service": {
-      "Good": 14
+      "Good": 13
     },
     "Carlcare-Warri": {
       "Good": 12
@@ -162272,7 +162256,7 @@
       "Good": 6
     },
     "Carlcare-Kano": {
-      "Good": 58
+      "Good": 57
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 17
@@ -162329,7 +162313,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 17
     },
     "ASC-M-Techwitch Ltd.": {
       "Good": 0
@@ -162475,7 +162459,7 @@
       "Good": 2
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     },
     "Carlcare-Abuja": {
       "Good": 4
@@ -162981,7 +162965,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 32
+      "Good": 31
     },
     "ASC-M-TELEPHONE STORE": {
       "Good": 2
@@ -163640,7 +163624,7 @@
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 3
     },
     "Benin-MWH": {
       "Good": 2
@@ -163807,7 +163791,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 3
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -164345,7 +164329,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 9
+      "Good": 8
     },
     "Carlcare-Warri": {
       "Good": 4
@@ -164972,7 +164956,7 @@
     "_material_group": "100",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 1
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -165405,7 +165389,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     }
   },
   "38105057": {
@@ -165572,6 +165556,19 @@
     },
     "Carlcare-Port-harcourt": {
       "Good": 10
+    }
+  },
+  "12705888": {
+    "_desc": "121B PCBA MB H6127 Al2 128G+8G V1.2 RP",
+    "_model": "KI5q 128+8",
+    "_brand": "TECNO-SP",
+    "_material_group": "121",
+    "_material_grade": "B",
+    "Nigeria-MWH": {
+      "Good": 1
+    },
+    "Carlcare-Onitsha": {
+      "Good": 5
     }
   },
   "10045489": {
@@ -165877,7 +165874,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 89
+      "Good": 85
     }
   },
   "38105379": {
@@ -166050,7 +166047,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 4
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -166230,7 +166227,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 12
+      "Good": 9
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 2
@@ -166260,7 +166257,7 @@
       "Good": 2
     },
     "ASRP-Kal care Service": {
-      "Good": 1
+      "Good": 2
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 2
@@ -166382,7 +166379,7 @@
       "Good": 2
     },
     "L4 PCBA Repair": {
-      "Good": 5
+      "Good": 10
     },
     "Carlcare-Abuja": {
       "Good": 2
@@ -167382,7 +167379,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 179
+      "Good": 178
     },
     "Carlcare-Warri": {
       "Good": 8
@@ -167737,7 +167734,7 @@
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -168099,7 +168096,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "L4 Device Repair": {
       "Good": 1
@@ -168408,7 +168405,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 95
+      "Good": 92
     },
     "Carlcare-Warri": {
       "Good": 3
@@ -168631,7 +168628,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -168851,7 +168848,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -169244,7 +169241,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 155
+      "Good": 137
     },
     "ASC-M-Bluegate Bamboo Ajah-TypeB": {
       "Good": 3
@@ -169309,6 +169306,9 @@
     "ASC-M-Delinks Matrix Ikorodu": {
       "Good": 2
     },
+    "ASC-M-Zedglobal Services": {
+      "Good": 2
+    },
     "ASC-M-7village": {
       "Good": 1
     },
@@ -169319,7 +169319,7 @@
       "Good": 1
     },
     "ASC-M-Triple Sea Integrated Services Ltd": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 2
@@ -169546,7 +169546,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 41
+      "Good": 40
     },
     "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 1
@@ -169699,7 +169699,7 @@
     "_material_group": "103",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 7
+      "Good": 6
     },
     "Carlcare-Onitsha": {
       "Good": 2
@@ -169737,7 +169737,7 @@
     "_material_group": "141",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 40
+      "Good": 38
     },
     "Carlcare-Warri": {
       "Good": 3
@@ -169791,7 +169791,7 @@
     "_material_group": "156",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -169986,9 +169986,6 @@
     },
     "Carlcare-Benin": {
       "Good": 0
-    },
-    "ASC-M-Device Hub Limited": {
-      "Good": 1
     },
     "L4 PCBA Repair": {
       "Good": 1
@@ -170345,9 +170342,6 @@
     "L4 PCBA Repair": {
       "Good": 4
     },
-    "ASC-M-Matga Service Oye": {
-      "Good": 1
-    },
     "ASC-M-TELEPHONE STORE": {
       "Good": 2
     },
@@ -170362,7 +170356,7 @@
     "_material_group": "174",
     "_material_grade": "B",
     "ASC-M-Matga Service": {
-      "Good": 7
+      "Good": 6
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -170455,6 +170449,9 @@
     },
     "Carlcare-Benin": {
       "Good": 3
+    },
+    "ASC-M-Carosammy Concept Ltd": {
+      "Good": 0
     },
     "ASC-M-Breva Enterprises Limited Ilorin": {
       "Good": 1
@@ -171135,11 +171132,8 @@
     "Carlcare-Warri": {
       "Good": 5
     },
-    "ASC-M-Greenfield Gadgets Solution Aba": {
-      "Good": 3
-    },
     "Carlcare-Onitsha": {
-      "Good": 62
+      "Good": 61
     },
     "Carlcare-Kano": {
       "Good": 34
@@ -171166,7 +171160,7 @@
       "Good": 24
     },
     "ASC-M-Carosammy Concept Ltd": {
-      "Good": 4
+      "Good": 3
     },
     "ASC-M-Switrat Limited": {
       "Good": 5
@@ -171199,7 +171193,7 @@
       "Good": 3
     },
     "Carlcare-Port-harcourt": {
-      "Good": 22
+      "Good": 20
     },
     "ASC-M-Innive Technologies (Itel Homes)": {
       "Good": 5
@@ -171238,16 +171232,6 @@
     },
     "ASC-M-Zedglobal Services": {
       "Good": 3
-    }
-  },
-  "12107673": {
-    "_desc": "PCBA MB H659 K2 64GB+4GB V1.0",
-    "_model": "X688B 64+4",
-    "_brand": "Infinix-SP",
-    "_material_group": "121",
-    "_material_grade": "A",
-    "ASC-M-Matga Service": {
-      "Good": 1
     }
   },
   "12204437": {
@@ -171707,6 +171691,40 @@
       "Good": 1
     }
   },
+  "75236470042": {
+    "_desc": "Main board IPL-25200X 2P8S ESE",
+    "_model": "IPL-25200X_0",
+    "_brand": "itel-ESE Battery Pack",
+    "_material_group": "75231",
+    "_material_grade": "A",
+    "ESS-Ogun MWH": {
+      "Good": 1
+    },
+    "ESS-OSC-Lagos Ikeja Office": {
+      "Good": 1
+    },
+    "ESS-MWH": {
+      "Good": 13
+    },
+    "Carlcare-Kano": {
+      "Good": 5
+    },
+    "Carlcare-CV(Computer Village)": {
+      "Good": 5
+    },
+    "ESS-ASC-Innive-Alaba-Itel Home": {
+      "Good": 2
+    },
+    "Carlcare-Ibadan": {
+      "Good": 9
+    },
+    "Carlcare-Abuja": {
+      "Good": 10
+    },
+    "Carlcare-Port-harcourt": {
+      "Good": 15
+    }
+  },
   "71007470022": {
     "_desc": "ESE Backup Power Cabinet DGW-SPA",
     "_model": "DGW-SPA_0",
@@ -171764,6 +171782,49 @@
       "Good": 1
     }
   },
+  "75236470027": {
+    "_desc": "Main board IPW-25100 TRF31778 ESE",
+    "_model": "IPW-25100_0",
+    "_brand": "itel-ESE Battery Pack",
+    "_material_group": "75231",
+    "_material_grade": "A",
+    "ESS-Ogun MWH": {
+      "Good": 5
+    },
+    "ESS-OSC-Lagos Ikeja Office": {
+      "Good": 5
+    },
+    "ESS-MWH": {
+      "Good": 44
+    },
+    "Carlcare-Kano": {
+      "Good": 8
+    },
+    "Carlcare-CV(Computer Village)": {
+      "Good": 3
+    },
+    "ESS-ASC-Innive-Alaba-Itel Home": {
+      "Good": 2
+    },
+    "ESS-ASC-Innive-Alaba-Show Room": {
+      "Good": 1
+    },
+    "Carlcare-Ibadan": {
+      "Good": 13
+    },
+    "Carlcare-Abuja": {
+      "Good": 4
+    },
+    "L4 Solar Repair": {
+      "Good": 11
+    },
+    "Carlcare-Port-harcourt": {
+      "Good": 18
+    },
+    "ASC-M-Innive Technologies Alaba": {
+      "Good": 1
+    }
+  },
   "71007470003": {
     "_desc": "ESE Hybrid Inverter DI-15KL3-S-G1",
     "_model": "DI-15KL3-S-G1_0",
@@ -171784,10 +171845,10 @@
     "_material_group": "75231",
     "_material_grade": "A",
     "ESS-Ogun MWH": {
-      "Good": 125
+      "Good": 160
     },
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 35
+      "Good": 34
     },
     "ESS-MWH": {
       "Good": 80
@@ -171824,7 +171885,7 @@
       "Good": 1200
     },
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 83
+      "Good": 81
     },
     "ESS-MWH": {
       "Good": 8
@@ -172078,9 +172139,6 @@
     },
     "L4 PCBA Repair": {
       "Good": 2
-    },
-    "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 0
     }
   },
   "12205083": {
@@ -172235,6 +172293,9 @@
     "ASC-M-Ifix Repair Hub": {
       "Good": 2
     },
+    "ASRP-Kal care Service": {
+      "Good": 1
+    },
     "ASC-M-Innive Technologies (Itel Homes)": {
       "Good": 1
     },
@@ -172271,7 +172332,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     },
     "ASC-M-Techwitch Ltd.": {
       "Good": 0
@@ -172493,9 +172554,6 @@
     "L4 PCBA Repair": {
       "Good": 3
     },
-    "Carlcare-Abuja": {
-      "Good": 0
-    },
     "ASC-M-MIDAS TOUCH KANO": {
       "Good": 1
     },
@@ -172541,9 +172599,6 @@
     },
     "L4 PCBA Repair": {
       "Good": 4
-    },
-    "Carlcare-Abuja": {
-      "Good": 0
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 1
@@ -172667,6 +172722,19 @@
       "Good": 4
     }
   },
+  "71006470084": {
+    "_desc": "ESE Hybrid Inverter IPV-12K48U",
+    "_model": "IPV-12K48U_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "7100",
+    "_material_grade": "A",
+    "ESS-OSC-Lagos Ikeja Office": {
+      "Good": 1
+    },
+    "Carlcare-CV(Computer Village)": {
+      "Good": 4
+    }
+  },
   "87110000008": {
     "_desc": "PCBA IPL-51628H",
     "_model": "IPL-51628H_0",
@@ -172743,37 +172811,6 @@
       "Good": 6
     }
   },
-  "75236470042": {
-    "_desc": "Main board IPL-25200X 2P8S ESE",
-    "_model": "IPL-25200X_0",
-    "_brand": "itel-ESE Battery Pack",
-    "_material_group": "75231",
-    "_material_grade": "A",
-    "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 1
-    },
-    "ESS-MWH": {
-      "Good": 14
-    },
-    "Carlcare-Kano": {
-      "Good": 5
-    },
-    "Carlcare-CV(Computer Village)": {
-      "Good": 5
-    },
-    "ESS-ASC-Innive-Alaba-Itel Home": {
-      "Good": 2
-    },
-    "Carlcare-Ibadan": {
-      "Good": 9
-    },
-    "Carlcare-Abuja": {
-      "Good": 10
-    },
-    "Carlcare-Port-harcourt": {
-      "Good": 15
-    }
-  },
   "71006470092": {
     "_desc": "ESE DO WIFI Hybrid Inverter IPV-12K48U",
     "_model": "IPV-12K48U_0",
@@ -172781,7 +172818,7 @@
     "_material_group": "7100",
     "_material_grade": "A",
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 1
+      "Good": 2
     },
     "ESS-MWH": {
       "Good": 7
@@ -172796,46 +172833,6 @@
       "Good": 8
     },
     "Carlcare-Port-harcourt": {
-      "Good": 1
-    }
-  },
-  "75236470027": {
-    "_desc": "Main board IPW-25100 TRF31778 ESE",
-    "_model": "IPW-25100_0",
-    "_brand": "itel-ESE Battery Pack",
-    "_material_group": "75231",
-    "_material_grade": "A",
-    "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 5
-    },
-    "ESS-MWH": {
-      "Good": 44
-    },
-    "Carlcare-Kano": {
-      "Good": 8
-    },
-    "Carlcare-CV(Computer Village)": {
-      "Good": 3
-    },
-    "ESS-ASC-Innive-Alaba-Itel Home": {
-      "Good": 2
-    },
-    "ESS-ASC-Innive-Alaba-Show Room": {
-      "Good": 1
-    },
-    "Carlcare-Ibadan": {
-      "Good": 13
-    },
-    "Carlcare-Abuja": {
-      "Good": 4
-    },
-    "L4 Solar Repair": {
-      "Good": 3
-    },
-    "Carlcare-Port-harcourt": {
-      "Good": 18
-    },
-    "ASC-M-Innive Technologies Alaba": {
       "Good": 1
     }
   },
@@ -172989,13 +172986,13 @@
       "Good": 4
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 2
     },
     "ASC-M-TELEPHONE STORE": {
       "Good": 1
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 2
+      "Good": 1
     }
   },
   "12113873": {
@@ -173681,7 +173678,7 @@
       "Good": 6
     },
     "Carlcare-Port-harcourt": {
-      "Good": 5
+      "Good": 3
     },
     "ASC-M-Innive Technologies (Itel Homes)": {
       "Good": 12
@@ -174048,9 +174045,6 @@
     },
     "Carlcare-Benin": {
       "Good": 1
-    },
-    "ASRP-Kal care Service": {
-      "Good": 0
     },
     "ASC-M-Tonijam Nig.Ltd": {
       "Good": 1
@@ -175038,7 +175032,7 @@
       "Good": 1
     },
     "Carlcare-Ibadan": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Smartphone Global Dutse": {
       "Good": 1
@@ -175433,7 +175427,7 @@
       "Good": 2
     },
     "Carlcare-Abuja": {
-      "Good": 3
+      "Good": 2
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 2
@@ -175613,7 +175607,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 26
+      "Good": 28
     },
     "Carlcare-Abuja": {
       "Good": 2
@@ -176209,82 +176203,6 @@
       "Good": 1
     }
   },
-  "12709107": {
-    "_desc": "121B PCBA MB F151 A1 64G+3G V1.2",
-    "_model": "KM4 64+3",
-    "_brand": "TECNO-SP",
-    "_material_group": "121",
-    "_material_grade": "B",
-    "ASC-M-Greenfield Gadgets Solution Aba": {
-      "Good": 1
-    },
-    "Carlcare-Onitsha": {
-      "Good": 1
-    },
-    "ASC-M-Kraaft Technology & services": {
-      "Good": 1
-    },
-    "ASC-M-Don-Yellow Tech": {
-      "Good": 1
-    },
-    "ASC-M-Femtech Offa": {
-      "Good": 1
-    },
-    "Carlcare-CV(Computer Village)": {
-      "Good": 2
-    },
-    "ASC-M-Haven Buddy Integrated Concept": {
-      "Good": 10
-    },
-    "L4 Device Repair": {
-      "Good": 5
-    },
-    "ASC-M-Greenfield Gadgets Solution Nsukka": {
-      "Good": 1
-    },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 1
-    },
-    "Carlcare-Benin": {
-      "Good": 1
-    },
-    "ASC-M-Carosammy Concept Ltd": {
-      "Good": 1
-    },
-    "ASC-M-Greenfield Gadgets Solution Calabar": {
-      "Good": 2
-    },
-    "ASC-M-Adehero Service": {
-      "Good": 1
-    },
-    "ASC-M-Breva Enterprises Limited Ilorin": {
-      "Good": 2
-    },
-    "ASC-M-Ifix Repair Hub": {
-      "Good": 1
-    },
-    "ASRP-Kal care Service": {
-      "Good": 2
-    },
-    "Carlcare-Lagos Victoria Island(3chub)": {
-      "Good": 1
-    },
-    "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 1
-    },
-    "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 2
-    },
-    "ASC-M-Sulit Hub": {
-      "Good": 1
-    },
-    "ASC-M-New Moon Unique Link": {
-      "Good": 3
-    },
-    "ASC-M-Tonijam Nig.Ltd": {
-      "Good": 9
-    }
-  },
   "12205182": {
     "_desc": "Homemade PF 3in1 S6310 BLACK",
     "_model": "S6310 128+4",
@@ -176710,7 +176628,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 1
     },
     "ASC-M-Techwitch Ltd.": {
       "Good": 0
@@ -176783,9 +176701,6 @@
     "_material_group": "122",
     "_material_grade": "A",
     "ASC-M-Greenfield Gadgets Solution Aba": {
-      "Good": 1
-    },
-    "ASC-M-MMS Dot Global Ventures Limited": {
       "Good": 1
     }
   },
@@ -177060,7 +176975,7 @@
       "Good": 2
     },
     "Carlcare-Onitsha": {
-      "Good": 8
+      "Good": 6
     },
     "ASC-M-Femtech Offa": {
       "Good": 32
@@ -177098,9 +177013,6 @@
     "Carlcare-Benin": {
       "Good": 47
     },
-    "ASC-M-Carosammy Concept Ltd": {
-      "Good": 3
-    },
     "ASC-M-Switrat Limited": {
       "Good": 5
     },
@@ -177108,7 +177020,7 @@
       "Good": 4
     },
     "Carlcare-Ibadan": {
-      "Good": 186
+      "Good": 183
     },
     "Carlcare-Abuja": {
       "Good": 46
@@ -177178,6 +177090,9 @@
     "Carlcare-Abuja": {
       "Good": 1
     },
+    "ASRP-Kal care Service": {
+      "Good": 1
+    },
     "ASC-M-Triple Sea Integrated Services Ltd": {
       "Good": 2
     },
@@ -177225,7 +177140,7 @@
       "Good": 2
     },
     "Carlcare-Port-harcourt": {
-      "Good": 3
+      "Good": 2
     }
   },
   "12114322": {
@@ -178227,7 +178142,7 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 16
     }
   },
   "12707010": {
@@ -179779,7 +179694,7 @@
       "Good": 1
     },
     "Carlcare-Ibadan": {
-      "Good": 5
+      "Good": 4
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 3
@@ -179928,6 +179843,79 @@
     "_material_grade": "A",
     "Carlcare-Onitsha": {
       "Good": 1
+    }
+  },
+  "12709107": {
+    "_desc": "121B PCBA MB F151 A1 64G+3G V1.2",
+    "_model": "KM4 64+3",
+    "_brand": "TECNO-SP",
+    "_material_group": "121",
+    "_material_grade": "B",
+    "Carlcare-Onitsha": {
+      "Good": 1
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
+    "ASC-M-Don-Yellow Tech": {
+      "Good": 1
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 1
+    },
+    "Carlcare-CV(Computer Village)": {
+      "Good": 2
+    },
+    "ASC-M-Haven Buddy Integrated Concept": {
+      "Good": 10
+    },
+    "L4 Device Repair": {
+      "Good": 5
+    },
+    "ASC-M-Greenfield Gadgets Solution Nsukka": {
+      "Good": 1
+    },
+    "ASC-M-Intaj Dynamic": {
+      "Good": 1
+    },
+    "Carlcare-Benin": {
+      "Good": 1
+    },
+    "ASC-M-Carosammy Concept Ltd": {
+      "Good": 1
+    },
+    "ASC-M-Greenfield Gadgets Solution Calabar": {
+      "Good": 2
+    },
+    "ASC-M-Adehero Service": {
+      "Good": 1
+    },
+    "ASC-M-Breva Enterprises Limited Ilorin": {
+      "Good": 2
+    },
+    "ASC-M-Ifix Repair Hub": {
+      "Good": 1
+    },
+    "ASRP-Kal care Service": {
+      "Good": 2
+    },
+    "Carlcare-Lagos Victoria Island(3chub)": {
+      "Good": 1
+    },
+    "ASC-M-Femtech Information Technology Ltd": {
+      "Good": 1
+    },
+    "ASC-M-Breva Enterprises Limited Lagos": {
+      "Good": 2
+    },
+    "ASC-M-Sulit Hub": {
+      "Good": 1
+    },
+    "ASC-M-New Moon Unique Link": {
+      "Good": 3
+    },
+    "ASC-M-Tonijam Nig.Ltd": {
+      "Good": 9
     }
   },
   "12703050": {
@@ -181442,7 +181430,7 @@
       "Good": 1
     },
     "Carlcare-Abuja": {
-      "Good": 1
+      "Good": 0
     }
   },
   "10320570": {
@@ -181544,16 +181532,6 @@
     "_material_grade": "A",
     "Carlcare-Onitsha": {
       "Good": 7
-    }
-  },
-  "12705888": {
-    "_desc": "121B PCBA MB H6127 Al2 128G+8G V1.2 RP",
-    "_model": "KI5q 128+8",
-    "_brand": "TECNO-SP",
-    "_material_group": "121",
-    "_material_grade": "B",
-    "Carlcare-Onitsha": {
-      "Good": 5
     }
   },
   "12207211": {
@@ -182640,7 +182618,7 @@
       "Good": 5
     },
     "Carlcare-CV(Computer Village)": {
-      "Good": 2518
+      "Good": 2500
     },
     "Carlcare-Ibadan": {
       "Good": 5
@@ -182702,19 +182680,6 @@
     },
     "ASC-M-Device Hub Limited": {
       "Good": 2
-    }
-  },
-  "12109957": {
-    "_desc": "PCBA MB H6127 Al2 128G+8G V1.2",
-    "_model": "KI5q 128+8",
-    "_brand": "TECNO-SP",
-    "_material_group": "121",
-    "_material_grade": "A",
-    "Carlcare-Kano": {
-      "Good": 5
-    },
-    "Niger-MWH": {
-      "Good": 0
     }
   },
   "12706977": {
@@ -183372,7 +183337,7 @@
     "_material_group": "7450",
     "_material_grade": "A",
     "Carlcare-CV(Computer Village)": {
-      "Good": 1970
+      "Good": 1952
     }
   },
   "74505000081": {
@@ -184325,16 +184290,6 @@
     "_material_grade": "A",
     "Carlcare-CV(Computer Village)": {
       "Good": 7
-    }
-  },
-  "71006470084": {
-    "_desc": "ESE Hybrid Inverter IPV-12K48U",
-    "_model": "IPV-12K48U_0",
-    "_brand": "itel-ESE Hybrid Inverter",
-    "_material_group": "7100",
-    "_material_grade": "A",
-    "Carlcare-CV(Computer Village)": {
-      "Good": 4
     }
   },
   "71006030254": {
@@ -186405,9 +186360,6 @@
     },
     "Carlcare-Port-harcourt": {
       "Good": 1
-    },
-    "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 1
     }
   },
   "75236190045": {
@@ -187165,6 +187117,9 @@
     "_material_group": "100",
     "_material_grade": "A",
     "Carlcare-CV(Computer Village)": {
+      "Good": 1
+    },
+    "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 1
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
@@ -188323,7 +188278,7 @@
     "_material_group": "7411",
     "_material_grade": "A",
     "Carlcare-CV(Computer Village)": {
-      "Good": 778
+      "Good": 770
     }
   },
   "75231030318": {
@@ -189555,9 +189510,6 @@
     "ASC-M-Intaj Dynamic": {
       "Good": 2
     },
-    "ASC-M-Device Hub Limited": {
-      "Good": 1
-    },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 1
     },
@@ -189801,7 +189753,7 @@
       "Good": 2
     },
     "L4 PCBA Repair": {
-      "Good": 1
+      "Good": 2
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 1
@@ -191819,9 +191771,6 @@
     "ASC-M-Intaj Dynamic": {
       "Good": 1
     },
-    "ASRP-Kal care Service": {
-      "Good": 0
-    },
     "ASC-M-TELEPHONE STORE": {
       "Good": 1
     }
@@ -191880,9 +191829,6 @@
     "_material_grade": "A",
     "ASC-M-Intaj Dynamic": {
       "Good": 1
-    },
-    "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 0
     }
   },
   "12705324": {
@@ -194469,7 +194415,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 5
     }
   },
   "34200055": {
@@ -194549,7 +194495,7 @@
     "_material_group": "142",
     "_material_grade": "B",
     "L4 PCBA Repair": {
-      "Good": 64
+      "Good": 71
     },
     "Carlcare-Port-harcourt": {
       "Good": 3
@@ -194686,7 +194632,7 @@
     "_material_group": "142",
     "_material_grade": "B",
     "L4 PCBA Repair": {
-      "Good": 0
+      "Good": 3
     },
     "Carlcare-Port-harcourt": {
       "Good": 1
@@ -194879,7 +194825,7 @@
     "_material_group": "100",
     "_material_grade": "A",
     "Carlcare-Abuja": {
-      "Good": 1
+      "Good": 0
     }
   },
   "10064221": {
@@ -194919,7 +194865,7 @@
     "_material_group": "100",
     "_material_grade": "A",
     "Carlcare-Abuja": {
-      "Good": 1
+      "Good": 0
     }
   },
   "12705252": {
@@ -195058,7 +195004,7 @@
     "_material_group": "100",
     "_material_grade": "A",
     "Carlcare-Abuja": {
-      "Good": 1
+      "Good": 0
     }
   },
   "12709847": {
@@ -195347,7 +195293,7 @@
     "_material_group": "100",
     "_material_grade": "A",
     "Carlcare-Abuja": {
-      "Good": 1
+      "Good": 0
     }
   },
   "10088754": {
@@ -195501,6 +195447,9 @@
     "_material_grade": "B",
     "ASC-M-MIDAS TOUCH KANO": {
       "Good": 1
+    },
+    "Carlcare-Port-harcourt": {
+      "Good": 1
     }
   },
   "12708053": {
@@ -195540,6 +195489,19 @@
     "_material_group": "121",
     "_material_grade": "B",
     "ASC-M-Ifix Repair Hub": {
+      "Good": 1
+    }
+  },
+  "23001859": {
+    "_desc": "FPC Side Key KG7",
+    "_model": "KG7h 64+4",
+    "_brand": "TECNO-SP",
+    "_material_group": "230",
+    "_material_grade": "A",
+    "ASRP-Kal care Service": {
+      "Good": 1
+    },
+    "ASC-M-TELEPHONE STORE": {
       "Good": 1
     }
   },
@@ -196674,16 +196636,6 @@
       "Good": 1
     }
   },
-  "23001859": {
-    "_desc": "FPC Side Key KG7",
-    "_model": "KG7h 64+4",
-    "_brand": "TECNO-SP",
-    "_material_group": "230",
-    "_material_grade": "A",
-    "ASC-M-TELEPHONE STORE": {
-      "Good": 1
-    }
-  },
   "12705144": {
     "_desc": "174A FL(CTP+LCM) 6.56HD+ KG5K Black UHB",
     "_model": "KG5k 128+4",
@@ -197277,16 +197229,6 @@
       "Good": 1
     }
   },
-  "12110897": {
-    "_desc": "Homemade PCBA MB H897 K2 256G+12G V1.2",
-    "_model": "KJ6 256+12",
-    "_brand": "TECNO-SP",
-    "_material_group": "121",
-    "_material_grade": "A",
-    "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 1
-    }
-  },
   "10068116": {
     "_desc": "TECNO CM6 A1 EMLAKEGREEN MY HOM 256+8 UK",
     "_model": "CM6 256+8",
@@ -197425,16 +197367,6 @@
     "_material_grade": "A",
     "ASC-M-Crescita Global Resources Ltd": {
       "Good": 1
-    }
-  },
-  "12704999": {
-    "_desc": "174B FL(CTP+LCM) 6.67FHD+ CH9 Black OLED",
-    "_model": "CH9 256+8",
-    "_brand": "TECNO-SP",
-    "_material_group": "174",
-    "_material_grade": "B",
-    "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 0
     }
   },
   "12110766": {
