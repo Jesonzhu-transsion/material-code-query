@@ -1,74 +1,4 @@
 {
-  "12206485": {
-    "_desc": "PF 3in1 KM5 BLACK XG+DPT",
-    "_model": "KM5 256+8",
-    "_brand": "TECNO-SP",
-    "_material_group": "122",
-    "_material_grade": "A",
-    "NGSI03781-Gadgets Place Ng Ltd": {
-      "Good": 2
-    },
-    "Nigeria-MWH": {
-      "Good": 6
-    },
-    "Carlcare-Warri": {
-      "Good": 1
-    },
-    "ASC-M-Femtech Offa": {
-      "Good": 2
-    },
-    "L4 Device Repair": {
-      "Good": 0
-    },
-    "ASC-M-Bluegate Bamboo Ajah-TypeB": {
-      "Good": 1
-    },
-    "ASC-M-Midas Touch Sokoto": {
-      "Good": 1
-    },
-    "ASC-M-Midas Touch Lagos": {
-      "Good": 1
-    },
-    "ASC-M-Zikniks Enterprises Limited": {
-      "Good": 1
-    },
-    "ASC-M-Delink Matrix Lakowe": {
-      "Good": 5
-    },
-    "ASC-M-Adehero Service": {
-      "Good": 1
-    },
-    "ASC-M-Sgv Ict Ltd": {
-      "Good": 1
-    },
-    "ASC-M-Breva Enterprises Limited Ilorin": {
-      "Good": 0
-    },
-    "ASC-M-7village": {
-      "Good": 6
-    },
-    "Carlcare-Ibadan": {
-      "Good": 1
-    },
-    "ASC-M-Techwitch Ltd.": {
-      "Good": 1
-    },
-    "Carlcare-Abuja": {
-      "Good": 1
-    },
-    "ASC-M-Visco communication ltd": {
-      "Good": 1
-    },
-    "ASC-M-Triple Sea Integrated Services Ltd": {
-      "Good": 0
-    },
-    "Carlcare-Port-harcourt": {
-      "Good": 1
-    },
-    "ASC-M-Monday Mega Enterprise": {
-      "Good": 1
-    }
-  },
   "25002815": {
     "_desc": "PL Bat BL-58HI 5850mAh PK",
     "_model": "S688LN 128+8",
@@ -91,6 +21,9 @@
       "Good": 1
     },
     "Carlcare-Onitsha": {
+      "Good": 1
+    },
+    "ASC-M-Kraaft Technology & services": {
       "Good": 1
     },
     "ASC-M-Yisab Communication Nigeria": {
@@ -231,6 +164,9 @@
     "ASRP-Mosie Solid Hub": {
       "Good": 2
     },
+    "ASC-M-Yisab Communication Nigeria": {
+      "Good": 1
+    },
     "Carlcare-Kano": {
       "Good": 80
     },
@@ -329,173 +265,6 @@
       "Good": 1
     }
   },
-  "10308742": {
-    "_desc": "PowerBank itelMaxpower 600PFBlack By sea",
-    "_model": "Maxpower 600PF",
-    "_brand": "itel-Power Bank",
-    "_material_group": "103",
-    "_material_grade": "A",
-    "NGSI03781-Gadgets Place Ng Ltd": {
-      "Good": 1
-    },
-    "Nigeria-MWH": {
-      "Good": 0
-    },
-    "NGSI03851- ASC-M-Topnotch Tech Hub": {
-      "Good": 1
-    },
-    "ASC-M-Kraaft Technology & services": {
-      "Good": 1
-    },
-    "ASC-M-Zikniks Enterprises Limited": {
-      "Good": 1
-    },
-    "ASC-M-Greenfield Gadgets Solution Orlu": {
-      "Good": 1
-    },
-    "ASC-M-Bluegate Bamboo Mushin-TypeB": {
-      "Good": 1
-    },
-    "Carlcare-Port-harcourt": {
-      "Good": 3
-    },
-    "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 1
-    },
-    "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 2
-    }
-  },
-  "12115623": {
-    "_desc": "PCBA MB MS3002 A2 8M+8M V2.0",
-    "_model": "T455 8+8",
-    "_brand": "TECNO-FP",
-    "_material_group": "121",
-    "_material_grade": "A",
-    "NGSI03781-Gadgets Place Ng Ltd": {
-      "Good": 1
-    },
-    "Nigeria-MWH": {
-      "Good": 30
-    },
-    "ASC-M-Matga Service": {
-      "Good": 1
-    },
-    "NGSI03851- ASC-M-Topnotch Tech Hub": {
-      "Good": 2
-    },
-    "ASC-M-Great Mind Telecom Service": {
-      "Good": 2
-    },
-    "Carlcare-Warri": {
-      "Good": 1
-    },
-    "ASC-M-Greenfield Gadgets Solution Aba": {
-      "Good": 2
-    },
-    "Carlcare-Onitsha": {
-      "Good": 1
-    },
-    "ASC-M-Kraaft Technology & services": {
-      "Good": 1
-    },
-    "ASC-M-Femtech Offa": {
-      "Good": 4
-    },
-    "Carlcare-Kano": {
-      "Good": 3
-    },
-    "Carlcare-CV(Computer Village)": {
-      "Good": 24
-    },
-    "ASC-M-Haven Buddy Integrated Concept": {
-      "Good": 1
-    },
-    "ASC-M-Reedlim Global Enterprise Gombe": {
-      "Good": 1
-    },
-    "ASC-M-Zikniks Suleja": {
-      "Good": 2
-    },
-    "ASC-M-Greenfield Gadgets Solution Enugu": {
-      "Good": 4
-    },
-    "ASC-M-Greenfield Gadgets Solution Nsukka": {
-      "Good": 1
-    },
-    "ASC-M-Midas Touch Sokoto": {
-      "Good": 2
-    },
-    "ASC-M-Beecasual Ventures": {
-      "Good": 2
-    },
-    "ASC-M-Zikniks Enterprises Limited": {
-      "Good": 1
-    },
-    "Carlcare-Benin": {
-      "Good": 2
-    },
-    "ASC-M-Haslida Concept": {
-      "Good": 1
-    },
-    "ASC-M-Midas Touch Akure": {
-      "Good": 3
-    },
-    "ASC-M-Device Hub Limited": {
-      "Good": 1
-    },
-    "ASC-M-Greenfield Gadgets Solution Orlu": {
-      "Good": 1
-    },
-    "ASC-M-Carosammy Concept Ltd": {
-      "Good": 8
-    },
-    "ASC-M-Sixth Sixth Technologies": {
-      "Good": 1
-    },
-    "ASC-M-Greenfield Gadgets Solution Calabar": {
-      "Good": 1
-    },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
-    },
-    "ASC-M-MMS Dot Global Ventures Limited": {
-      "Good": 1
-    },
-    "Carlcare-Ibadan": {
-      "Good": 1
-    },
-    "ASC-M-Midas touch Jos": {
-      "Good": 1
-    },
-    "Carlcare-Abuja": {
-      "Good": 2
-    },
-    "ASC-M-Neyo Multi Global Concept": {
-      "Good": 2
-    },
-    "ASC-M-Ifix Repair Hub": {
-      "Good": 2
-    },
-    "ASC-M-Visco communication ltd": {
-      "Good": 1
-    },
-    "ASC-M-TELEPHONE STORE": {
-      "Good": 1
-    },
-    "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 1
-    },
-    "ASC-M-New Moon Unique Link": {
-      "Good": 2
-    },
-    "ASC-M-Monday Mega Enterprise": {
-      "Good": 2
-    },
-    "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 4
-    }
-  },
   "25002542": {
     "_desc": "PL Bat BL-58HI 5850mAh CB",
     "_model": "P673L 128+4",
@@ -531,298 +300,6 @@
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 2
-    }
-  },
-  "12206467": {
-    "_desc": "PF 3in1 KM4 BLACK GZ",
-    "_model": "KM4 64+3",
-    "_brand": "TECNO-SP",
-    "_material_group": "122",
-    "_material_grade": "A",
-    "NGSI03781-Gadgets Place Ng Ltd": {
-      "Good": 2
-    },
-    "Nigeria-MWH": {
-      "Good": 3
-    },
-    "ASC-M-Matga Service": {
-      "Good": 4
-    },
-    "ASC-M-KONAMI": {
-      "Good": 0
-    },
-    "Carlcare-Warri": {
-      "Good": 6
-    },
-    "Carlcare-Onitsha": {
-      "Good": 5
-    },
-    "ASC-M-Kraaft Technology & services": {
-      "Good": 1
-    },
-    "ASC-M-Don-Yellow Tech": {
-      "Good": 1
-    },
-    "ASC-M-Femtech Offa": {
-      "Good": 1
-    },
-    "Carlcare-Kano": {
-      "Good": 16
-    },
-    "Carlcare-CV(Computer Village)": {
-      "Good": 7
-    },
-    "ASC-M-Innive Technologies Ikotun": {
-      "Good": 1
-    },
-    "ASC-M-Greenfield Gadgets Solution Nsukka": {
-      "Good": 1
-    },
-    "ASC-M-Bluegate Bamboo Ajah-TypeB": {
-      "Good": 1
-    },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
-    },
-    "ASC-M-Midas Touch Lagos": {
-      "Good": 6
-    },
-    "Carlcare-Benin": {
-      "Good": 9
-    },
-    "ASC-M-Device Hub Limited": {
-      "Good": 1
-    },
-    "ASC-M-Delink Matrix Lakowe": {
-      "Good": 10
-    },
-    "ASC-M-Delinks Matrix Ikorodu": {
-      "Good": 8
-    },
-    "ASC-M-Greenfield Gadgets Solution Calabar": {
-      "Good": 1
-    },
-    "ASC-M-Breva Enterprises Limited Ilorin": {
-      "Good": 1
-    },
-    "ASC-M-7village": {
-      "Good": 2
-    },
-    "Carlcare-Ibadan": {
-      "Good": 4
-    },
-    "ASC-M-Smartphone Global Dutse": {
-      "Good": 1
-    },
-    "Carlcare-Abuja": {
-      "Good": 11
-    },
-    "ASC-M-Midas Touch Kaduna": {
-      "Good": 8
-    },
-    "NGSI03761-D'Care Concept Limited(Amukoko)": {
-      "Good": 1
-    },
-    "ASC-M-MIDAS TOUCH KANO": {
-      "Good": 2
-    },
-    "ASC-M-Neyo Multi Global Concept": {
-      "Good": 1
-    },
-    "ASC-M-Ifix Repair Hub": {
-      "Good": 6
-    },
-    "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
-    },
-    "Carlcare-Lagos Victoria Island(3chub)": {
-      "Good": 4
-    },
-    "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 1
-    },
-    "Carlcare-Port-harcourt": {
-      "Good": 3
-    },
-    "NGSI03772-Klanyjay Services Brand(Giwa)": {
-      "Good": 1
-    },
-    "ASC-M-Greenfield Gadgets Solution Uyo": {
-      "Good": 1
-    },
-    "ASC-M-Otonadia Limited": {
-      "Good": 3
-    }
-  },
-  "25002239": {
-    "_desc": "Aluminium shell battery BL-20NT 2000mAh CB HT",
-    "_model": "S501 16+8",
-    "_brand": "TECNO-FP",
-    "_material_group": "250",
-    "_material_grade": "A",
-    "NGSI03781-Gadgets Place Ng Ltd": {
-      "Good": 1
-    },
-    "Nigeria-MWH": {
-      "Good": 281
-    },
-    "ASC-M-Jenzabar Limited": {
-      "Good": 1
-    },
-    "Carlcare-Kano": {
-      "Good": 1
-    },
-    "Carlcare-CV(Computer Village)": {
-      "Good": 6
-    },
-    "ASC-M-Zikniks Enterprises Limited": {
-      "Good": 0
-    },
-    "ASC-M-Midas Touch Akure": {
-      "Good": 2
-    },
-    "ASC-M-Device Hub Limited": {
-      "Good": 1
-    },
-    "ASC-M-Carosammy Concept Ltd": {
-      "Good": 6
-    },
-    "ASC-Ets Technology World": {
-      "Good": 2
-    },
-    "ASC-M-Greenfield Gadgets Solution Calabar": {
-      "Good": 1
-    },
-    "Carlcare-Abuja": {
-      "Good": 2
-    },
-    "ASC-M-Triple Sea Integrated Services Ltd": {
-      "Good": 1
-    },
-    "ASC-M-Innive Technologies (Itel Homes)": {
-      "Good": 1
-    }
-  },
-  "12206959": {
-    "_desc": "PF 3in1 S688LN BLUSH PINK GOLD",
-    "_model": "S688LN 128+8",
-    "_brand": "itel-SP",
-    "_material_group": "122",
-    "_material_grade": "A",
-    "NGSI03781-Gadgets Place Ng Ltd": {
-      "Good": 2
-    },
-    "ASC-M-Matga Service": {
-      "Good": 4
-    },
-    "ASC-M-Greenfield Gadgets Solution Aba": {
-      "Good": 3
-    },
-    "ASC-M-Greenfield Gadgets Solution Enugu": {
-      "Good": 1
-    },
-    "ASC-M-Midas Touch Akure": {
-      "Good": 1
-    },
-    "ASC-M-Greenfield Gadgets Solution Orlu": {
-      "Good": 1
-    },
-    "ASC-M-MMS Dot Global Ventures Limited": {
-      "Good": 1
-    },
-    "Carlcare-Ibadan": {
-      "Good": 1
-    },
-    "ASC-M-Midas touch Jos": {
-      "Good": 1
-    },
-    "Carlcare-Port-harcourt": {
-      "Good": 2
-    }
-  },
-  "17401941": {
-    "_desc": "Incell 6.67 HD+ H HKC a-Si BLACK",
-    "_model": "KM4 64+3",
-    "_brand": "TECNO-SP",
-    "_material_group": "174",
-    "_material_grade": "A",
-    "NGSI03781-Gadgets Place Ng Ltd": {
-      "Good": 1
-    },
-    "ASC-M-Greenfield Gadgets Solution Aba": {
-      "Good": 1
-    },
-    "ASC-M-Jenzabar Limited": {
-      "Good": 1
-    },
-    "ASRP-T.Comm Surulere": {
-      "Good": 1
-    },
-    "ASC-M-Femtech Offa": {
-      "Good": 8
-    },
-    "Carlcare-Kano": {
-      "Good": 1
-    },
-    "ASRP-T.Comm": {
-      "Good": 1
-    },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 7
-    },
-    "ASC-M-Midas Touch Sokoto": {
-      "Good": 1
-    },
-    "ASC-M-Beecasual Ventures": {
-      "Good": 1
-    },
-    "ASC-M-Carosammy Concept Ltd": {
-      "Good": 4
-    },
-    "ASC-M-Maxwell Telecoms Nig Ents.": {
-      "Good": 1
-    },
-    "ASC-M-Zedglobal Services": {
-      "Good": 1
-    },
-    "ASC-M-Sgv Ict Ltd": {
-      "Good": 3
-    },
-    "ASC-M-Breva Enterprises Limited Ilorin": {
-      "Good": 1
-    },
-    "Carlcare-Ibadan": {
-      "Good": 5
-    },
-    "L4 PCBA Repair": {
-      "Good": 1
-    },
-    "Carlcare-Abuja": {
-      "Good": 2
-    },
-    "ASC-M-Ifix Repair Hub": {
-      "Good": 6
-    },
-    "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
-    },
-    "ASC-M-Triple Sea Integrated Services Ltd": {
-      "Good": 1
-    },
-    "Carlcare-Port-harcourt": {
-      "Good": 1
-    },
-    "ASC-M-Greenfield Gadgets Solution Uyo": {
-      "Good": 4
-    },
-    "ASC-M-Otonadia Limited": {
-      "Good": 1
-    },
-    "ASC-M-Innive Technologies Alaba": {
-      "Good": 4
-    },
-    "ASC-M-Monday Mega Enterprise": {
-      "Good": 1
     }
   },
   "12104559": {
@@ -1048,9 +525,6 @@
     "ASC-M-Matga Service": {
       "Good": 1
     },
-    "NGSI03851- ASC-M-Topnotch Tech Hub": {
-      "Good": 1
-    },
     "Carlcare-Warri": {
       "Good": 4
     },
@@ -1116,9 +590,6 @@
     },
     "ASC-M-Midas Touch Kaduna": {
       "Good": 4
-    },
-    "ASC-M-Neyo Multi Global Concept": {
-      "Good": 1
     },
     "ASC-M-Ifix Repair Hub": {
       "Good": 5
@@ -1262,9 +733,6 @@
       "Good": 6
     },
     "Carlcare-Abuja": {
-      "Good": 1
-    },
-    "ASC-M-Bluegate Bamboo Mushin-TypeB": {
       "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
@@ -1475,9 +943,6 @@
     "Carlcare-Benin": {
       "Good": 1
     },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
-    },
     "ASC-M-Alams Tech Global": {
       "Good": 1
     },
@@ -1581,9 +1046,6 @@
     },
     "ASC-M-Midas Touch Kaduna": {
       "Good": 4
-    },
-    "ASC-M-Sulit Hub": {
-      "Good": 1
     },
     "ASC-M-Innive Technologies Alaba": {
       "Good": 1
@@ -2294,6 +1756,9 @@
     "Nigeria-MWH": {
       "Good": 2
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
     "Carlcare-Kano": {
       "Good": 1
     },
@@ -2439,9 +1904,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 41
-    },
-    "ASC-M-Monday Mega Enterprise": {
-      "Good": 1
     }
   },
   "15201114": {
@@ -2522,7 +1984,7 @@
       "Good": 0
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     }
   },
   "38104883": {
@@ -2929,7 +2391,7 @@
       "Good": 1
     },
     "ASC-M-Kraaft Technology & services": {
-      "Good": 1
+      "Good": 2
     },
     "Carlcare-Kano": {
       "Good": 1
@@ -3220,6 +2682,9 @@
     "Carlcare-Onitsha": {
       "Good": 1
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
+    },
     "Carlcare-CV(Computer Village)": {
       "Good": 12
     },
@@ -3335,9 +2800,6 @@
     "Carlcare-Ibadan": {
       "Good": 4
     },
-    "ASC-M-Smartphone Global Dutse": {
-      "Good": 1
-    },
     "Carlcare-Abuja": {
       "Good": 1
     },
@@ -3451,9 +2913,6 @@
     },
     "Carlcare-Kano": {
       "Good": 5
-    },
-    "ASC-M-Gifted hands Tech": {
-      "Good": 1
     }
   },
   "37300983": {
@@ -3568,7 +3027,7 @@
       "Good": 3
     },
     "ASC-M-Kraaft Technology & services": {
-      "Good": 2
+      "Good": 4
     },
     "ASC-M-Golden Eagle Technology Limited Festac": {
       "Good": 1
@@ -5203,7 +4662,7 @@
     "_material_group": "193",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 90
+      "Good": 89
     },
     "Carlcare-Kano": {
       "Good": 19
@@ -5975,7 +5434,7 @@
       "Good": 1
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     }
   },
   "38106896": {
@@ -7276,7 +6735,7 @@
       "Good": 7
     },
     "ASC-M-Kraaft Technology & services": {
-      "Good": 1
+      "Good": 3
     },
     "Carlcare-Kano": {
       "Good": 13
@@ -7285,7 +6744,7 @@
       "Good": 22
     },
     "ASC-M-Haven Buddy Integrated Concept": {
-      "Good": 6
+      "Good": 5
     },
     "ASRP-T.Comm": {
       "Good": 3
@@ -7336,10 +6795,7 @@
       "Good": 1
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 2
-    },
-    "ASC-M-Visco communication ltd": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 10
@@ -7913,9 +7369,6 @@
     "Carlcare-Benin": {
       "Good": 3
     },
-    "ASRP-REWJIDO UNIVERSAL SERVICES": {
-      "Good": 1
-    },
     "ASC-M-Breva Enterprises Limited Ilorin": {
       "Good": 1
     },
@@ -8387,9 +7840,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 42
-    },
-    "ASC-M-MMS Dot Global Ventures Limited": {
-      "Good": 1
     },
     "L4 PCBA Repair": {
       "Good": 1
@@ -9668,9 +9118,6 @@
     "ASC-M-Matga Service": {
       "Good": 2
     },
-    "ASC-M-Golden Eagle Technology Limited Festac": {
-      "Good": 1
-    },
     "Carlcare-Benin": {
       "Good": 1
     }
@@ -10061,9 +9508,6 @@
     },
     "ASC-Ets Technology World": {
       "Good": 2
-    },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
     },
     "ASC-M-Adehero Service": {
       "Good": 2
@@ -10983,9 +10427,6 @@
     "Carlcare-Kano": {
       "Good": 1
     },
-    "ASC-M-Haven Buddy Integrated Concept": {
-      "Good": 1
-    },
     "ASC-M-Innive Technologies Ikotun": {
       "Good": 1
     },
@@ -11506,9 +10947,6 @@
     "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 1
     },
-    "ASC-M-MMS Dot Global Ventures Limited": {
-      "Good": 1
-    },
     "ASC-M-Ustaz Exclusive Stores": {
       "Good": 1
     },
@@ -11534,7 +10972,7 @@
       "Good": 3
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 3
+      "Good": 2
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 1
@@ -11581,9 +11019,6 @@
     },
     "ASRP-T.Comm": {
       "Good": 2
-    },
-    "ASRP-Snappy Fix": {
-      "Good": 1
     },
     "ASC-M-Intaj Dynamic": {
       "Good": 1
@@ -11823,9 +11258,6 @@
     },
     "ASC-M-Intaj Dynamic": {
       "Good": 2
-    },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
     },
     "Carlcare-Benin": {
       "Good": 5
@@ -12316,6 +11748,9 @@
     },
     "Carlcare-Onitsha": {
       "Good": 1
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
     },
     "Carlcare-Ibadan": {
       "Good": 1
@@ -12913,9 +12348,6 @@
     },
     "Carlcare-Benin": {
       "Good": 1
-    },
-    "NGSI03761-D'Care Concept Limited(Amukoko)": {
-      "Good": 1
     }
   },
   "15700062": {
@@ -13365,6 +12797,9 @@
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 2
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 4
+    },
     "ASC-M-Femtech Offa": {
       "Good": 1
     },
@@ -13587,9 +13022,6 @@
     "ASC-Ets Technology World": {
       "Good": 2
     },
-    "ASC-M-Switrat Limited": {
-      "Good": 1
-    },
     "Carlcare-Ibadan": {
       "Good": 2
     },
@@ -13772,9 +13204,6 @@
     "Carlcare-Benin": {
       "Good": 5
     },
-    "ASRP-Harizonal & Sons Communication": {
-      "Good": 1
-    },
     "ASC-M-Delink Matrix Lakowe": {
       "Good": 4
     },
@@ -13813,9 +13242,6 @@
     },
     "Carlcare-Port-harcourt": {
       "Good": 6
-    },
-    "ASC-M-New Moon Unique Link": {
-      "Good": 3
     },
     "ASC-M-Olumajek IT Continental Mowe": {
       "Good": 1
@@ -15238,9 +14664,6 @@
     "Carlcare-CV(Computer Village)": {
       "Good": 3
     },
-    "ASRP-Snappy Fix": {
-      "Good": 1
-    },
     "L4 Device Repair": {
       "Good": 1
     },
@@ -15853,9 +15276,6 @@
     },
     "L4 Device Repair": {
       "Good": 1
-    },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 3
     },
     "ASC-M-7village": {
       "Good": 3
@@ -16654,6 +16074,9 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 15
+    },
+    "ASC-M-Zedglobal Services": {
+      "Good": 1
     }
   },
   "10317111": {
@@ -16878,9 +16301,6 @@
     },
     "L4 Device Repair": {
       "Good": 1
-    },
-    "ASC-M-New Moon Unique Link": {
-      "Good": 2
     }
   },
   "12704526": {
@@ -17493,9 +16913,6 @@
     "Nigeria-MWH": {
       "Good": 23
     },
-    "ASC-M-Yisab Communication Nigeria": {
-      "Good": 1
-    },
     "Carlcare-Kano": {
       "Good": 7
     },
@@ -17520,9 +16937,6 @@
     "ASC-Ets Technology World": {
       "Good": 2
     },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
-    },
     "Carlcare-Ibadan": {
       "Good": 4
     },
@@ -17536,9 +16950,6 @@
       "Good": 1
     },
     "Carlcare-Port-harcourt": {
-      "Good": 1
-    },
-    "ASRP-SmartPhone Global": {
       "Good": 1
     },
     "ASC-M-Monday Mega Enterprise": {
@@ -18217,14 +17628,8 @@
     "Carlcare-CV(Computer Village)": {
       "Good": 2
     },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
-    },
     "ASC-M-Midas Touch Akure": {
       "Good": 1
-    },
-    "ASC-M-Device Hub Limited": {
-      "Good": 2
     },
     "ASC-M-Carosammy Concept Ltd": {
       "Good": 1
@@ -18731,7 +18136,7 @@
       "Good": 1
     },
     "ASC-M-Femtech Offa": {
-      "Good": 76
+      "Good": 73
     },
     "Carlcare-Kano": {
       "Good": 112
@@ -18821,7 +18226,7 @@
       "Good": 10
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 181
+      "Good": 178
     },
     "Carlcare-Port-harcourt": {
       "Good": 10
@@ -18917,17 +18322,11 @@
     "ASC-M-Carosammy Concept Ltd": {
       "Good": 1
     },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
-    },
     "ASC-M-7village": {
       "Good": 10
     },
     "Carlcare-Ibadan": {
       "Good": 0
-    },
-    "ASRP-Ajele Communication(Yaba Tech)": {
-      "Good": 2
     },
     "ASC-M-Bluegate Bamboo Mushin-TypeB": {
       "Good": 2
@@ -18936,7 +18335,7 @@
       "Good": 2
     },
     "ASC-M-New Moon Unique Link": {
-      "Good": 2
+      "Good": 1
     }
   },
   "37200420": {
@@ -19274,7 +18673,7 @@
   },
   "37600967": {
     "_desc": "Composite card holder A676L NIGHTLY BLUE V1 HXD N W06",
-    "_model": "A6611L 64+2",
+    "_model": "A676L 128+3",
     "_brand": "itel-SP",
     "_material_group": "235",
     "_material_grade": "A",
@@ -19768,13 +19167,7 @@
     "Nigeria-MWH": {
       "Good": 0
     },
-    "ASC-M-Matga Service": {
-      "Good": 1
-    },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
-      "Good": 1
-    },
-    "ASC-M-Grispsense Solution Limited": {
       "Good": 1
     },
     "Carlcare-Warri": {
@@ -19790,7 +19183,7 @@
       "Good": 1
     },
     "ASC-M-Kraaft Technology & services": {
-      "Good": 2
+      "Good": 3
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 4
@@ -19804,9 +19197,6 @@
     "L4 Device Repair": {
       "Good": 2
     },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 1
-    },
     "ASC-M-Midas Touch Sokoto": {
       "Good": 6
     },
@@ -19815,9 +19205,6 @@
     },
     "ASC-M-Device Hub Limited": {
       "Good": 3
-    },
-    "ASRP-Harizonal & Sons Communication": {
-      "Good": 1
     },
     "ASC-M-Delink Matrix Lakowe": {
       "Good": 6
@@ -20383,10 +19770,7 @@
       "Good": 6
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 2
-    },
-    "ASC-M-Visco communication ltd": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 5
@@ -21280,7 +20664,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 2
     },
     "Benin-MWH": {
       "Good": 3
@@ -21290,6 +20674,9 @@
     },
     "L4 Device Repair": {
       "Good": 13
+    },
+    "ASC-M-Device Hub Limited": {
+      "Good": 1
     },
     "ASC-M-Midas touch Jos": {
       "Good": 1
@@ -21346,9 +20733,6 @@
       "Good": 1
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
-    },
-    "ASC-M-Monday Mega Enterprise": {
       "Good": 1
     }
   },
@@ -22958,9 +22342,6 @@
     "Nigeria-MWH": {
       "Good": 1
     },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
-    },
     "ASC-M-TELEPHONE STORE": {
       "Good": 1
     }
@@ -23076,6 +22457,70 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 5
+    }
+  },
+  "12206485": {
+    "_desc": "PF 3in1 KM5 BLACK XG+DPT",
+    "_model": "KM5 256+8",
+    "_brand": "TECNO-SP",
+    "_material_group": "122",
+    "_material_grade": "A",
+    "Nigeria-MWH": {
+      "Good": 6
+    },
+    "Carlcare-Warri": {
+      "Good": 1
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 2
+    },
+    "L4 Device Repair": {
+      "Good": 0
+    },
+    "ASC-M-Bluegate Bamboo Ajah-TypeB": {
+      "Good": 1
+    },
+    "ASC-M-Midas Touch Sokoto": {
+      "Good": 1
+    },
+    "ASC-M-Midas Touch Lagos": {
+      "Good": 1
+    },
+    "ASC-M-Zikniks Enterprises Limited": {
+      "Good": 1
+    },
+    "ASC-M-Delink Matrix Lakowe": {
+      "Good": 3
+    },
+    "ASC-M-Adehero Service": {
+      "Good": 1
+    },
+    "ASC-M-Sgv Ict Ltd": {
+      "Good": 1
+    },
+    "ASC-M-Breva Enterprises Limited Ilorin": {
+      "Good": 0
+    },
+    "ASC-M-7village": {
+      "Good": 6
+    },
+    "Carlcare-Ibadan": {
+      "Good": 1
+    },
+    "ASC-M-Techwitch Ltd.": {
+      "Good": 1
+    },
+    "Carlcare-Abuja": {
+      "Good": 1
+    },
+    "ASC-M-Triple Sea Integrated Services Ltd": {
+      "Good": 0
+    },
+    "Carlcare-Port-harcourt": {
+      "Good": 1
+    },
+    "ASC-M-Monday Mega Enterprise": {
+      "Good": 1
     }
   },
   "10301463": {
@@ -24977,10 +24422,10 @@
     "Nigeria-MWH": {
       "Good": 1
     },
-    "Carlcare-CV(Computer Village)": {
-      "Good": 0
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
     },
-    "ASC-M-Switrat Limited": {
+    "Carlcare-CV(Computer Village)": {
       "Good": 0
     },
     "ASC-M-Adehero Service": {
@@ -26593,9 +26038,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 1
-    },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
     }
   },
   "23002870": {
@@ -26619,6 +26061,9 @@
     },
     "ASC-M-Innive Technologies Ikotun": {
       "Good": 3
+    },
+    "ASC-M-Midas Touch Akure": {
+      "Good": 1
     },
     "ASC-M-Breva Enterprises Limited Ilorin": {
       "Good": 1
@@ -26828,6 +26273,9 @@
     "Carlcare-Onitsha": {
       "Good": 4
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
     "Carlcare-CV(Computer Village)": {
       "Good": 3
     },
@@ -26921,9 +26369,6 @@
     },
     "ASC-M-Innive Technologies (Itel Homes)": {
       "Good": 9
-    },
-    "ASC-M-Gifted hands Tech": {
-      "Good": 1
     }
   },
   "37600915": {
@@ -27160,9 +26605,6 @@
       "Good": 3
     },
     "Carlcare-Abuja": {
-      "Good": 1
-    },
-    "NGSI03772-Klanyjay Services Brand(Giwa)": {
       "Good": 1
     },
     "ASC-M-Monday Mega Enterprise": {
@@ -28436,9 +27878,6 @@
     "Carlcare-CV(Computer Village)": {
       "Good": 3
     },
-    "ASRP-Snappy Fix": {
-      "Good": 1
-    },
     "Carlcare-Benin": {
       "Good": 2
     }
@@ -29583,9 +29022,6 @@
     "Nigeria-MWH": {
       "Good": 22
     },
-    "ASRP-Shodytech": {
-      "Good": 1
-    },
     "Carlcare-Ibadan": {
       "Good": 2
     }
@@ -29965,9 +29401,6 @@
     "Carlcare-Warri": {
       "Good": 3
     },
-    "ASC-M-Ju'Mike Global Telecommunication": {
-      "Good": 1
-    },
     "ASRP-T.Comm": {
       "Good": 1
     },
@@ -29976,9 +29409,6 @@
     },
     "ASC-M-Greenfield Gadgets Solution Nsukka": {
       "Good": 2
-    },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 1
     },
     "Carlcare-Benin": {
       "Good": 1
@@ -30012,6 +29442,9 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
+      "Good": 1
+    },
+    "ASC-M-Kraaft Technology & services": {
       "Good": 1
     },
     "ASRP-T.Comm": {
@@ -30362,6 +29795,9 @@
     },
     "Carlcare-Onitsha": {
       "Good": 3
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
     },
     "Carlcare-Kano": {
       "Good": 3
@@ -31205,6 +30641,9 @@
     },
     "Carlcare-Onitsha": {
       "Good": 4
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
     },
     "ASC-M-Device Hub Limited": {
       "Good": 1
@@ -32628,7 +32067,7 @@
       "Good": 10
     },
     "ASC-M-Great Mind Telecom Service": {
-      "Good": 3
+      "Good": 4
     },
     "Carlcare-Warri": {
       "Good": 3
@@ -32710,9 +32149,6 @@
     },
     "Carlcare-Port-harcourt": {
       "Good": 5
-    },
-    "NGSI03752-IF-Tech Nigeria Limited(Shagamu)": {
-      "Good": 1
     },
     "ASC-M-TELEPHONE STORE": {
       "Good": 3
@@ -33524,6 +32960,9 @@
     "Carlcare-Ibadan": {
       "Good": 1
     },
+    "ASC-M-Grand Venadum Resource Limited": {
+      "Good": 1
+    },
     "ASC-M-MIDAS TOUCH KANO": {
       "Good": 1
     },
@@ -34090,9 +33529,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 6
-    },
-    "ASC-M-Ju'Mike Global Ifo": {
-      "Good": 1
     }
   },
   "12703303": {
@@ -34379,9 +33815,6 @@
     "L4 Device Repair": {
       "Good": 4
     },
-    "ASC-M-Next Care Sabo": {
-      "Good": 1
-    },
     "Carlcare-Ibadan": {
       "Good": 1
     }
@@ -34542,9 +33975,6 @@
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
       "Good": 2
-    },
-    "ASC-M-Sulit Hub": {
-      "Good": 1
     },
     "ASRP-SmartPhone Global": {
       "Good": 1
@@ -35330,7 +34760,7 @@
       "Good": 1
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     }
   },
   "37400208": {
@@ -35651,6 +35081,9 @@
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 3
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
     },
     "Carlcare-Kano": {
       "Good": 1
@@ -36286,9 +35719,6 @@
     "ASC-M-Haslida Concept": {
       "Good": 1
     },
-    "ASC-M-Device Hub Limited": {
-      "Good": 2
-    },
     "ASC-M-Delink Matrix Lakowe": {
       "Good": 8
     },
@@ -36541,6 +35971,9 @@
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 1
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
     },
     "ASC-M-Femtech Offa": {
       "Good": 1
@@ -36968,6 +36401,9 @@
       "Good": 3
     },
     "Carlcare-Onitsha": {
+      "Good": 2
+    },
+    "ASC-M-Kraaft Technology & services": {
       "Good": 2
     },
     "ASC-M-Femtech Offa": {
@@ -39515,7 +38951,7 @@
       "Good": 1
     },
     "ASC-M-MMS Dot Global Ventures Limited": {
-      "Good": 7
+      "Good": 5
     },
     "ASC-M-Adehero Service": {
       "Good": 6
@@ -39560,7 +38996,7 @@
       "Good": 3
     },
     "ASC-M-Triple Sea Integrated Services Ltd": {
-      "Good": 1
+      "Good": 3
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 1
@@ -40225,9 +39661,6 @@
     "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 1
     },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
-    },
     "ASC-M-MMS Dot Global Ventures Limited": {
       "Good": 1
     },
@@ -40330,6 +39763,9 @@
     "Carlcare-Onitsha": {
       "Good": 1
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
+    },
     "Carlcare-Kano": {
       "Good": 3
     },
@@ -40361,9 +39797,6 @@
       "Good": 1
     },
     "Carlcare-Port-harcourt": {
-      "Good": 2
-    },
-    "NGSI03772-Klanyjay Services Brand(Giwa)": {
       "Good": 2
     },
     "ASRP-SmartPhone Global": {
@@ -40658,9 +40091,6 @@
       "Good": 3
     },
     "ASC-M-Haven Buddy Integrated Concept": {
-      "Good": 1
-    },
-    "ASC-M-Golden Eagle Technology Limited Festac": {
       "Good": 1
     },
     "ASC-M-Intaj Dynamic": {
@@ -41394,9 +40824,6 @@
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
-    },
-    "ASC-M-Zikniks Suleja": {
       "Good": 1
     },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
@@ -42160,6 +41587,9 @@
     "Carlcare-Onitsha": {
       "Good": 2
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
     "Carlcare-Kano": {
       "Good": 23
     },
@@ -42258,9 +41688,6 @@
     "ASC-M-MMS Dot Global Ventures Limited": {
       "Good": 2
     },
-    "ASRP-KD distribution & service": {
-      "Good": 1
-    },
     "ASC-M-Adehero Service": {
       "Good": 4
     },
@@ -42333,9 +41760,6 @@
     },
     "Carlcare-Ibadan": {
       "Good": 17
-    },
-    "ASC-M-Darigo 03 Communication Ltd": {
-      "Good": 1
     },
     "Carlcare-Abuja": {
       "Good": 36
@@ -42681,7 +42105,7 @@
       "Good": 1
     },
     "ASC-M-Kraaft Technology & services": {
-      "Good": 1
+      "Good": 3
     },
     "Carlcare-Kano": {
       "Good": 6
@@ -42691,9 +42115,6 @@
     },
     "ASC-M-Greenfield Gadgets Solution Nsukka": {
       "Good": 2
-    },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
     },
     "Carlcare-Benin": {
       "Good": 5
@@ -44394,9 +43815,6 @@
     },
     "L4 Device Repair": {
       "Good": 2
-    },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 1
     },
     "ASC-M-Midas Touch Sokoto": {
       "Good": 3
@@ -46237,7 +45655,7 @@
       "Good": 1
     },
     "ASC-M-Grand Venadum Resource Limited": {
-      "Good": 1
+      "Good": 2
     },
     "Carlcare-Abuja": {
       "Good": 2
@@ -46603,9 +46021,6 @@
     "Nigeria-MWH": {
       "Good": 1
     },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
-    },
     "ASC-M-Neyo Multi Global Concept": {
       "Good": 1
     }
@@ -46923,7 +46338,7 @@
       "Good": 2
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 2
@@ -47192,9 +46607,6 @@
     "L4 PCBA Repair": {
       "Good": 2
     },
-    "ASRP-Ajele Communication(Yaba Tech)": {
-      "Good": 2
-    },
     "Carlcare-Abuja": {
       "Good": 1
     },
@@ -47336,7 +46748,7 @@
       "Good": 0
     },
     "ASC-M-Midas Touch Akure": {
-      "Good": 3
+      "Good": 4
     },
     "ASC-M-Breva Enterprises Limited Ilorin": {
       "Good": 1
@@ -48145,9 +47557,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 26
-    },
-    "NGSI03851- ASC-M-Topnotch Tech Hub": {
-      "Good": 2
     },
     "ASC-M-Great Mind Telecom Service": {
       "Good": 1
@@ -49820,6 +49229,9 @@
     "Nigeria-MWH": {
       "Good": 1
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
+    },
     "ASC-M-Haven Buddy Integrated Concept": {
       "Good": 1
     },
@@ -49911,11 +49323,14 @@
     "ASRP-Mosie Solid Hub": {
       "Good": 2
     },
+    "ASC-M-Yisab Communication Nigeria": {
+      "Good": 3
+    },
     "ASC-M-Don-Yellow Tech": {
       "Good": 1
     },
     "ASC-M-Femtech Offa": {
-      "Good": 35
+      "Good": 34
     },
     "Carlcare-Kano": {
       "Good": 243
@@ -50032,7 +49447,7 @@
       "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 126
+      "Good": 125
     },
     "Carlcare-Port-harcourt": {
       "Good": 359
@@ -50173,9 +49588,6 @@
       "Good": 3
     },
     "Carlcare-Onitsha": {
-      "Good": 1
-    },
-    "ASC-M-Greenfield Gadgets Solution Nsukka": {
       "Good": 1
     }
   },
@@ -50581,9 +49993,6 @@
     },
     "ASC-M-Delinks Matrix Ikorodu": {
       "Good": 11
-    },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
     },
     "ASC-M-Adehero Service": {
       "Good": 3
@@ -51877,9 +51286,6 @@
       "Good": 67
     },
     "ASC-M-MMS Dot Global Ventures Limited": {
-      "Good": 1
-    },
-    "ASRP-KD distribution & service": {
       "Good": 1
     },
     "Carlcare-Abuja": {
@@ -53855,9 +53261,6 @@
     "Nigeria-MWH": {
       "Good": 40
     },
-    "ASRP-Snappy Fix": {
-      "Good": 1
-    },
     "L4 Device Repair": {
       "Good": 2
     }
@@ -54213,6 +53616,9 @@
     },
     "Benin-MWH": {
       "Good": 1
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
@@ -54755,6 +54161,9 @@
     "Nigeria-MWH": {
       "Good": 4
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
     },
@@ -54892,7 +54301,7 @@
       "Good": 1
     },
     "ASC-Ets Technology World": {
-      "Good": 1
+      "Good": 2
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 1
@@ -55014,9 +54423,6 @@
       "Good": 1
     },
     "Carlcare-Ibadan": {
-      "Good": 1
-    },
-    "ASC-M-Visco communication ltd": {
       "Good": 1
     }
   },
@@ -55796,9 +55202,6 @@
     "ASRP-T.Comm": {
       "Good": 2
     },
-    "ASC-M-Zikniks Suleja": {
-      "Good": 1
-    },
     "L4 Device Repair": {
       "Good": 3
     },
@@ -55827,7 +55230,7 @@
       "Good": 2
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Triple Sea Integrated Services Ltd": {
       "Good": 0
@@ -56059,7 +55462,7 @@
       "Good": 1
     },
     "ASC-M-MMS Dot Global Ventures Limited": {
-      "Good": 5
+      "Good": 4
     },
     "Carlcare-Ibadan": {
       "Good": 3
@@ -56495,9 +55898,6 @@
     "ASC-M-Haven Buddy Integrated Concept": {
       "Good": 1
     },
-    "ASRP-Snappy Fix": {
-      "Good": 1
-    },
     "L4 Device Repair": {
       "Good": 2
     },
@@ -56736,9 +56136,6 @@
       "Good": 1
     },
     "Carlcare-Benin": {
-      "Good": 1
-    },
-    "ASRP-SmartPhone Global": {
       "Good": 1
     }
   },
@@ -57459,6 +56856,9 @@
     "Nigeria-MWH": {
       "Good": 1
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
     },
@@ -57863,6 +57263,9 @@
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
+      "Good": 4
+    },
+    "ASC-M-Kraaft Technology & services": {
       "Good": 4
     }
   },
@@ -58744,9 +58147,6 @@
     "ASC-M-Midas Touch Sokoto": {
       "Good": 3
     },
-    "ASC-M-Zikniks Enterprises Limited": {
-      "Good": 1
-    },
     "Carlcare-Abuja": {
       "Good": 2
     }
@@ -58836,6 +58236,9 @@
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 3
     },
+    "ASC-M-Great Mind Telecom Service": {
+      "Good": 1
+    },
     "Carlcare-Warri": {
       "Good": 1
     },
@@ -58844,9 +58247,6 @@
     },
     "Carlcare-Onitsha": {
       "Good": 5
-    },
-    "ASC-M-Femtech Offa": {
-      "Good": 1
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 11
@@ -59138,9 +58538,6 @@
     "Carlcare-CV(Computer Village)": {
       "Good": 2
     },
-    "ASC-M-Golden Eagle Technology Limited Festac": {
-      "Good": 1
-    },
     "Carlcare-Benin": {
       "Good": 1
     },
@@ -59253,7 +58650,7 @@
       "Good": 2
     },
     "ASC-M-Device Hub Limited": {
-      "Good": 4
+      "Good": 3
     },
     "Carlcare-Ibadan": {
       "Good": 4
@@ -59431,9 +58828,6 @@
     },
     "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 2
-    },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
     },
     "ASC-M-Zedglobal Services": {
       "Good": 1
@@ -60270,9 +59664,6 @@
     "ASC-M-Beecasual Ventures": {
       "Good": 1
     },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
-    },
     "Carlcare-Ibadan": {
       "Good": 2
     },
@@ -60559,7 +59950,7 @@
       "Good": 1
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     }
   },
   "12205643": {
@@ -60895,9 +60286,6 @@
     },
     "Carlcare-Kano": {
       "Good": 3
-    },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 1
     },
     "Carlcare-Benin": {
       "Good": 1
@@ -61571,6 +60959,9 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 6
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
     },
     "L4 Device Repair": {
       "Good": 9
@@ -62330,9 +61721,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 29
-    },
-    "ASC-M-Golden Eagle Technology Limited Festac": {
-      "Good": 1
     }
   },
   "38100763": {
@@ -62443,9 +61831,6 @@
     },
     "ASC-M-Midas Touch Akure": {
       "Good": 3
-    },
-    "ASC-M-Device Hub Limited": {
-      "Good": 9
     },
     "ASC-M-Delink Matrix Lakowe": {
       "Good": 6
@@ -63340,7 +62725,7 @@
       "Good": 1
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     }
   },
   "CPM10123": {
@@ -64842,7 +64227,7 @@
       "Good": 4
     },
     "ASC-M-Delinks Matrix Ikorodu": {
-      "Good": 24
+      "Good": 23
     },
     "ASC-M-Zedglobal Services": {
       "Good": 1
@@ -64987,9 +64372,6 @@
     },
     "Carlcare-Kano": {
       "Good": 5
-    },
-    "ASC-M-Haven Buddy Integrated Concept": {
-      "Good": 1
     },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 1
@@ -65526,9 +64908,6 @@
     "Carlcare-CV(Computer Village)": {
       "Good": 1
     },
-    "ASC-M-Zikniks Suleja": {
-      "Good": 1
-    },
     "Carlcare-Ibadan": {
       "Good": 1
     },
@@ -65605,6 +64984,9 @@
       "Good": 1
     },
     "Carlcare-Onitsha": {
+      "Good": 1
+    },
+    "ASC-M-Yisab Communication Nigeria": {
       "Good": 1
     },
     "Carlcare-CV(Computer Village)": {
@@ -65686,6 +65068,9 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 3
+    },
+    "ASC-M-Great Mind Telecom Service": {
+      "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 1
@@ -65978,7 +65363,7 @@
       "Good": 1
     },
     "ASC-M-Kraaft Technology & services": {
-      "Good": 1
+      "Good": 3
     },
     "ASC-M-Femtech Offa": {
       "Good": 2
@@ -65999,9 +65384,6 @@
       "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Calabar": {
-      "Good": 1
-    },
-    "ASC-M-Ifix Repair Hub": {
       "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
@@ -66595,9 +65977,6 @@
     "ASC-M-Zikniks Enterprises Maiduguri": {
       "Good": 1
     },
-    "ASC-M-Zikniks Enterprises Limited": {
-      "Good": 1
-    },
     "ASC-M-Midas Touch Akure": {
       "Good": 2
     },
@@ -66647,6 +66026,9 @@
     },
     "Carlcare-Onitsha": {
       "Good": 2
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
     },
     "ASRP-T.Comm": {
       "Good": 1
@@ -66942,9 +66324,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 45
-    },
-    "ASRP-Ajele Communication(Yaba Tech)": {
-      "Good": 2
     }
   },
   "37500357": {
@@ -67679,6 +67058,9 @@
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 4
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 3
+    },
     "Carlcare-Ibadan": {
       "Good": 2
     }
@@ -67734,9 +67116,6 @@
     },
     "ASC-M-Darigo 03 Communication Ltd": {
       "Good": 1
-    },
-    "ASRP-Ajele Communication(Yaba Tech)": {
-      "Good": 2
     },
     "ASC-M-Midas Touch Kaduna": {
       "Good": 1
@@ -68372,9 +67751,6 @@
     "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 1
     },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
-    },
     "ASC-M-Zedglobal Services": {
       "Good": 1
     },
@@ -68383,9 +67759,6 @@
     },
     "Carlcare-Ibadan": {
       "Good": 5
-    },
-    "ASC-M-Grand Venadum Resource Limited": {
-      "Good": 1
     },
     "Carlcare-Abuja": {
       "Good": 2
@@ -68404,9 +67777,6 @@
     },
     "ASC-M-Innive Technologies (Itel Homes)": {
       "Good": 2
-    },
-    "ASRP-SmartPhone Global": {
-      "Good": 1
     },
     "ASC-M-Tonijam Nig.Ltd": {
       "Good": 1
@@ -68953,6 +68323,9 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 11
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
     }
   },
   "21205679": {
@@ -68983,9 +68356,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 2
-    },
-    "ASC-M-Jenzabar Limited": {
-      "Good": 1
     },
     "ASRP-T.Comm": {
       "Good": 1
@@ -71460,9 +70830,6 @@
     "ASC-M-Greenfield Gadgets Solution Nsukka": {
       "Good": 1
     },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
-    },
     "Carlcare-Benin": {
       "Good": 2
     },
@@ -71632,6 +70999,9 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
+      "Good": 1
+    },
+    "ASC-M-Kraaft Technology & services": {
       "Good": 1
     }
   },
@@ -72135,7 +71505,7 @@
       "Good": 2
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 2
@@ -72295,9 +71665,6 @@
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
-    },
-    "ASC-M-Device Hub Limited": {
-      "Good": 2
     },
     "Carlcare-Ibadan": {
       "Good": 2
@@ -72552,9 +71919,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 28
-    },
-    "ASC-M-Golden Eagle Technology Limited Festac": {
-      "Good": 2
     }
   },
   "12202720": {
@@ -73347,7 +72711,7 @@
       "Good": 1
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 2
@@ -73876,9 +73240,6 @@
     "Carlcare-Kano": {
       "Good": 1
     },
-    "ASC-M-Device Hub Limited": {
-      "Good": 1
-    },
     "ASC-M-Greenfield Gadgets Solution Orlu": {
       "Good": 1
     },
@@ -74017,7 +73378,7 @@
       "Good": 1
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     }
   },
   "12702798": {
@@ -75791,7 +75152,7 @@
       "Good": 1
     },
     "ASRP-SmartPhone Global": {
-      "Good": 2
+      "Good": 1
     }
   },
   "25101929": {
@@ -76414,9 +75775,6 @@
     },
     "ASC-M-Tonijam Nig.Ltd": {
       "Good": 2
-    },
-    "ASC-M-Monday Mega Enterprise": {
-      "Good": 1
     }
   },
   "21303351": {
@@ -76690,6 +76048,9 @@
     "Carlcare-Onitsha": {
       "Good": 15
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
+    },
     "ASC-M-Femtech Offa": {
       "Good": 1
     },
@@ -76706,7 +76067,7 @@
       "Good": 2
     },
     "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 4
+      "Good": 3
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 4
@@ -76756,6 +76117,9 @@
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 4
     },
+    "ASC-M-Triple Sea Integrated Services Ltd": {
+      "Good": 1
+    },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 1
     },
@@ -76771,14 +76135,11 @@
     "ASC-M-Greenfield Gadgets Solution Uyo": {
       "Good": 2
     },
-    "ASC-M-Sulit Hub": {
-      "Good": 2
-    },
     "ASC-M-Sulit Hub Ota": {
       "Good": 1
     },
     "ASC-M-New Moon Unique Link": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Innive Technologies (Itel Homes)": {
       "Good": 1
@@ -77348,6 +76709,9 @@
     "Carlcare-Warri": {
       "Good": 1
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
+    },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
     },
@@ -77356,6 +76720,9 @@
     },
     "ASC-M-Intaj Dynamic": {
       "Good": 1
+    },
+    "ASC-M-Device Hub Limited": {
+      "Good": 5
     },
     "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 2
@@ -77915,9 +77282,6 @@
     "Carlcare-CV(Computer Village)": {
       "Good": 1
     },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 2
-    },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 4
     },
@@ -78049,9 +77413,6 @@
     },
     "Benin-MWH": {
       "Good": 0
-    },
-    "ASC-M-Golden Eagle Technology Limited Festac": {
-      "Good": 1
     },
     "ASC-M-Intaj Dynamic": {
       "Good": 1
@@ -78558,7 +77919,7 @@
     "Carlcare-Onitsha": {
       "Good": 1
     },
-    "ASC-M-Don-Yellow Tech": {
+    "ASC-M-Kraaft Technology & services": {
       "Good": 1
     },
     "Carlcare-CV(Computer Village)": {
@@ -79485,9 +78846,6 @@
     "Carlcare-Port-harcourt": {
       "Good": 10
     },
-    "ASC-M-New Moon Unique Link": {
-      "Good": 1
-    },
     "ASC-M-Crescita Global Resources Ltd": {
       "Good": 3
     }
@@ -79802,9 +79160,6 @@
     },
     "NGSI03772-Klanyjay Services Brand(Giwa)": {
       "Good": 1
-    },
-    "ASC-M-New Moon Unique Link": {
-      "Good": 2
     },
     "ASC-M-Monday Mega Enterprise": {
       "Good": 2
@@ -80411,6 +79766,9 @@
     "Carlcare-Onitsha": {
       "Good": 5
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
     "Carlcare-Kano": {
       "Good": 5
     },
@@ -80644,6 +80002,9 @@
     },
     "ASC-M-Matga Service": {
       "Good": 0
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
     },
     "ASC-M-Intaj Dynamic": {
       "Good": 4
@@ -81031,7 +80392,7 @@
       "Good": 2
     },
     "ASC-M-Zikniks Enterprises Limited": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-Ets Technology World": {
       "Good": 1
@@ -81179,7 +80540,7 @@
       "Good": 2
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 2
@@ -81518,6 +80879,9 @@
       "Good": 47
     },
     "ASRP-Mosie Solid Hub": {
+      "Good": 1
+    },
+    "ASC-M-Yisab Communication Nigeria": {
       "Good": 1
     },
     "Carlcare-Kano": {
@@ -82625,6 +81989,9 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 136
+    },
+    "ASC-M-Breva Enterprises Limited Lagos": {
+      "Good": 1
     }
   },
   "15700113": {
@@ -83716,6 +83083,40 @@
       "Good": 1
     }
   },
+  "10308742": {
+    "_desc": "PowerBank itelMaxpower 600PFBlack By sea",
+    "_model": "Maxpower 600PF",
+    "_brand": "itel-Power Bank",
+    "_material_group": "103",
+    "_material_grade": "A",
+    "Nigeria-MWH": {
+      "Good": 0
+    },
+    "NGSI03851- ASC-M-Topnotch Tech Hub": {
+      "Good": 1
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
+    "ASC-M-Zikniks Enterprises Limited": {
+      "Good": 1
+    },
+    "ASC-M-Greenfield Gadgets Solution Orlu": {
+      "Good": 1
+    },
+    "ASC-M-Bluegate Bamboo Mushin-TypeB": {
+      "Good": 1
+    },
+    "Carlcare-Port-harcourt": {
+      "Good": 3
+    },
+    "ASC-M-Breva Enterprises Limited Lagos": {
+      "Good": 1
+    },
+    "ASC-M-Crescita Global Resources Ltd": {
+      "Good": 2
+    }
+  },
   "38101874": {
     "_desc": "Mi hsg X6731 LIGHT GOLD V3 GZ GK N",
     "_model": "X6731 256+12",
@@ -83787,9 +83188,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 3
-    },
-    "ASC-M-Maxwell Telecoms Nig Ents.": {
-      "Good": 1
     }
   },
   "14501103": {
@@ -84106,6 +83504,9 @@
     "Carlcare-Onitsha": {
       "Good": 1
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
     "ASC-M-Zikniks Enterprises Limited": {
       "Good": 1
     },
@@ -84197,6 +83598,9 @@
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
+      "Good": 1
+    },
+    "ASC-M-Kraaft Technology & services": {
       "Good": 1
     },
     "L4 Device Repair": {
@@ -84541,9 +83945,6 @@
     "ASC-M-Intaj Dynamic": {
       "Good": 1
     },
-    "ASC-M-Next Care Sabo": {
-      "Good": 1
-    },
     "ASC-M-Zikniks Enterprises Maiduguri": {
       "Good": 2
     },
@@ -84732,9 +84133,6 @@
       "Good": 1
     },
     "ASC-M-Innive Technologies (Itel Homes)": {
-      "Good": 1
-    },
-    "ASC-M-Gifted hands Tech": {
       "Good": 1
     }
   },
@@ -85425,9 +84823,6 @@
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 3
-    },
-    "ASRP-Vinchino Global Ventures": {
-      "Good": 1
     },
     "ASC-M-Midas Touch Akure": {
       "Good": 1
@@ -86810,9 +86205,6 @@
     },
     "Carlcare-Kano": {
       "Good": 3
-    },
-    "ASC-M-Device Hub Limited": {
-      "Good": 2
     },
     "Carlcare-Ibadan": {
       "Good": 2
@@ -88217,9 +87609,6 @@
     "ASC-M-Haslida Concept": {
       "Good": 1
     },
-    "ASC-M-MMS Dot Global Ventures Limited": {
-      "Good": 1
-    },
     "Carlcare-Ibadan": {
       "Good": 7
     },
@@ -88231,9 +87620,6 @@
     },
     "Carlcare-Port-harcourt": {
       "Good": 2
-    },
-    "ASC-M-Monday Mega Enterprise": {
-      "Good": 1
     }
   },
   "38106014": {
@@ -88635,9 +88021,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 10
-    },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
     }
   },
   "19301047": {
@@ -88709,6 +88092,130 @@
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
+      "Good": 4
+    }
+  },
+  "12115623": {
+    "_desc": "PCBA MB MS3002 A2 8M+8M V2.0",
+    "_model": "T455 8+8",
+    "_brand": "TECNO-FP",
+    "_material_group": "121",
+    "_material_grade": "A",
+    "Nigeria-MWH": {
+      "Good": 30
+    },
+    "ASC-M-Matga Service": {
+      "Good": 1
+    },
+    "NGSI03851- ASC-M-Topnotch Tech Hub": {
+      "Good": 2
+    },
+    "ASC-M-Great Mind Telecom Service": {
+      "Good": 3
+    },
+    "Carlcare-Warri": {
+      "Good": 1
+    },
+    "ASC-M-Greenfield Gadgets Solution Aba": {
+      "Good": 2
+    },
+    "Carlcare-Onitsha": {
+      "Good": 1
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 4
+    },
+    "Carlcare-Kano": {
+      "Good": 3
+    },
+    "Carlcare-CV(Computer Village)": {
+      "Good": 24
+    },
+    "ASC-M-Haven Buddy Integrated Concept": {
+      "Good": 1
+    },
+    "ASC-M-Reedlim Global Enterprise Gombe": {
+      "Good": 1
+    },
+    "ASC-M-Zikniks Suleja": {
+      "Good": 2
+    },
+    "ASC-M-Greenfield Gadgets Solution Enugu": {
+      "Good": 4
+    },
+    "ASC-M-Greenfield Gadgets Solution Nsukka": {
+      "Good": 1
+    },
+    "ASC-M-Midas Touch Sokoto": {
+      "Good": 2
+    },
+    "ASC-M-Beecasual Ventures": {
+      "Good": 2
+    },
+    "ASC-M-Zikniks Enterprises Limited": {
+      "Good": 1
+    },
+    "Carlcare-Benin": {
+      "Good": 2
+    },
+    "ASC-M-Haslida Concept": {
+      "Good": 1
+    },
+    "ASC-M-Midas Touch Akure": {
+      "Good": 3
+    },
+    "ASC-M-Device Hub Limited": {
+      "Good": 1
+    },
+    "ASC-M-Greenfield Gadgets Solution Orlu": {
+      "Good": 1
+    },
+    "ASC-M-Carosammy Concept Ltd": {
+      "Good": 8
+    },
+    "ASC-M-Sixth Sixth Technologies": {
+      "Good": 1
+    },
+    "ASC-M-Greenfield Gadgets Solution Calabar": {
+      "Good": 1
+    },
+    "ASC-M-MMS Dot Global Ventures Limited": {
+      "Good": 1
+    },
+    "Carlcare-Ibadan": {
+      "Good": 1
+    },
+    "ASC-M-Midas touch Jos": {
+      "Good": 1
+    },
+    "Carlcare-Abuja": {
+      "Good": 2
+    },
+    "ASC-M-Neyo Multi Global Concept": {
+      "Good": 2
+    },
+    "ASC-M-Ifix Repair Hub": {
+      "Good": 2
+    },
+    "ASC-M-Visco communication ltd": {
+      "Good": 1
+    },
+    "ASC-M-TELEPHONE STORE": {
+      "Good": 1
+    },
+    "ASC-M-Breva Enterprises Limited Lagos": {
+      "Good": 1
+    },
+    "ASC-M-New Moon Unique Link": {
+      "Good": 2
+    },
+    "ASC-M-Monday Mega Enterprise": {
+      "Good": 2
+    },
+    "ASC-M-Crescita Global Resources Ltd": {
       "Good": 4
     }
   },
@@ -90239,7 +89746,7 @@
       "Good": 79
     },
     "ASRP-Ajele Communication(Yaba Tech)": {
-      "Good": 4
+      "Good": 2
     }
   },
   "37000101": {
@@ -90294,6 +89801,9 @@
       "Good": 2
     },
     "L4 Device Repair": {
+      "Good": 1
+    },
+    "ASC-M-Midas Touch Akure": {
       "Good": 1
     },
     "Carlcare-Ibadan": {
@@ -90388,9 +89898,6 @@
     },
     "Carlcare-Kano": {
       "Good": 1
-    },
-    "ASC-M-Zikniks Enterprises Limited": {
-      "Good": 2
     },
     "Carlcare-Abuja": {
       "Good": 1
@@ -90672,9 +90179,6 @@
     },
     "Carlcare-Benin": {
       "Good": 7
-    },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
     },
     "Carlcare-Ibadan": {
       "Good": 3
@@ -91579,9 +91083,6 @@
     "ASRP-T.Comm Surulere": {
       "Good": 1
     },
-    "ASC-M-Haven Buddy Integrated Concept": {
-      "Good": 1
-    },
     "Carlcare-Ibadan": {
       "Good": 1
     },
@@ -92218,9 +91719,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 5
-    },
-    "ASC-M-Sgv Ict Ltd": {
-      "Good": 1
     }
   },
   "14201130": {
@@ -92713,9 +92211,6 @@
     "ASC-M-Sixth Sixth Technologies": {
       "Good": 1
     },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
-    },
     "Carlcare-Ibadan": {
       "Good": 2
     },
@@ -92832,9 +92327,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 127
-    },
-    "ASC-M-Ju'Mike Global Ifo": {
-      "Good": 1
     }
   },
   "37301274": {
@@ -93119,9 +92611,6 @@
       "Good": 1
     },
     "ASC-M-Carosammy Concept Ltd": {
-      "Good": 1
-    },
-    "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 1
     },
     "ASC-M-Bluegate Bamboo Mushin-TypeB": {
@@ -95256,7 +94745,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 2
     },
     "ASC-M-Kraaft Technology & services": {
       "Good": 2
@@ -96570,16 +96059,13 @@
       "Good": 1
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 129
     },
     "Carlcare-Port-harcourt": {
       "Good": 133
-    },
-    "NGSI03772-Klanyjay Services Brand(Giwa)": {
-      "Good": 2
     },
     "ASC-M-TELEPHONE STORE": {
       "Good": 5
@@ -96906,9 +96392,9 @@
     "_material_group": "250",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 8
+      "Good": 4
     },
-    "ASC-M-Haven Buddy Integrated Concept": {
+    "ASC-M-Device Hub Limited": {
       "Good": 1
     }
   },
@@ -97642,7 +97128,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "L4 Device Repair": {
       "Good": 1
@@ -98085,9 +97571,6 @@
     "_material_grade": "B",
     "Nigeria-MWH": {
       "Good": 13
-    },
-    "ASC-M-Next Care Sabo": {
-      "Good": 1
     },
     "ASC-M-Adehero Service": {
       "Good": 1
@@ -98638,9 +98121,6 @@
     "ASC-M-Next Care Sabo": {
       "Good": 1
     },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
-    },
     "ASC-M-Beecasual Ventures": {
       "Good": 1
     },
@@ -98793,9 +98273,6 @@
     },
     "Carlcare-Benin": {
       "Good": 1
-    },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
     },
     "ASC-M-Adehero Service": {
       "Good": 16
@@ -99116,9 +98593,6 @@
     },
     "ASC-M-Triple Sea Integrated Services Ltd": {
       "Good": 2
-    },
-    "ASC-M-Monday Mega Enterprise": {
-      "Good": 1
     }
   },
   "10321051": {
@@ -99353,9 +98827,6 @@
     "Carlcare-Warri": {
       "Good": 2
     },
-    "ASC-M-Yisab Communication Nigeria": {
-      "Good": 3
-    },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
     },
@@ -99379,9 +98850,6 @@
     },
     "ASC-M-Sixth Sixth Technologies": {
       "Good": 2
-    },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
     },
     "ASC-M-Zedglobal Services": {
       "Good": 1
@@ -99992,6 +99460,9 @@
     "Nigeria-MWH": {
       "Good": 2
     },
+    "ASC-M-Device Hub Limited": {
+      "Good": 1
+    },
     "ASC-M-Breva Enterprises Limited Ilorin": {
       "Good": 1
     }
@@ -100207,9 +99678,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 1
-    },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
     },
     "ASC-M-Techwitch Ltd.": {
       "Good": 1
@@ -100701,7 +100169,7 @@
       "Good": 2
     },
     "ASC-M-Great Mind Telecom Service": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -100896,14 +100364,14 @@
     "Nigeria-MWH": {
       "Good": 14
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
+    },
     "Carlcare-CV(Computer Village)": {
       "Good": 2
     },
     "ASRP-T.Comm": {
       "Good": 2
-    },
-    "ASC-M-Next Care Bariga": {
-      "Good": 1
     },
     "ASC-M-Delink Matrix Lakowe": {
       "Good": 3
@@ -101326,9 +100794,6 @@
       "Good": 1
     },
     "ASRP-SmartPhone Global": {
-      "Good": 1
-    },
-    "ASC-M-Monday Mega Enterprise": {
       "Good": 1
     }
   },
@@ -102632,6 +102097,9 @@
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
     },
@@ -102833,7 +102301,7 @@
       "Good": 1
     },
     "ASC-M-Kraaft Technology & services": {
-      "Good": 1
+      "Good": 2
     },
     "ASC-M-Femtech Offa": {
       "Good": 1
@@ -103072,9 +102540,6 @@
       "Good": 3
     },
     "ASC-M-Bluegate Bamboo Ajah-TypeB": {
-      "Good": 1
-    },
-    "ASC-M-Zikniks Enterprises Limited": {
       "Good": 1
     },
     "ASC-M-Haslida Concept": {
@@ -103917,6 +103382,9 @@
     "ASC-M-Intaj Dynamic": {
       "Good": 1
     },
+    "ASC-Ets Technology World": {
+      "Good": 2
+    },
     "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 1
     },
@@ -104004,7 +103472,7 @@
       "Good": 1
     },
     "ASC-M-Yisab Communication Nigeria": {
-      "Good": 2
+      "Good": 4
     },
     "Carlcare-Kano": {
       "Good": 22
@@ -104631,7 +104099,7 @@
       "Good": 1
     },
     "ASC-M-Intaj Dynamic": {
-      "Good": 4
+      "Good": 2
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 2
@@ -105019,7 +104487,7 @@
       "Good": 1
     },
     "ASC-M-Kraaft Technology & services": {
-      "Good": 5
+      "Good": 6
     },
     "ASC-M-Yisab Communication Nigeria": {
       "Good": 2
@@ -105371,9 +104839,6 @@
       "Good": 1
     },
     "Carlcare-Warri": {
-      "Good": 1
-    },
-    "ASC-M-Don-Yellow Tech": {
       "Good": 1
     },
     "ASC-M-Intaj Dynamic": {
@@ -106075,9 +105540,6 @@
     },
     "Carlcare-Port-harcourt": {
       "Good": 1
-    },
-    "ASC-M-Monday Mega Enterprise": {
-      "Good": 1
     }
   },
   "12707191": {
@@ -106702,9 +106164,6 @@
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 2
-    },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 1
     }
   },
   "12205525": {
@@ -107196,6 +106655,9 @@
     "Carlcare-Onitsha": {
       "Good": 2
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
     "L4 Device Repair": {
       "Good": 1
     },
@@ -107278,6 +106740,9 @@
       "Good": 2
     },
     "ASC-M-Haslida Concept": {
+      "Good": 1
+    },
+    "ASC-M-Midas Touch Akure": {
       "Good": 1
     },
     "ASC-Ets Technology World": {
@@ -108621,9 +108086,6 @@
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 2
     },
-    "ASC-M-Femtech Offa": {
-      "Good": 1
-    },
     "ASC-M-Haven Buddy Integrated Concept": {
       "Good": 1
     },
@@ -108691,6 +108153,9 @@
       "Good": 2
     },
     "Benin-MWH": {
+      "Good": 1
+    },
+    "ASC-M-Kraaft Technology & services": {
       "Good": 1
     },
     "Carlcare-CV(Computer Village)": {
@@ -109064,6 +108529,9 @@
     "ASC-M-Device Hub Limited": {
       "Good": 1
     },
+    "ASC-M-Greenfield Gadgets Solution Calabar": {
+      "Good": 1
+    },
     "ASC-M-Adehero Service": {
       "Good": 2
     },
@@ -109138,7 +108606,7 @@
       "Good": 0
     },
     "Carlcare-Kano": {
-      "Good": 11
+      "Good": 10
     },
     "ASC-M-Haven Buddy Integrated Concept": {
       "Good": 1
@@ -109177,7 +108645,7 @@
       "Good": 5
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
-      "Good": 2
+      "Good": 0
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 1
@@ -109855,9 +109323,6 @@
     },
     "ASC-M-Greenfield Gadgets Solution Uyo": {
       "Good": 1
-    },
-    "ASC-M-Innive Technologies Alaba": {
-      "Good": 0
     }
   },
   "10312393": {
@@ -110288,7 +109753,7 @@
       "Good": 1
     },
     "ASC-M-Intaj Dynamic": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 2
@@ -110345,7 +109810,7 @@
       "Good": 1
     },
     "ASC-M-New Moon Unique Link": {
-      "Good": 5
+      "Good": 2
     },
     "ASRP-SmartPhone Global": {
       "Good": 1
@@ -111079,7 +110544,7 @@
       "Good": 1
     },
     "ASC-Ets Technology World": {
-      "Good": 2
+      "Good": 3
     }
   },
   "37600391": {
@@ -111154,7 +110619,10 @@
       "Good": 5
     },
     "ASC-M-Kraaft Technology & services": {
-      "Good": 6
+      "Good": 9
+    },
+    "ASC-M-Yisab Communication Nigeria": {
+      "Good": 2
     },
     "Carlcare-Kano": {
       "Good": 40
@@ -111339,6 +110807,9 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 63
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
     },
     "L4 Device Repair": {
       "Good": 1
@@ -111825,9 +111296,6 @@
       "Good": 1
     },
     "ASC-M-Innive Technologies Ikotun": {
-      "Good": 1
-    },
-    "ASC-M-Intaj Dynamic": {
       "Good": 1
     },
     "ASC-M-Midas Touch Akure": {
@@ -112675,10 +112143,7 @@
       "Good": 1
     },
     "ASC-M-New Moon Unique Link": {
-      "Good": 4
-    },
-    "ASRP-SmartPhone Global": {
-      "Good": 1
+      "Good": 2
     }
   },
   "37600475": {
@@ -113161,9 +112626,6 @@
     "Carlcare-Onitsha": {
       "Good": 1
     },
-    "ASC-M-Haven Buddy Integrated Concept": {
-      "Good": 1
-    },
     "ASC-M-Midas Touch Lagos": {
       "Good": 1
     },
@@ -113427,9 +112889,6 @@
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
-    },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 2
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 2
@@ -113906,9 +113365,6 @@
     },
     "Carlcare-Ibadan": {
       "Good": 1
-    },
-    "ASC-M-Innive Technologies Alaba": {
-      "Good": 0
     }
   },
   "21303399": {
@@ -114128,9 +113584,6 @@
     },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 9
-    },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
     },
     "ASC-M-7village": {
       "Good": 1
@@ -115170,7 +114623,7 @@
       "Good": 8
     },
     "ASC-M-Great Mind Telecom Service": {
-      "Good": 1
+      "Good": 2
     },
     "Benin-MWH": {
       "Good": 1
@@ -115758,6 +115211,9 @@
     "Carlcare-Onitsha": {
       "Good": 8
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
     "Carlcare-Kano": {
       "Good": 6
     },
@@ -115774,7 +115230,7 @@
       "Good": 1
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     }
   },
   "14201554": {
@@ -115882,9 +115338,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 2
-    },
-    "ASC-M-Golden Eagle Technology Limited Festac": {
-      "Good": 1
     },
     "ASC-M-Otonadia Limited": {
       "Good": 1
@@ -116189,9 +115642,6 @@
     },
     "Carlcare-Warri": {
       "Good": 3
-    },
-    "ASRP-Vinchino Global Ventures": {
-      "Good": 1
     },
     "L4 Device Repair": {
       "Good": 1
@@ -116660,9 +116110,6 @@
     },
     "L4 Device Repair": {
       "Good": 2
-    },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 1
     }
   },
   "21001944": {
@@ -116883,7 +116330,7 @@
       "Good": 2
     },
     "ASC-M-Delinks Matrix Ikorodu": {
-      "Good": 3
+      "Good": 4
     },
     "ASC-M-Zedglobal Services": {
       "Good": 1
@@ -117577,6 +117024,9 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 9
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
@@ -119624,14 +119074,14 @@
     "Carlcare-Onitsha": {
       "Good": 1
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
     "Carlcare-CV(Computer Village)": {
       "Good": 2
     },
     "ASC-M-Innive Technologies Ikotun": {
       "Good": 3
-    },
-    "ASC-M-Golden Eagle Technology Limited Festac": {
-      "Good": 1
     },
     "L4 Device Repair": {
       "Good": 4
@@ -119659,16 +119109,13 @@
     "_material_group": "250",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 9
+      "Good": 4
     },
     "ASC-M-Matga Service": {
       "Good": 23
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 2
-    },
-    "ASC-M-Great Mind Telecom Service": {
-      "Good": 1
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -119690,9 +119137,6 @@
     },
     "Carlcare-Benin": {
       "Good": 4
-    },
-    "ASC-M-Device Hub Limited": {
-      "Good": 3
     },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 1
@@ -120270,9 +119714,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 28
-    },
-    "ASC-M-Haven Buddy Integrated Concept": {
-      "Good": 1
     }
   },
   "10303401": {
@@ -120994,9 +120435,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 1
-    },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 1
     }
   },
   "37300466": {
@@ -121398,9 +120836,6 @@
     },
     "L4 PCBA Repair": {
       "Good": 1
-    },
-    "ASC-M-Golden Eagle Technology Limited Ajegunle": {
-      "Good": 1
     }
   },
   "12110380": {
@@ -121413,7 +120848,7 @@
       "Good": 33
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 7
@@ -121886,9 +121321,6 @@
     "ASC-M-Haven Buddy Integrated Concept": {
       "Good": 1
     },
-    "ASC-M-Device Hub Limited": {
-      "Good": 2
-    },
     "ASC-Ets Technology World": {
       "Good": 2
     },
@@ -122322,6 +121754,9 @@
     "Nigeria-MWH": {
       "Good": 0
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
+    },
     "L4 Device Repair": {
       "Good": 1
     },
@@ -122505,7 +121940,7 @@
   },
   "23002820": {
     "_desc": "FPCA SIDE KEY 2L A676L W06",
-    "_model": "A6611L 64+2",
+    "_model": "A676L 128+3",
     "_brand": "itel-SP",
     "_material_group": "230",
     "_material_grade": "A",
@@ -122528,9 +121963,6 @@
       "Good": 1
     },
     "ASRP-Kal care Service": {
-      "Good": 1
-    },
-    "ASC-M-Visco communication ltd": {
       "Good": 1
     },
     "NGSI03772-Klanyjay Services Brand(Giwa)": {
@@ -122613,7 +122045,7 @@
       "Good": 1
     },
     "ASC-M-Beecasual Ventures": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Ibadan": {
       "Good": 4
@@ -123384,6 +122816,12 @@
     },
     "Carlcare-Benin": {
       "Good": 2
+    },
+    "ASC-M-Device Hub Limited": {
+      "Good": 1
+    },
+    "ASC-M-Zedglobal Services": {
+      "Good": 1
     }
   },
   "37400338": {
@@ -124095,9 +123533,6 @@
     "_material_grade": "B",
     "Nigeria-MWH": {
       "Good": 6
-    },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 1
     }
   },
   "23002901": {
@@ -124328,6 +123763,9 @@
     "Carlcare-Onitsha": {
       "Good": 1
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
+    },
     "ASC-M-Beecasual Ventures": {
       "Good": 4
     },
@@ -124555,9 +123993,6 @@
     },
     "Carlcare-Abuja": {
       "Good": 1
-    },
-    "NGSI03772-Klanyjay Services Brand(Giwa)": {
-      "Good": 1
     }
   },
   "CRT10057": {
@@ -124773,9 +124208,6 @@
     "ASC-M-7village": {
       "Good": 1
     },
-    "ASC-M-Smartphone Global Dutse": {
-      "Good": 1
-    },
     "ASC-M-Grand Venadum Resource Limited": {
       "Good": 1
     },
@@ -124785,14 +124217,11 @@
     "ASC-M-Reedlim Global Enterprise Bauchi": {
       "Good": 1
     },
-    "ASC-M-Visco communication ltd": {
-      "Good": 1
-    },
     "Carlcare-Port-harcourt": {
       "Good": 3
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 3
+      "Good": 5
     },
     "ASC-M-New Moon Unique Link": {
       "Good": 1
@@ -124969,9 +124398,6 @@
       "Good": 1
     },
     "ASC-M-Don-Yellow Tech": {
-      "Good": 1
-    },
-    "ASC-M-Golden Eagle Technology Limited Festac": {
       "Good": 1
     },
     "ASC-M-Zikniks Enterprises Maiduguri": {
@@ -125403,7 +124829,7 @@
       "Good": 2
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     }
   },
   "21203759": {
@@ -126127,7 +125553,7 @@
       "Good": 1
     },
     "ASC-M-Kraaft Technology & services": {
-      "Good": 1
+      "Good": 2
     },
     "ASC-M-Femtech Offa": {
       "Good": 5
@@ -126277,9 +125703,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 3
-    },
-    "NGSI03772-Klanyjay Services Brand(Giwa)": {
-      "Good": 1
     }
   },
   "38501018": {
@@ -126684,7 +126107,7 @@
       "Good": 2
     },
     "ASC-M-Intaj Dynamic": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Next Care Sabo": {
       "Good": 1
@@ -126856,7 +126279,7 @@
       "Good": 1
     },
     "Carlcare-Kano": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-Ets Technology World": {
       "Good": 1
@@ -126901,9 +126324,6 @@
     },
     "Carlcare-Kano": {
       "Good": 3
-    },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
     },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 1
@@ -128121,6 +127541,124 @@
       "Good": 5
     }
   },
+  "12206467": {
+    "_desc": "PF 3in1 KM4 BLACK GZ",
+    "_model": "KM4 64+3",
+    "_brand": "TECNO-SP",
+    "_material_group": "122",
+    "_material_grade": "A",
+    "Nigeria-MWH": {
+      "Good": 3
+    },
+    "ASC-M-Matga Service": {
+      "Good": 4
+    },
+    "ASC-M-KONAMI": {
+      "Good": 0
+    },
+    "Carlcare-Warri": {
+      "Good": 6
+    },
+    "Carlcare-Onitsha": {
+      "Good": 5
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 3
+    },
+    "ASC-M-Don-Yellow Tech": {
+      "Good": 1
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 1
+    },
+    "Carlcare-Kano": {
+      "Good": 16
+    },
+    "Carlcare-CV(Computer Village)": {
+      "Good": 7
+    },
+    "ASC-M-Innive Technologies Ikotun": {
+      "Good": 1
+    },
+    "ASC-M-Greenfield Gadgets Solution Nsukka": {
+      "Good": 1
+    },
+    "ASC-M-Bluegate Bamboo Ajah-TypeB": {
+      "Good": 1
+    },
+    "ASC-M-Zikniks Enterprises Maiduguri": {
+      "Good": 1
+    },
+    "ASC-M-Midas Touch Lagos": {
+      "Good": 6
+    },
+    "Carlcare-Benin": {
+      "Good": 9
+    },
+    "ASC-M-Device Hub Limited": {
+      "Good": 1
+    },
+    "ASC-M-Delink Matrix Lakowe": {
+      "Good": 10
+    },
+    "ASC-M-Delinks Matrix Ikorodu": {
+      "Good": 8
+    },
+    "ASC-M-Greenfield Gadgets Solution Calabar": {
+      "Good": 1
+    },
+    "ASC-M-Breva Enterprises Limited Ilorin": {
+      "Good": 1
+    },
+    "ASC-M-7village": {
+      "Good": 2
+    },
+    "Carlcare-Ibadan": {
+      "Good": 4
+    },
+    "ASC-M-Smartphone Global Dutse": {
+      "Good": 1
+    },
+    "Carlcare-Abuja": {
+      "Good": 11
+    },
+    "ASC-M-Midas Touch Kaduna": {
+      "Good": 8
+    },
+    "NGSI03761-D'Care Concept Limited(Amukoko)": {
+      "Good": 1
+    },
+    "ASC-M-MIDAS TOUCH KANO": {
+      "Good": 2
+    },
+    "ASC-M-Neyo Multi Global Concept": {
+      "Good": 1
+    },
+    "ASC-M-Ifix Repair Hub": {
+      "Good": 6
+    },
+    "ASC-M-Reedlim Global Enterprise Bauchi": {
+      "Good": 1
+    },
+    "Carlcare-Lagos Victoria Island(3chub)": {
+      "Good": 4
+    },
+    "ASC-M-Femtech Information Technology Ltd": {
+      "Good": 1
+    },
+    "Carlcare-Port-harcourt": {
+      "Good": 3
+    },
+    "NGSI03772-Klanyjay Services Brand(Giwa)": {
+      "Good": 1
+    },
+    "ASC-M-Greenfield Gadgets Solution Uyo": {
+      "Good": 1
+    },
+    "ASC-M-Otonadia Limited": {
+      "Good": 3
+    }
+  },
   "17201661": {
     "_desc": "CAM FF 2M OV02B1B A P 3P+IR B XCG V1.0",
     "_model": "X682B 64+4",
@@ -129086,9 +128624,6 @@
     "_material_grade": "B",
     "Nigeria-MWH": {
       "Good": 4
-    },
-    "ASRP-Ajele Communication(Yaba Tech)": {
-      "Good": 2
     }
   },
   "37200490": {
@@ -129643,6 +129178,9 @@
     "Carlcare-Onitsha": {
       "Good": 2
     },
+    "ASC-M-Yisab Communication Nigeria": {
+      "Good": 1
+    },
     "L4 Device Repair": {
       "Good": 5
     },
@@ -129850,9 +129388,6 @@
     "_material_grade": "B",
     "Nigeria-MWH": {
       "Good": 2
-    },
-    "ASC-M-Ju'Mike Global Telecommunication": {
-      "Good": 1
     },
     "L4 Device Repair": {
       "Good": 3
@@ -130492,9 +130027,6 @@
     "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 1
     },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
-    },
     "Carlcare-Abuja": {
       "Good": 2
     },
@@ -131098,7 +130630,7 @@
       "Good": 8
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Warri": {
       "Good": 5
@@ -131290,9 +130822,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 17
-    },
-    "ASC-M-Zikniks Enterprises Limited": {
-      "Good": 2
     },
     "ASC-Ets Technology World": {
       "Good": 1
@@ -131831,6 +131360,12 @@
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
     },
+    "ASC-M-Great Mind Telecom Service": {
+      "Good": 1
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
+    },
     "Carlcare-Kano": {
       "Good": 4
     },
@@ -132163,9 +131698,6 @@
     },
     "Carlcare-Kano": {
       "Good": 20
-    },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
     }
   },
   "17201695": {
@@ -132332,9 +131864,6 @@
     },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 1
-    },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
     },
     "ASC-M-Zedglobal Services": {
       "Good": 3
@@ -132789,7 +132318,7 @@
       "Good": 1
     },
     "ASC-M-Kraaft Technology & services": {
-      "Good": 1
+      "Good": 2
     },
     "Carlcare-Kano": {
       "Good": 1
@@ -133294,7 +132823,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 70
+      "Good": 60
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -133316,9 +132845,6 @@
     },
     "ASC-M-Midas Touch Sokoto": {
       "Good": 5
-    },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 2
@@ -133374,9 +132900,6 @@
     },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 7
-    },
-    "ASC-M-New Moon Unique Link": {
-      "Good": 1
     }
   },
   "10307871": {
@@ -133486,6 +133009,9 @@
       "Good": 5
     },
     "Carlcare-Benin": {
+      "Good": 1
+    },
+    "ASC-M-Device Hub Limited": {
       "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Orlu": {
@@ -133625,7 +133151,7 @@
       "Good": 1
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare Assembly warehouse": {
       "Good": 11
@@ -133664,9 +133190,6 @@
     },
     "L4 Device Repair": {
       "Good": 2
-    },
-    "ASC-M-Zikniks Enterprises Limited": {
-      "Good": 1
     },
     "ASC-M-7village": {
       "Good": 1
@@ -134328,7 +133851,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 92
+      "Good": 82
     },
     "ASC-M-Matga Service": {
       "Good": 4
@@ -134597,7 +134120,7 @@
   },
   "38106567": {
     "_desc": "Middle housing A676L NIGHTLY BLUE V1 YX N W06",
-    "_model": "A6611L 64+2",
+    "_model": "A676L 128+3",
     "_brand": "itel-SP",
     "_material_group": "214",
     "_material_grade": "A",
@@ -134992,6 +134515,9 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 19
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 5
@@ -137470,9 +136996,6 @@
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
-    },
-    "ASC-M-Golden Eagle Technology Limited Festac": {
-      "Good": 2
     }
   },
   "12202204": {
@@ -138223,9 +137746,6 @@
     "_material_grade": "B",
     "Nigeria-MWH": {
       "Good": 37
-    },
-    "ASC-M-Device Hub Limited": {
-      "Good": 2
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 2
@@ -139447,7 +138967,7 @@
       "Good": 1
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 5
@@ -140056,7 +139576,7 @@
       "Good": 1
     },
     "ASC-M-Great Mind Telecom Service": {
-      "Good": 1
+      "Good": 3
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -140068,7 +139588,7 @@
       "Good": 1
     },
     "ASC-M-Kraaft Technology & services": {
-      "Good": 1
+      "Good": 2
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
@@ -140196,6 +139716,9 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 77
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
     },
     "ASC-M-7village": {
       "Good": 1
@@ -140684,9 +140207,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 4
-    },
-    "ASC-M-Visco communication ltd": {
-      "Good": 1
     }
   },
   "38103712": {
@@ -141249,9 +140769,6 @@
     "ASC-M-Zikniks Enterprises Maiduguri": {
       "Good": 1
     },
-    "ASC-M-Zikniks Enterprises Limited": {
-      "Good": 4
-    },
     "ASC-M-Device Hub Limited": {
       "Good": 2
     },
@@ -141276,7 +140793,7 @@
   },
   "37400460": {
     "_desc": "Rubber Earphone A676L BLACK V1 KP W06",
-    "_model": "A6611L 64+2",
+    "_model": "A676L 128+3",
     "_brand": "itel-SP",
     "_material_group": "235",
     "_material_grade": "A",
@@ -142186,9 +141703,6 @@
     "Carlcare-Ibadan": {
       "Good": 1
     },
-    "ASRP-Ajele Communication(Yaba Tech)": {
-      "Good": 2
-    },
     "ASC-M-TELEPHONE STORE": {
       "Good": 1
     },
@@ -142360,9 +141874,6 @@
     },
     "Carlcare-Ibadan": {
       "Good": 3
-    },
-    "ASRP-Ajele Communication(Yaba Tech)": {
-      "Good": 1
     },
     "Carlcare-Abuja": {
       "Good": 3
@@ -142694,9 +142205,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 49
-    },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 1
     }
   },
   "38102071": {
@@ -143188,9 +142696,6 @@
     "Nigeria-MWH": {
       "Good": 75
     },
-    "ASC-M-Golden Eagle Technology Limited Festac": {
-      "Good": 1
-    },
     "L4 Device Repair": {
       "Good": 1
     }
@@ -143475,7 +142980,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 26
+      "Good": 21
     },
     "Benin-MWH": {
       "Good": 5
@@ -143508,9 +143013,6 @@
       "Good": 1
     },
     "NGSI03752-IF-Tech Nigeria Limited(Shagamu)": {
-      "Good": 5
-    },
-    "ASC-M-New Moon Unique Link": {
       "Good": 1
     },
     "ASC-M-Gifted hands Tech": {
@@ -143863,9 +143365,6 @@
     },
     "ASC-M-Greenfield Gadgets Solution Nsukka": {
       "Good": 2
-    },
-    "ASRP-Harizonal & Sons Communication": {
-      "Good": 1
     },
     "Carlcare-Ibadan": {
       "Good": 4
@@ -146167,9 +145666,6 @@
     "ASC-M-Intaj Dynamic": {
       "Good": 20
     },
-    "ASC-M-Switrat Limited": {
-      "Good": 6
-    },
     "Carlcare-Abuja": {
       "Good": 2
     },
@@ -146528,6 +146024,9 @@
     },
     "Carlcare-Abuja": {
       "Good": 1
+    },
+    "ASC-M-Gifted hands Tech": {
+      "Good": 1
     }
   },
   "12111645": {
@@ -146583,9 +146082,6 @@
       "Good": 2
     },
     "Carlcare-Onitsha": {
-      "Good": 1
-    },
-    "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 1
     },
     "Carlcare-Ibadan": {
@@ -147285,7 +146781,7 @@
       "Good": 2
     },
     "ASC-M-New Moon Unique Link": {
-      "Good": 4
+      "Good": 2
     },
     "ASC-M-Gifted hands Tech": {
       "Good": 42
@@ -147485,6 +146981,52 @@
       "Good": 2
     },
     "Carlcare-Ibadan": {
+      "Good": 1
+    }
+  },
+  "25002239": {
+    "_desc": "Aluminium shell battery BL-20NT 2000mAh CB HT",
+    "_model": "S501 16+8",
+    "_brand": "TECNO-FP",
+    "_material_group": "250",
+    "_material_grade": "A",
+    "Nigeria-MWH": {
+      "Good": 281
+    },
+    "ASC-M-Jenzabar Limited": {
+      "Good": 1
+    },
+    "Carlcare-Kano": {
+      "Good": 1
+    },
+    "Carlcare-CV(Computer Village)": {
+      "Good": 6
+    },
+    "ASC-M-Zikniks Enterprises Limited": {
+      "Good": 0
+    },
+    "ASC-M-Midas Touch Akure": {
+      "Good": 6
+    },
+    "ASC-M-Device Hub Limited": {
+      "Good": 1
+    },
+    "ASC-M-Carosammy Concept Ltd": {
+      "Good": 6
+    },
+    "ASC-Ets Technology World": {
+      "Good": 2
+    },
+    "ASC-M-Greenfield Gadgets Solution Calabar": {
+      "Good": 1
+    },
+    "Carlcare-Abuja": {
+      "Good": 2
+    },
+    "ASC-M-Triple Sea Integrated Services Ltd": {
+      "Good": 1
+    },
+    "ASC-M-Innive Technologies (Itel Homes)": {
       "Good": 1
     }
   },
@@ -147766,9 +147308,6 @@
     "ASC-Ets Technology World": {
       "Good": 4
     },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
-    },
     "Carlcare-Ibadan": {
       "Good": 5
     },
@@ -147951,9 +147490,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 1
-    },
-    "NGSI03772-Klanyjay Services Brand(Giwa)": {
-      "Good": 2
     }
   },
   "38107460": {
@@ -149310,6 +148846,9 @@
     "ASC-M-Adehero Service": {
       "Good": 1
     },
+    "ASC-M-Grand Venadum Resource Limited": {
+      "Good": 1
+    },
     "L4 PCBA Repair": {
       "Good": 1
     },
@@ -149317,9 +148856,6 @@
       "Good": 1
     },
     "NGSI03752-IF-Tech Nigeria Limited(Shagamu)": {
-      "Good": 1
-    },
-    "ASC-M-Sulit Hub": {
       "Good": 1
     },
     "ASC-M-Tonijam Nig.Ltd": {
@@ -150375,6 +149911,12 @@
     "Carlcare-Onitsha": {
       "Good": 10
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
+    },
+    "ASC-M-Yisab Communication Nigeria": {
+      "Good": 2
+    },
     "Carlcare-Kano": {
       "Good": 1
     },
@@ -151233,6 +150775,9 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
+      "Good": 1
+    },
+    "ASC-M-Kraaft Technology & services": {
       "Good": 1
     },
     "ASC-M-Triple Sea Integrated Services Ltd": {
@@ -152505,17 +152050,11 @@
     "ASC-M-Haven Buddy Integrated Concept": {
       "Good": 1
     },
-    "ASC-M-Golden Eagle Technology Limited Festac": {
-      "Good": 2
-    },
     "ASC-M-Greenfield Gadgets Solution Enugu": {
       "Good": 1
     },
     "L4 Device Repair": {
       "Good": 0
-    },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 2
@@ -153006,6 +152545,9 @@
     "Carlcare-Onitsha": {
       "Good": 2
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
     "Carlcare-Kano": {
       "Good": 6
     },
@@ -153476,10 +153018,10 @@
       "Good": 10
     },
     "ASC-M-Yisab Communication Nigeria": {
-      "Good": 2
+      "Good": 3
     },
     "ASC-M-Femtech Offa": {
-      "Good": 8
+      "Good": 6
     },
     "Carlcare-Kano": {
       "Good": 200
@@ -154067,9 +153609,6 @@
     },
     "Carlcare-Port-harcourt": {
       "Good": 2
-    },
-    "NGSI03772-Klanyjay Services Brand(Giwa)": {
-      "Good": 1
     }
   },
   "21303411": {
@@ -154368,6 +153907,9 @@
       "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
+      "Good": 1
+    },
+    "ASC-M-Kraaft Technology & services": {
       "Good": 1
     },
     "Carlcare-Kano": {
@@ -155123,9 +154665,6 @@
     "ASC-M-Greenfield Gadgets Solution Nsukka": {
       "Good": 2
     },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 3
-    },
     "ASC-M-Midas Touch Sokoto": {
       "Good": 1
     },
@@ -155703,12 +155242,6 @@
     "L4 Device Repair": {
       "Good": 2
     },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
-    },
-    "ASC-M-Zikniks Enterprises Limited": {
-      "Good": 1
-    },
     "ASC-M-Pulseconnect": {
       "Good": 1
     },
@@ -155955,7 +155488,7 @@
       "Good": 6
     },
     "NGSI03772-Klanyjay Services Brand(Giwa)": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Innive Technologies Alaba": {
       "Good": 1
@@ -156612,9 +156145,6 @@
     "ASC-Ets Technology World": {
       "Good": 1
     },
-    "ASC-M-Delinks Matrix Ikorodu": {
-      "Good": 1
-    },
     "ASC-M-Adehero Service": {
       "Good": 1
     },
@@ -156628,9 +156158,6 @@
       "Good": 3
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
-    },
-    "ASC-M-Visco communication ltd": {
       "Good": 1
     },
     "ASC-M-Triple Sea Integrated Services Ltd": {
@@ -156741,9 +156268,6 @@
       "Good": 7
     },
     "ASC-M-Yisab Communication Nigeria": {
-      "Good": 1
-    },
-    "ASC-M-Don-Yellow Tech": {
       "Good": 1
     },
     "Carlcare-Kano": {
@@ -156958,9 +156482,6 @@
     },
     "Carlcare-Ibadan": {
       "Good": 6
-    },
-    "ASC-M-Darigo 03 Communication Ltd": {
-      "Good": 1
     },
     "Carlcare-Abuja": {
       "Good": 4
@@ -157186,6 +156707,9 @@
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 2
     },
+    "ASC-M-Great Mind Telecom Service": {
+      "Good": 2
+    },
     "Carlcare-Warri": {
       "Good": 1
     },
@@ -157290,9 +156814,6 @@
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 4
-    },
-    "ASC-M-Golden Eagle Technology Limited Ajegunle": {
-      "Good": 1
     },
     "Carlcare-Port-harcourt": {
       "Good": 2
@@ -157706,9 +157227,6 @@
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 2
-    },
-    "ASC-M-Ju'Mike Global Ifo": {
-      "Good": 1
     },
     "ASC-M-Haven Buddy Integrated Concept": {
       "Good": 5
@@ -159245,9 +158763,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 5
-    },
-    "ASC-M-Golden Eagle Technology Limited Festac": {
-      "Good": 1
     }
   },
   "12114908": {
@@ -159709,9 +159224,6 @@
     },
     "ASC-M-Midas Touch Sokoto": {
       "Good": 2
-    },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
     },
     "L4 PCBA Repair": {
       "Good": 3
@@ -160491,9 +160003,6 @@
     },
     "ASC-M-Smartphone Global Dutse": {
       "Good": 1
-    },
-    "ASC-M-Monday Mega Enterprise": {
-      "Good": 1
     }
   },
   "38105956": {
@@ -161267,17 +160776,11 @@
     "Carlcare-CV(Computer Village)": {
       "Good": 13
     },
-    "ASC-M-Ju'Mike Global Telecommunication": {
-      "Good": 1
-    },
     "ASC-M-Haven Buddy Integrated Concept": {
       "Good": 8
     },
     "ASRP-T.Comm": {
       "Good": 9
-    },
-    "ASRP-Blast Care Oyewole": {
-      "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Enugu": {
       "Good": 2
@@ -161336,9 +160839,6 @@
     "Carlcare-Port-harcourt": {
       "Good": 8
     },
-    "NGSI03752-IF-Tech Nigeria Limited(Shagamu)": {
-      "Good": 5
-    },
     "ASC-M-Matga Service Oye": {
       "Good": 1
     },
@@ -161346,7 +160846,7 @@
       "Good": 6
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Sulit Hub": {
       "Good": 1
@@ -161367,7 +160867,7 @@
   },
   "38106330": {
     "_desc": "Protective cover A676L BLACK V1 SYG TPU W06",
-    "_model": "A6611L 64+2",
+    "_model": "A676L 128+3",
     "_brand": "itel-SP",
     "_material_group": "256",
     "_material_grade": "A",
@@ -161468,7 +160968,7 @@
       "Good": 1
     },
     "ASC-M-New Moon Unique Link": {
-      "Good": 8
+      "Good": 4
     },
     "ASC-M-Monday Mega Enterprise": {
       "Good": 2
@@ -162517,9 +162017,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 4
-    },
-    "ASC-M-Haven Buddy Integrated Concept": {
-      "Good": 1
     }
   },
   "21102345": {
@@ -162950,9 +162447,6 @@
     },
     "ASC-M-MIDAS TOUCH KANO": {
       "Good": 3
-    },
-    "ASC-M-Gifted hands Tech": {
-      "Good": 1
     }
   },
   "25002051": {
@@ -163014,6 +162508,9 @@
     },
     "ASC-M-TELEPHONE STORE": {
       "Good": 13
+    },
+    "ASC-M-Breva Enterprises Limited Lagos": {
+      "Good": 1
     },
     "ASC-M-New Moon Unique Link": {
       "Good": 1
@@ -163682,9 +163179,6 @@
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 1
     },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 1
-    },
     "Carlcare-Ibadan": {
       "Good": 2
     },
@@ -163754,7 +163248,7 @@
       "Good": 2
     },
     "ASC-M-Kraaft Technology & services": {
-      "Good": 1
+      "Good": 3
     },
     "Carlcare-Kano": {
       "Good": 9
@@ -163862,6 +163356,9 @@
       "Good": 66
     },
     "Carlcare-Warri": {
+      "Good": 2
+    },
+    "ASC-M-Kraaft Technology & services": {
       "Good": 2
     },
     "Carlcare-Kano": {
@@ -164452,9 +163949,6 @@
     "_material_grade": "B",
     "Nigeria-MWH": {
       "Good": 9
-    },
-    "ASC-M-Device Hub Limited": {
-      "Good": 3
     },
     "ASC-Ets Technology World": {
       "Good": 1
@@ -166523,9 +166017,6 @@
     "Carlcare-Onitsha": {
       "Good": 1
     },
-    "ASC-M-Kraaft Technology & services": {
-      "Good": 1
-    },
     "Carlcare-Kano": {
       "Good": 1
     },
@@ -166706,6 +166197,9 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 5
+    },
+    "ASC-M-Breva Enterprises Limited Lagos": {
+      "Good": 1
     }
   },
   "14201703": {
@@ -167772,6 +167266,9 @@
     "ASC-M-Zikniks Enterprises Limited": {
       "Good": 1
     },
+    "ASC-M-Grand Venadum Resource Limited": {
+      "Good": 1
+    },
     "L4 PCBA Repair": {
       "Good": 1
     },
@@ -167863,6 +167360,9 @@
     "Carlcare-Onitsha": {
       "Good": 105
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 5
+    },
     "ASC-M-Don-Yellow Tech": {
       "Good": 5
     },
@@ -167930,9 +167430,6 @@
       "Good": 2
     },
     "ASRP-SmartPhone Global": {
-      "Good": 1
-    },
-    "ASC-M-Gifted hands Tech": {
       "Good": 1
     },
     "ASC-M-Monday Mega Enterprise": {
@@ -168156,7 +167653,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -168175,9 +167672,6 @@
     },
     "ASC-M-Greenfield Gadgets Solution Nsukka": {
       "Good": 2
-    },
-    "ASC-M-Next Care Sabo": {
-      "Good": 1
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 4
@@ -168298,9 +167792,6 @@
       "Good": 1
     },
     "ASC-M-Adehero Service": {
-      "Good": 1
-    },
-    "ASC-M-Gifted hands Tech": {
       "Good": 1
     }
   },
@@ -168862,7 +168353,7 @@
       "Good": 1
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Femtech Information Technology Ltd": {
       "Good": 1
@@ -169043,9 +168534,6 @@
     "ASC-M-Innive Technologies Ikotun": {
       "Good": 1
     },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 1
-    },
     "Carlcare-Benin": {
       "Good": 1
     },
@@ -169062,9 +168550,6 @@
       "Good": 2
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 1
-    },
-    "ASC-M-Sulit Hub": {
       "Good": 1
     },
     "ASC-M-Gifted hands Tech": {
@@ -169303,6 +168788,43 @@
       "Good": 1
     }
   },
+  "12206959": {
+    "_desc": "PF 3in1 S688LN BLUSH PINK GOLD",
+    "_model": "S688LN 128+8",
+    "_brand": "itel-SP",
+    "_material_group": "122",
+    "_material_grade": "A",
+    "ASC-M-Matga Service": {
+      "Good": 4
+    },
+    "ASC-M-Greenfield Gadgets Solution Aba": {
+      "Good": 3
+    },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
+    },
+    "ASC-M-Greenfield Gadgets Solution Enugu": {
+      "Good": 1
+    },
+    "ASC-M-Midas Touch Akure": {
+      "Good": 1
+    },
+    "ASC-M-Greenfield Gadgets Solution Orlu": {
+      "Good": 1
+    },
+    "ASC-M-MMS Dot Global Ventures Limited": {
+      "Good": 1
+    },
+    "Carlcare-Ibadan": {
+      "Good": 1
+    },
+    "ASC-M-Midas touch Jos": {
+      "Good": 1
+    },
+    "Carlcare-Port-harcourt": {
+      "Good": 2
+    }
+  },
   "12208811": {
     "_desc": "PF MB+Label X6840 SL303 Dm1 64+3",
     "_model": "X6840 64+3",
@@ -169368,9 +168890,6 @@
       "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Nsukka": {
-      "Good": 1
-    },
-    "ASC-M-Intaj Dynamic": {
       "Good": 1
     },
     "Carlcare-Benin": {
@@ -169596,10 +169115,10 @@
       "Good": 7
     },
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 1
+      "Good": 3
     },
     "ESS-MWH": {
-      "Good": 2
+      "Good": 7
     },
     "Carlcare-Onitsha": {
       "Good": 5
@@ -169822,6 +169341,9 @@
     "ESS-Ogun MWH": {
       "Good": 28
     },
+    "ESS-OSC-Lagos Ikeja Office": {
+      "Good": 1
+    },
     "Carlcare-Warri": {
       "Good": 5
     },
@@ -169985,7 +169507,7 @@
       "Good": 12
     },
     "ESS-MWH": {
-      "Good": 12
+      "Good": 10
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 3
@@ -170148,7 +169670,7 @@
       "Good": 677
     },
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 79
+      "Good": 93
     },
     "ESS-MWH": {
       "Good": 80
@@ -170308,7 +169830,7 @@
       "Good": 255
     },
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 49
+      "Good": 47
     },
     "Carlcare-Warri": {
       "Good": 22
@@ -170480,7 +170002,7 @@
       "Good": 1
     },
     "ASC-M-New Moon Unique Link": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Otonadia Limited": {
       "Good": 1
@@ -170680,7 +170202,7 @@
     "_material_group": "7100",
     "_material_grade": "A",
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 19
+      "Good": 18
     },
     "Carlcare-Warri": {
       "Good": 16
@@ -170898,7 +170420,7 @@
       "Good": 1
     },
     "ESS-MWH": {
-      "Good": 2
+      "Good": 3
     },
     "Carlcare-Onitsha": {
       "Good": 2
@@ -170929,7 +170451,7 @@
       "Good": 5
     },
     "ESS-MWH": {
-      "Good": 11
+      "Good": 19
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -171197,9 +170719,6 @@
     "Carlcare-Warri": {
       "Good": 1
     },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
-    },
     "Niger-MWH": {
       "Good": 1
     }
@@ -171405,9 +170924,6 @@
     },
     "L4 Device Repair": {
       "Good": 2
-    },
-    "ASC-M-Maxwell Telecoms Nig Ents.": {
-      "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 1
@@ -172022,7 +171538,7 @@
       "Good": 1
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Port-harcourt": {
       "Good": 3
@@ -172236,7 +171752,7 @@
       "Good": 1
     },
     "ESS-MWH": {
-      "Good": 11
+      "Good": 14
     },
     "Carlcare-Kano": {
       "Good": 1
@@ -172362,6 +171878,9 @@
     "Carlcare-Onitsha": {
       "Good": 4
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    },
     "Carlcare-Kano": {
       "Good": 1
     },
@@ -172444,7 +171963,7 @@
       "Good": 19
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 2
@@ -172578,10 +172097,10 @@
     "Carlcare-Warri": {
       "Good": 1
     },
-    "ASRP-Vinchino Global Ventures": {
+    "Carlcare-Onitsha": {
       "Good": 1
     },
-    "Carlcare-Onitsha": {
+    "ASC-M-Kraaft Technology & services": {
       "Good": 1
     },
     "ASC-M-Femtech Offa": {
@@ -172612,9 +172131,6 @@
       "Good": 1
     },
     "ASC-M-TELEPHONE STORE": {
-      "Good": 2
-    },
-    "ASRP-SmartPhone Global": {
       "Good": 2
     },
     "ASC-M-Tonijam Nig.Ltd": {
@@ -172658,9 +172174,6 @@
     "ASC-M-Adehero Service": {
       "Good": 1
     },
-    "ASC-M-Sgv Ict Ltd": {
-      "Good": 1
-    },
     "ASC-M-7village": {
       "Good": 4
     },
@@ -172668,9 +172181,6 @@
       "Good": 1
     },
     "L4 PCBA Repair": {
-      "Good": 1
-    },
-    "ASC-M-Bluegate Bamboo Mushin-TypeB": {
       "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
@@ -173253,12 +172763,6 @@
     "ASC-M-Zikniks Suleja": {
       "Good": 1
     },
-    "ASC-M-Greenfield Gadgets Solution Enugu": {
-      "Good": 1
-    },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
-    },
     "ASC-M-Device Hub Limited": {
       "Good": 2
     },
@@ -173340,9 +172844,6 @@
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 0
-    },
-    "ASC-M-Beecasual Ventures": {
-      "Good": 1
     },
     "Carlcare-Benin": {
       "Good": 1
@@ -174117,7 +173618,7 @@
       "Good": 2
     },
     "ASC-M-Kraaft Technology & services": {
-      "Good": 1
+      "Good": 2
     },
     "L4 Device Repair": {
       "Good": 1
@@ -174246,9 +173747,6 @@
       "Good": 3
     },
     "L4 PCBA Repair": {
-      "Good": 1
-    },
-    "ASC-M-New Moon Unique Link": {
       "Good": 1
     }
   },
@@ -174397,6 +173895,88 @@
       "Good": 2
     }
   },
+  "17401941": {
+    "_desc": "Incell 6.67 HD+ H HKC a-Si BLACK",
+    "_model": "KM4 64+3",
+    "_brand": "TECNO-SP",
+    "_material_group": "174",
+    "_material_grade": "A",
+    "ASC-M-Greenfield Gadgets Solution Aba": {
+      "Good": 1
+    },
+    "ASC-M-Jenzabar Limited": {
+      "Good": 1
+    },
+    "ASRP-T.Comm Surulere": {
+      "Good": 1
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 8
+    },
+    "Carlcare-Kano": {
+      "Good": 1
+    },
+    "ASRP-T.Comm": {
+      "Good": 1
+    },
+    "ASC-M-Intaj Dynamic": {
+      "Good": 7
+    },
+    "ASC-M-Midas Touch Sokoto": {
+      "Good": 1
+    },
+    "ASC-M-Beecasual Ventures": {
+      "Good": 1
+    },
+    "ASC-M-Carosammy Concept Ltd": {
+      "Good": 4
+    },
+    "ASC-M-Maxwell Telecoms Nig Ents.": {
+      "Good": 1
+    },
+    "ASC-M-Zedglobal Services": {
+      "Good": 1
+    },
+    "ASC-M-Sgv Ict Ltd": {
+      "Good": 3
+    },
+    "ASC-M-Breva Enterprises Limited Ilorin": {
+      "Good": 1
+    },
+    "Carlcare-Ibadan": {
+      "Good": 5
+    },
+    "L4 PCBA Repair": {
+      "Good": 1
+    },
+    "Carlcare-Abuja": {
+      "Good": 2
+    },
+    "ASC-M-Ifix Repair Hub": {
+      "Good": 6
+    },
+    "ASC-M-Reedlim Global Enterprise Bauchi": {
+      "Good": 1
+    },
+    "ASC-M-Triple Sea Integrated Services Ltd": {
+      "Good": 1
+    },
+    "Carlcare-Port-harcourt": {
+      "Good": 1
+    },
+    "ASC-M-Greenfield Gadgets Solution Uyo": {
+      "Good": 4
+    },
+    "ASC-M-Otonadia Limited": {
+      "Good": 1
+    },
+    "ASC-M-Innive Technologies Alaba": {
+      "Good": 4
+    },
+    "ASC-M-Monday Mega Enterprise": {
+      "Good": 1
+    }
+  },
   "10062270": {
     "_desc": "TECNO T528New A1 STARLIBLACK AFR 16+8 EU",
     "_model": "T528New 16+8",
@@ -174435,7 +174015,10 @@
       "Good": 4
     },
     "ASC-Ets Technology World": {
-      "Good": 3
+      "Good": 2
+    },
+    "ASC-M-Delinks Matrix Ikorodu": {
+      "Good": 1
     },
     "Carlcare-Ibadan": {
       "Good": 2
@@ -174473,9 +174056,6 @@
       "Good": 1
     },
     "ASC-M-Intaj Dynamic": {
-      "Good": 1
-    },
-    "NGSI03752-IF-Tech Nigeria Limited(Shagamu)": {
       "Good": 1
     },
     "ASC-M-TELEPHONE STORE": {
@@ -174765,9 +174345,6 @@
     "_material_grade": "A",
     "Benin-MWH": {
       "Good": 2
-    },
-    "ASC-M-Smartphone Global Dutse": {
-      "Good": 1
     },
     "Carlcare-Abuja": {
       "Good": 1
@@ -176069,9 +175646,6 @@
     "Benin-MWH": {
       "Good": 1
     },
-    "ASRP  Bounovalia Ventures": {
-      "Good": 1
-    },
     "L4 Device Repair": {
       "Good": 1
     },
@@ -176465,6 +176039,25 @@
       "Good": 208
     }
   },
+  "71006470052": {
+    "_desc": "ESE Hybrid Inverter IPV-6K48U BLK",
+    "_model": "IPV-6K48U_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "7100",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 4
+    },
+    "ESS-ASC-Innive-Alaba-Itel Home": {
+      "Good": 1
+    },
+    "Carlcare-Ibadan": {
+      "Good": 1
+    },
+    "ASC-M-Innive Technologies Alaba": {
+      "Good": 1
+    }
+  },
   "87300000011": {
     "_desc": "charger AP1011 UK",
     "_material_group": "8730",
@@ -176560,7 +176153,7 @@
     "_material_group": "7100",
     "_material_grade": "A",
     "ESS-MWH": {
-      "Good": 1
+      "Good": 2
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 4
@@ -176880,7 +176473,7 @@
       "Good": 2
     },
     "Carlcare-Kano": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
@@ -176907,6 +176500,9 @@
       "Good": 1
     },
     "ASC-M-Carosammy Concept Ltd": {
+      "Good": 1
+    },
+    "ASC-Ets Technology World": {
       "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Calabar": {
@@ -177175,6 +176771,9 @@
     "Carlcare-Onitsha": {
       "Good": 7
     },
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 2
+    },
     "ASC-M-Femtech Offa": {
       "Good": 2
     },
@@ -177200,6 +176799,9 @@
       "Good": 1
     },
     "Carlcare-Benin": {
+      "Good": 1
+    },
+    "ASC-M-Zedglobal Services": {
       "Good": 1
     },
     "Carlcare-Ibadan": {
@@ -177725,9 +177327,6 @@
     "L4 PCBA Repair": {
       "Good": 1
     },
-    "ASC-M-Bluegate Bamboo Mushin-TypeB": {
-      "Good": 1
-    },
     "ASC-M-MIDAS TOUCH KANO": {
       "Good": 1
     },
@@ -178217,9 +177816,6 @@
     },
     "ASC-M-Adehero Service": {
       "Good": 1
-    },
-    "ASC-M-Gifted hands Tech": {
-      "Good": 1
     }
   },
   "12704036": {
@@ -178602,9 +178198,6 @@
     "Carlcare-Onitsha": {
       "Good": 6
     },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 15
-    },
     "ASC-M-Adehero Service": {
       "Good": 1
     },
@@ -178905,13 +178498,10 @@
       "Good": 1
     },
     "ASC-M-Kraaft Technology & services": {
-      "Good": 2
+      "Good": 4
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 2
-    },
-    "ASC-M-Zikniks Enterprises Limited": {
-      "Good": 1
     },
     "ASC-M-Device Hub Limited": {
       "Good": 1
@@ -178921,9 +178511,6 @@
     },
     "Carlcare-Ibadan": {
       "Good": 2
-    },
-    "ASC-M-Grand Venadum Resource Limited": {
-      "Good": 1
     },
     "L4 PCBA Repair": {
       "Good": 5
@@ -179313,9 +178900,6 @@
     "ASC-M-Carosammy Concept Ltd": {
       "Good": 1
     },
-    "ASC-M-Switrat Limited": {
-      "Good": 0
-    },
     "ASC-M-MMS Dot Global Ventures Limited": {
       "Good": 1
     },
@@ -179500,6 +179084,16 @@
       "Good": 1
     }
   },
+  "12204105": {
+    "_desc": "PF 3in1 X669C BLACK",
+    "_model": "X669C 64+4",
+    "_brand": "Infinix-SP",
+    "_material_group": "122",
+    "_material_grade": "A",
+    "ASC-M-Kraaft Technology & services": {
+      "Good": 1
+    }
+  },
   "12709107": {
     "_desc": "121B PCBA MB F151 A1 64G+3G V1.2",
     "_model": "KM4 64+3",
@@ -179552,7 +179146,7 @@
       "Good": 1
     },
     "ASC-M-New Moon Unique Link": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Tonijam Nig.Ltd": {
       "Good": 9
@@ -179599,6 +179193,16 @@
       "Good": 1
     },
     "Carlcare-Ibadan": {
+      "Good": 1
+    }
+  },
+  "12707251": {
+    "_desc": "176B FM(GSL6157) 10 Light Silver",
+    "_model": "X6819 128+4",
+    "_brand": "Infinix-SP",
+    "_material_group": "176",
+    "_material_grade": "B",
+    "ASC-M-Kraaft Technology & services": {
       "Good": 1
     }
   },
@@ -179657,7 +179261,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "ASC-M-Kraaft Technology & services": {
-      "Good": 1
+      "Good": 3
     },
     "ASC-M-Femtech Offa": {
       "Good": 1
@@ -179729,9 +179333,6 @@
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 2
-    },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 1
     },
     "Carlcare-Benin": {
       "Good": 1
@@ -179893,9 +179494,6 @@
       "Good": 1
     },
     "ASC-M-Innive Technologies Ikotun": {
-      "Good": 1
-    },
-    "ASC-M-Intaj Dynamic": {
       "Good": 1
     },
     "ASC-Ets Technology World": {
@@ -180272,7 +179870,7 @@
       "Good": 4
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 3
+      "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Uyo": {
       "Good": 1
@@ -184083,7 +183681,7 @@
     "_material_group": "100",
     "_material_grade": "A",
     "Carlcare-CV(Computer Village)": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Bluegate Bamboo Ajah-TypeB": {
       "Good": 1
@@ -187011,7 +186609,7 @@
       "Good": 2
     },
     "ASC-M-New Moon Unique Link": {
-      "Good": 3
+      "Good": 2
     }
   },
   "25002333": {
@@ -187176,9 +186774,6 @@
     "_material_group": "174",
     "_material_grade": "A",
     "ASRP-T.Comm": {
-      "Good": 1
-    },
-    "ASC-M-Intaj Dynamic": {
       "Good": 1
     },
     "ASC-M-TELEPHONE STORE": {
@@ -187403,22 +186998,6 @@
       "Good": 1
     }
   },
-  "71006470052": {
-    "_desc": "ESE Hybrid Inverter IPV-6K48U BLK",
-    "_model": "IPV-6K48U_0",
-    "_brand": "itel-ESE Hybrid Inverter",
-    "_material_group": "7100",
-    "_material_grade": "A",
-    "ESS-ASC-Innive-Alaba-Itel Home": {
-      "Good": 1
-    },
-    "Carlcare-Ibadan": {
-      "Good": 1
-    },
-    "ASC-M-Innive Technologies Alaba": {
-      "Good": 1
-    }
-  },
   "12708244": {
     "_desc": "250B Bat TECNO BL 58BT 5850mAh",
     "_model": "LE6h 64+4",
@@ -187460,16 +187039,6 @@
     },
     "L4 Device Repair": {
       "Good": 3
-    }
-  },
-  "12112897": {
-    "_desc": "Homemade PCBA MB F201 Y2 128G+3G V1.2",
-    "_model": "KL4 128+3",
-    "_brand": "TECNO-SP",
-    "_material_group": "121",
-    "_material_grade": "A",
-    "ASC-M-Zikniks Suleja": {
-      "Good": 1
     }
   },
   "12705908": {
@@ -187611,12 +187180,6 @@
     "_material_group": "122",
     "_material_grade": "A",
     "L4 Device Repair": {
-      "Good": 1
-    },
-    "ASC-M-Intaj Dynamic": {
-      "Good": 1
-    },
-    "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 1
     },
     "ASC-M-TELEPHONE STORE": {
@@ -187974,7 +187537,7 @@
       "Good": 1
     },
     "ASC-M-New Moon Unique Link": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Innive Technologies Alaba": {
       "Good": 1
@@ -188872,9 +188435,6 @@
     },
     "ASC-M-Innive Technologies Alaba": {
       "Good": 2
-    },
-    "ASC-M-Monday Mega Enterprise": {
-      "Good": 1
     }
   },
   "12042297": {
@@ -189046,16 +188606,6 @@
       "Good": 1
     }
   },
-  "12205478": {
-    "_desc": "Homemade PF 3in1 KL4 BLACK XG",
-    "_model": "KL4 64+3",
-    "_brand": "TECNO-SP",
-    "_material_group": "122",
-    "_material_grade": "A",
-    "ASC-M-Intaj Dynamic": {
-      "Good": 1
-    }
-  },
   "12206720": {
     "_desc": "PF 3in1 X6728B BLACK ZY+TM",
     "_model": "X6728B 128+4",
@@ -189216,6 +188766,9 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Carlcare-Benin": {
+      "Good": 1
+    },
+    "ASC-M-Midas Touch Akure": {
       "Good": 1
     },
     "L4 PCBA Repair": {
@@ -189806,16 +189359,6 @@
       "Good": 1
     }
   },
-  "12115843": {
-    "_desc": "PCBA MB SK67N K1 128G+4G V1.0 LAT",
-    "_model": "KN3 128+4",
-    "_brand": "TECNO-SP",
-    "_material_group": "121",
-    "_material_grade": "A",
-    "ASC-M-Device Hub Limited": {
-      "Good": 1
-    }
-  },
   "12206335": {
     "_desc": "PF 3in1 CM7 DARK CHROME",
     "_model": "CM7 128+8",
@@ -189856,19 +189399,6 @@
       "Good": 2
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 1
-    }
-  },
-  "12705135": {
-    "_desc": "174C FL(CTP+LCM) 6.66FHD+ X663 BlackOLED",
-    "_model": "X663 64+4",
-    "_brand": "Infinix-SP",
-    "_material_group": "174",
-    "_material_grade": "B",
-    "ASC-M-Device Hub Limited": {
-      "Good": 1
-    },
-    "ASC-M-Zedglobal Services": {
       "Good": 1
     }
   },
@@ -190296,16 +189826,6 @@
       "Good": 1
     }
   },
-  "10313913": {
-    "_desc": "TWSEarphoneitelBudsNeo 3 MidnightBlueAFR",
-    "_model": "BudsNeo 3",
-    "_brand": "itel-True Wireless Stereo Earphone",
-    "_material_group": "103",
-    "_material_grade": "A",
-    "ASC-M-Switrat Limited": {
-      "Good": 1
-    }
-  },
   "12205886": {
     "_desc": "Homemade PF 3in1 X6531 BLACK DPT+YX",
     "_model": "X6531B 256+8",
@@ -190329,6 +189849,16 @@
       "Good": 1
     },
     "Carlcare-Ibadan": {
+      "Good": 1
+    }
+  },
+  "12705135": {
+    "_desc": "174C FL(CTP+LCM) 6.66FHD+ X663 BlackOLED",
+    "_model": "X663 64+4",
+    "_brand": "Infinix-SP",
+    "_material_group": "174",
+    "_material_grade": "B",
+    "ASC-M-Zedglobal Services": {
       "Good": 1
     }
   },
@@ -191505,22 +191035,6 @@
     "_material_grade": "A",
     "ASC-M-Midas touch Jos": {
       "Good": 2
-    }
-  },
-  "12113819": {
-    "_desc": "PCBA MB H8917 K1 256G+8G V1.2",
-    "_model": "X6858 256+8",
-    "_brand": "Infinix-SP",
-    "_material_group": "121",
-    "_material_grade": "A",
-    "ASC-M-Smartphone Global Dutse": {
-      "Good": 1
-    },
-    "Carlcare-Port-harcourt": {
-      "Good": 1
-    },
-    "Carlcare Assembly warehouse": {
-      "Good": 1
     }
   },
   "12115404": {
@@ -192903,6 +192417,19 @@
     "_material_grade": "A",
     "Carlcare-Port-harcourt": {
       "Good": 10
+    }
+  },
+  "12113819": {
+    "_desc": "PCBA MB H8917 K1 256G+8G V1.2",
+    "_model": "X6858 256+8",
+    "_brand": "Infinix-SP",
+    "_material_group": "121",
+    "_material_grade": "A",
+    "Carlcare-Port-harcourt": {
+      "Good": 1
+    },
+    "Carlcare Assembly warehouse": {
+      "Good": 1
     }
   },
   "12115385": {
@@ -194566,6 +194093,16 @@
     "_material_grade": "A",
     "ASC-M-Gifted hands Tech": {
       "Good": 5
+    }
+  },
+  "10088982": {
+    "_desc": "Outsourcing ph itel A6611L A553 E2 LAKE GREEN AFR 64+2 EU P10",
+    "_model": "A6611L 64+2",
+    "_brand": "itel-SP",
+    "_material_group": "100",
+    "_material_grade": "A",
+    "ASC-M-Gifted hands Tech": {
+      "Good": 1
     }
   },
   "12206230": {
