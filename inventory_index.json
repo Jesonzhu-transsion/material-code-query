@@ -18132,9 +18132,6 @@
     "ASC-M-Kraaft Technology & services": {
       "Good": 32
     },
-    "ASRP-Mosie Solid Hub": {
-      "Good": 1
-    },
     "ASC-M-Femtech Offa": {
       "Good": 73
     },
@@ -33412,7 +33409,7 @@
       "Good": 1
     },
     "ASRP-Mosie Solid Hub": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Benin": {
       "Good": 1
@@ -49321,7 +49318,7 @@
       "Good": 15
     },
     "ASRP-Mosie Solid Hub": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Yisab Communication Nigeria": {
       "Good": 3
@@ -78796,7 +78793,7 @@
       "Good": 9
     },
     "ASRP-Mosie Solid Hub": {
-      "Good": 2
+      "Good": 0
     },
     "Carlcare-Kano": {
       "Good": 13
@@ -98260,7 +98257,7 @@
       "Good": 3
     },
     "ASRP-Mosie Solid Hub": {
-      "Good": 3
+      "Good": 0
     },
     "Carlcare-Kano": {
       "Good": 12
@@ -101600,7 +101597,7 @@
       "Good": 2
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 4
+      "Good": 3
     }
   },
   "17401532": {
@@ -108527,9 +108524,6 @@
       "Good": 1
     },
     "ASC-M-Device Hub Limited": {
-      "Good": 1
-    },
-    "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 1
     },
     "ASC-M-Adehero Service": {
@@ -126284,6 +126278,9 @@
     "ASC-Ets Technology World": {
       "Good": 1
     },
+    "ASC-M-7village": {
+      "Good": 1
+    },
     "Carlcare-Ibadan": {
       "Good": 2
     },
@@ -131339,7 +131336,7 @@
       "Good": 40
     },
     "ASRP-Mosie Solid Hub": {
-      "Good": 2
+      "Good": 0
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 2
@@ -131824,7 +131821,7 @@
       "Good": 1
     },
     "ASRP-Mosie Solid Hub": {
-      "Good": 2
+      "Good": 0
     },
     "ASC-M-Femtech Offa": {
       "Good": 1
@@ -137957,7 +137954,7 @@
       "Good": 1
     },
     "ASRP-Mosie Solid Hub": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Femtech Offa": {
       "Good": 1
@@ -153015,7 +153012,7 @@
       "Good": 8
     },
     "ASRP-Mosie Solid Hub": {
-      "Good": 10
+      "Good": 1
     },
     "ASC-M-Yisab Communication Nigeria": {
       "Good": 3
@@ -154497,7 +154494,7 @@
       "Good": 2
     },
     "ASRP-Mosie Solid Hub": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Femtech Offa": {
       "Good": 1
@@ -156786,7 +156783,7 @@
       "Good": 1
     },
     "ASC-M-7village": {
-      "Good": 1
+      "Good": 4
     },
     "Carlcare-Ibadan": {
       "Good": 10
@@ -162509,9 +162506,6 @@
     "ASC-M-TELEPHONE STORE": {
       "Good": 13
     },
-    "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 1
-    },
     "ASC-M-New Moon Unique Link": {
       "Good": 1
     }
@@ -166197,9 +166191,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 5
-    },
-    "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 1
     }
   },
   "14201703": {
@@ -170786,6 +170777,9 @@
     "ASC-M-Breva Enterprises Limited Ilorin": {
       "Good": 1
     },
+    "ASC-M-7village": {
+      "Good": 2
+    },
     "L4 PCBA Repair": {
       "Good": 1
     },
@@ -170809,7 +170803,7 @@
       "Good": 1
     },
     "ASRP-Mosie Solid Hub": {
-      "Good": 1
+      "Good": 0
     }
   },
   "37200298": {
@@ -177607,7 +177601,7 @@
       "Good": 1
     },
     "ASRP-Mosie Solid Hub": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Bluegate Bamboo Ajah-TypeB": {
       "Good": 0
