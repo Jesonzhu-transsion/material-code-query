@@ -18153,6 +18153,9 @@
     "ASRP-Blast Care Oyewole": {
       "Good": 6
     },
+    "ASC-M-Zikniks Suleja": {
+      "Good": 1
+    },
     "ASC-M-Greenfield Gadgets Solution Enugu": {
       "Good": 70
     },
@@ -33408,9 +33411,6 @@
     "Carlcare-Onitsha": {
       "Good": 1
     },
-    "ASRP-Mosie Solid Hub": {
-      "Good": 0
-    },
     "Carlcare-Benin": {
       "Good": 1
     },
@@ -38914,9 +38914,6 @@
     "ASC-M-Midas Touch Sokoto": {
       "Good": 3
     },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
-    },
     "ASC-M-Beecasual Ventures": {
       "Good": 3
     },
@@ -39626,7 +39623,7 @@
       "Good": 1
     },
     "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 4
@@ -76467,7 +76464,7 @@
       "Good": 3
     },
     "ASC-M-Greenfield Gadgets Solution Calabar": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-MMS Dot Global Ventures Limited": {
       "Good": 4
@@ -78791,9 +78788,6 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 9
-    },
-    "ASRP-Mosie Solid Hub": {
-      "Good": 0
     },
     "Carlcare-Kano": {
       "Good": 13
@@ -98256,9 +98250,6 @@
     "Carlcare-Onitsha": {
       "Good": 3
     },
-    "ASRP-Mosie Solid Hub": {
-      "Good": 0
-    },
     "Carlcare-Kano": {
       "Good": 12
     },
@@ -108636,7 +108627,7 @@
       "Good": 1
     },
     "Carlcare-Abuja": {
-      "Good": 5
+      "Good": 4
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 0
@@ -116342,6 +116333,9 @@
       "Good": 1
     },
     "ASC-M-Midas touch Jos": {
+      "Good": 1
+    },
+    "ASC-M-Darigo 03 Communication Ltd": {
       "Good": 1
     },
     "Carlcare-Abuja": {
@@ -131335,9 +131329,6 @@
     "Nigeria-MWH": {
       "Good": 40
     },
-    "ASRP-Mosie Solid Hub": {
-      "Good": 0
-    },
     "Carlcare-CV(Computer Village)": {
       "Good": 2
     },
@@ -131819,9 +131810,6 @@
     },
     "ASC-M-Kraaft Technology & services": {
       "Good": 1
-    },
-    "ASRP-Mosie Solid Hub": {
-      "Good": 0
     },
     "ASC-M-Femtech Offa": {
       "Good": 1
@@ -137952,9 +137940,6 @@
     },
     "ASC-M-Kraaft Technology & services": {
       "Good": 1
-    },
-    "ASRP-Mosie Solid Hub": {
-      "Good": 0
     },
     "ASC-M-Femtech Offa": {
       "Good": 1
@@ -154493,9 +154478,6 @@
     "Carlcare-Onitsha": {
       "Good": 2
     },
-    "ASRP-Mosie Solid Hub": {
-      "Good": 0
-    },
     "ASC-M-Femtech Offa": {
       "Good": 1
     },
@@ -169106,7 +169088,7 @@
       "Good": 7
     },
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 3
+      "Good": 2
     },
     "ESS-MWH": {
       "Good": 7
@@ -169481,9 +169463,6 @@
     "Carlcare-Abuja": {
       "Good": 1
     },
-    "L4 Solar Repair": {
-      "Good": 1
-    },
     "ASC-M-Innive Technologies Alaba": {
       "Good": 1
     }
@@ -169661,7 +169640,7 @@
       "Good": 677
     },
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 93
+      "Good": 91
     },
     "ESS-MWH": {
       "Good": 80
@@ -169759,7 +169738,7 @@
       "Good": 1308
     },
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 19
+      "Good": 18
     },
     "Carlcare-Warri": {
       "Good": 14
@@ -169821,7 +169800,7 @@
       "Good": 255
     },
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 47
+      "Good": 46
     },
     "Carlcare-Warri": {
       "Good": 22
@@ -170193,7 +170172,7 @@
     "_material_group": "7100",
     "_material_grade": "A",
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 18
+      "Good": 15
     },
     "Carlcare-Warri": {
       "Good": 16
@@ -170801,9 +170780,6 @@
     "_material_grade": "A",
     "Carlcare-Warri": {
       "Good": 1
-    },
-    "ASRP-Mosie Solid Hub": {
-      "Good": 0
     }
   },
   "37200298": {
@@ -171593,6 +171569,9 @@
     },
     "Carlcare-Ibadan": {
       "Good": 11
+    },
+    "ASC-M-Darigo 03 Communication Ltd": {
+      "Good": 1
     },
     "Carlcare-Abuja": {
       "Good": 2
@@ -177600,9 +177579,6 @@
     "ASC-M-Kraaft Technology & services": {
       "Good": 1
     },
-    "ASRP-Mosie Solid Hub": {
-      "Good": 0
-    },
     "ASC-M-Bluegate Bamboo Ajah-TypeB": {
       "Good": 0
     },
@@ -178914,9 +178890,6 @@
       "Good": 1
     },
     "L4 Device Repair": {
-      "Good": 1
-    },
-    "Carlcare-Abuja": {
       "Good": 1
     }
   },
