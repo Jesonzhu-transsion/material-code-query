@@ -161,9 +161,6 @@
     "Carlcare-Onitsha": {
       "Good": 76
     },
-    "ASRP-Mosie Solid Hub": {
-      "Good": 2
-    },
     "ASC-M-Yisab Communication Nigeria": {
       "Good": 1
     },
@@ -279,6 +276,9 @@
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 3
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 1
     },
     "Carlcare-Kano": {
       "Good": 3
@@ -520,7 +520,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 12
+      "Good": 5
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -693,9 +693,7 @@
   },
   "38204069": {
     "_desc": "Inner tray P681N Blister&itel&AFR",
-    "_model": "P681N 128+6",
-    "_brand": "itel-SP",
-    "_material_group": "272",
+    "_material_group": "277",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 1
@@ -1495,7 +1493,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 17
+      "Good": 16
     },
     "Carlcare-Ibadan": {
       "Good": 2
@@ -1587,7 +1585,7 @@
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "L4 Device Repair": {
       "Good": 1
@@ -1598,8 +1596,6 @@
   },
   "35200079": {
     "_desc": "SIM CONN multi Other 35*16.8*1.35",
-    "_model": "A665L 64+4",
-    "_brand": "itel-SP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -1716,8 +1712,6 @@
   },
   "15600358": {
     "_desc": "MTK PMIC WLCSP45",
-    "_model": "X6857B 128+6",
-    "_brand": "Infinix-SP",
     "_material_group": "156",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -2385,7 +2379,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -3241,8 +3235,6 @@
   },
   "38102689": {
     "_desc": "F hsg asm E2130 GOOD GREY V0 EH N",
-    "_model": "E2130 4+4",
-    "_brand": "Philips-FP",
     "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -5121,8 +5113,6 @@
   },
   "19401454": {
     "_desc": "BOX speaker 69.8*19.1*3.9 151156 FPC X6891",
-    "_model": "X6891 512+12",
-    "_brand": "Infinix-SP",
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -5149,7 +5139,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 129
+      "Good": 128
     },
     "ASC-M-Matga Service": {
       "Good": 4
@@ -5438,8 +5428,8 @@
     }
   },
   "38106896": {
-    "_desc": "F hsg asm X6895 BLACK V1 YH N",
-    "_material_group": "235",
+    "_desc": "Front housing assembly X6895 BLACK V1 YH N",
+    "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 50
@@ -5556,8 +5546,6 @@
   },
   "25301439": {
     "_desc": "Data Cable C030-C 3A White film gild 30u",
-    "_model": "X6873 512+12",
-    "_brand": "Infinix-SP",
     "_material_group": "253",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -5807,8 +5795,6 @@
   },
   "17601405": {
     "_desc": "Capacitive Fingerprint GF3986 19 LIGHT SILVER",
-    "_model": "A6611L 64+2",
-    "_brand": "itel-SP",
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -6438,7 +6424,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Onitsha": {
       "Good": 2
@@ -6928,8 +6914,6 @@
   },
   "37301541": {
     "_desc": "Composite back cover assembly X6895 QUIET VIOLET V0 JRXC GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -7079,8 +7063,6 @@
   },
   "15103709": {
     "_desc": "MLCC X5R 2.2uF ±20% 10V 0402 0.5mm",
-    "_model": "A662L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "151",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -7907,8 +7889,6 @@
   },
   "14201337": {
     "_desc": "IC:SPI-NOR,64Mb,WINBOND",
-    "_model": "it5081N 8+8",
-    "_brand": "itel-FP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -8299,8 +8279,6 @@
   },
   "38106613": {
     "_desc": "Middle housing X6895 GREEN TEXTURE V0 YH GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -8661,8 +8639,6 @@
   },
   "38102688": {
     "_desc": "b-cov asm E2130 GOOGGREY V0 EH Philips N",
-    "_model": "E2130 4+4",
-    "_brand": "Philips-FP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -9781,7 +9757,7 @@
   },
   "37200637": {
     "_desc": "Gla Cam lens X6840 BLACK R W CAM V0 DT N",
-    "_material_group": "212",
+    "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 35
@@ -9920,7 +9896,7 @@
   },
   "17202067": {
     "_desc": "COB FF 8M IMX355 A 4P IR B",
-    "_material_group": "17201",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 65
@@ -10556,8 +10532,6 @@
   },
   "37000492": {
     "_desc": "LCD lens T530 0.8 BLACK V0 PC",
-    "_model": "A676L 128+3",
-    "_brand": "itel-SP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -10875,7 +10849,7 @@
     }
   },
   "12116394": {
-    "_desc": "PCBA SUB H6940 1 A1 V1.1",
+    "_desc": "Homemade PCBA SUB H6940 1 A1 V1.1",
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -11324,7 +11298,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 40
+      "Good": 37
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -11404,8 +11378,6 @@
   },
   "15300017": {
     "_desc": "USB,B ,T/O,5.3x7.5x2.45,5PIN,LCN",
-    "_model": "it2320 4+4",
-    "_brand": "itel-FP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -12050,8 +12022,6 @@
   },
   "35200046": {
     "_desc": "3in1 CONN 2SIM+T Flat 37.05*14.3*3.35mm",
-    "_model": "SG600 8+8",
-    "_brand": "itel-FP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -12247,8 +12217,6 @@
   },
   "37000340": {
     "_desc": "Lens A669L 46.15*46.15 SABLACK DECO V2 N",
-    "_model": "A669L 64+2",
-    "_brand": "itel-SP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -13163,7 +13131,7 @@
       "Good": 2
     },
     "ASC-M-Femtech Offa": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Kano": {
       "Good": 87
@@ -13771,8 +13739,6 @@
   },
   "37200580": {
     "_desc": "Gla Cam lens CN7c BLACK ALS V0 RO CN",
-    "_model": "CN7c 512+8",
-    "_brand": "TECNO-SP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -14419,7 +14385,7 @@
       "Good": 1
     },
     "ASC-M-Gifted hands Tech": {
-      "Good": 91
+      "Good": 90
     }
   },
   "12113178": {
@@ -14842,8 +14808,6 @@
   },
   "14201386": {
     "_desc": "IC:eMMC5.1,153B,32GB,H0.8,KI1",
-    "_model": "X6511E 32+2",
-    "_brand": "Infinix-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -14953,6 +14917,9 @@
       "Good": 1
     },
     "Benin-MWH": {
+      "Good": 1
+    },
+    "ASC-M-Femtech Offa": {
       "Good": 1
     },
     "Carlcare-Kano": {
@@ -15810,8 +15777,6 @@
   },
   "25301719": {
     "_desc": "Type C Cab C020-A 10W 0.85 4 Wh wrap",
-    "_model": "S6320T 128+6",
-    "_brand": "Philips-SP",
     "_material_group": "253",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -15945,8 +15910,6 @@
   },
   "38107719": {
     "_desc": "Mi hsg P681N TURBO BLUE V1 ZY N",
-    "_model": "P681N 128+6",
-    "_brand": "itel-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -16609,8 +16572,6 @@
   },
   "25002328": {
     "_desc": "AL Bat BL-25BI 2500mAh CB",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -17384,8 +17345,6 @@
   },
   "23503147": {
     "_desc": "SPK frame asm it2163 black ABS",
-    "_model": "it2163 4+4",
-    "_brand": "itel-FP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -17605,7 +17564,7 @@
   },
   "17201903": {
     "_desc": "COB AF 8M SC820CS-02 A 4P BG B",
-    "_material_group": "17202",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 17
@@ -18133,7 +18092,7 @@
       "Good": 32
     },
     "ASC-M-Femtech Offa": {
-      "Good": 73
+      "Good": 69
     },
     "Carlcare-Kano": {
       "Good": 112
@@ -18226,7 +18185,7 @@
       "Good": 10
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 178
+      "Good": 175
     },
     "Carlcare-Port-harcourt": {
       "Good": 10
@@ -18627,8 +18586,6 @@
   },
   "14601247": {
     "_desc": "LED-W,MH-SC3014PUTY05WD-CY01",
-    "_model": "CX01 4+4",
-    "_brand": "itel-FP",
     "_material_group": "146",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -19209,9 +19166,6 @@
     "ASC-M-Delink Matrix Lakowe": {
       "Good": 6
     },
-    "ASC-Ets Technology World": {
-      "Good": 2
-    },
     "ASC-M-Delinks Matrix Ikorodu": {
       "Good": 12
     },
@@ -19302,8 +19256,6 @@
   },
   "23310934": {
     "_desc": "CAM pad In mylar 22*15*0.1 T530 V0",
-    "_model": "A676L 128+3",
-    "_brand": "itel-SP",
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -19725,7 +19677,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 11
+      "Good": 10
     },
     "ASC-M-Matga Service": {
       "Good": 3
@@ -19906,7 +19858,7 @@
   },
   "17202109": {
     "_desc": "CSP AF 0 MK-PB2012D-010ALS A 1P BG B",
-    "_material_group": "17202",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 30
@@ -20002,8 +19954,6 @@
   },
   "12207653": {
     "_desc": "PF 3in1 X6840 BLACK ZY",
-    "_model": "X6840 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -20011,9 +19961,6 @@
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
-    },
-    "ASC-Ets Technology World": {
-      "Good": 2
     },
     "Carlcare-Abuja": {
       "Good": 1
@@ -20105,8 +20052,6 @@
   },
   "19101350": {
     "_desc": "Coa cable 1 0.64mm 128mm black V1",
-    "_model": "A669L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "191",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -20269,8 +20214,6 @@
   },
   "37600452": {
     "_desc": "C-Holder A669L SAPPHIRE BLACK V1 HXD N",
-    "_model": "A669L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -20425,8 +20368,6 @@
   },
   "23101250": {
     "_desc": "DOME Main key 21K it2163",
-    "_model": "it2163 4+4",
-    "_brand": "itel-FP",
     "_material_group": "231",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -20504,8 +20445,6 @@
   },
   "37200579": {
     "_desc": "Glass Camera lens CN7c BLACK 0.5 UW V0 RO CN",
-    "_model": "CN7c 256+12",
-    "_brand": "TECNO-SP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -21429,8 +21368,6 @@
   },
   "12207709": {
     "_desc": "Homemade PF Bat cov asm X6891 SILVER GLACIER",
-    "_model": "X6891 512+12",
-    "_brand": "Infinix-SP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -21439,8 +21376,6 @@
   },
   "15600032": {
     "_desc": "IC CPU MT6260A/AJC",
-    "_model": "it5081N 8+8",
-    "_brand": "itel-FP",
     "_material_group": "156",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -21687,8 +21622,6 @@
   },
   "23800372": {
     "_desc": "quickmark label-15*15mm",
-    "_model": "X1201 256+8",
-    "_brand": "Infinix-SP",
     "_material_group": "238",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -21938,8 +21871,6 @@
   },
   "19201021": {
     "_desc": "MIC-C,2.2K,-42dB±3dB,φ4*1.55,Goer",
-    "_model": "P681L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "192",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -22070,8 +22001,6 @@
   },
   "37600973": {
     "_desc": "Composite card holder X6895 QUIET VIOLET V0 JEM N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -22304,8 +22233,6 @@
   },
   "23002804": {
     "_desc": "FPCA SIDE KEY-Integration 2L X6840",
-    "_model": "X6840 64+4",
-    "_brand": "Infinix-SP",
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -22683,8 +22610,6 @@
   },
   "37601111": {
     "_desc": "Composite card holder P681N SHIELD SILVER V1 SL N W06",
-    "_model": "P681N 128+4",
-    "_brand": "itel-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -22696,12 +22621,10 @@
   },
   "23002831": {
     "_desc": "FPCA SIDE KEY 2L X6895",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 34
+      "Good": 32
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 1
@@ -23231,7 +23154,7 @@
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 18
+      "Good": 13
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
@@ -23553,7 +23476,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 4
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 2
@@ -23562,9 +23485,6 @@
       "Good": 1
     },
     "ASC-M-Intaj Dynamic": {
-      "Good": 1
-    },
-    "ASC-Ets Technology World": {
       "Good": 1
     },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
@@ -23661,8 +23581,6 @@
   },
   "15201082": {
     "_desc": "USS RF CONN,T/H1.2,2.0x2.1x0.6,RFK",
-    "_model": "DP10A 16+1",
-    "_brand": "TECNO-SP",
     "_material_group": "152",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -23686,7 +23604,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 59
+      "Good": 56
     }
   },
   "23001776": {
@@ -23760,8 +23678,6 @@
   },
   "17601031": {
     "_desc": "CAP FP FT9371 5 DARK BLACK",
-    "_model": "BF6 64+2",
-    "_brand": "TECNO-SP",
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -23904,7 +23820,7 @@
   },
   "38107687": {
     "_desc": "Side fun key Vol Key X6843 BLACK V1 GYN",
-    "_material_group": "235",
+    "_material_group": "213",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 68
@@ -23925,8 +23841,6 @@
   },
   "38106338": {
     "_desc": "Front housing assembly T530 SHADOW BLACK V0 DX PVD",
-    "_model": "A676L 128+3",
-    "_brand": "itel-SP",
     "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -24018,7 +23932,7 @@
   },
   "38203431": {
     "_desc": "Pit box X6840 OP",
-    "_material_group": "271",
+    "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 116
@@ -24036,8 +23950,6 @@
   },
   "21002093": {
     "_desc": "F hsg asm it5606 black PC+ABS IN DX",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -24308,8 +24220,6 @@
   },
   "23401142": {
     "_desc": "st screw T1.4xL2.5xD2.5xH0.5 black",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "234",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -24569,8 +24479,6 @@
   },
   "38107390": {
     "_desc": "Middle housing P681N ARMOR BLACK V1 ZY GK N W06",
-    "_model": "P681N 128+4",
-    "_brand": "itel-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -25121,8 +25029,6 @@
   },
   "15301150": {
     "_desc": "USB-B ,T/ON,5.3x7.5x2.45,5PIN,LETCON",
-    "_model": "it2320 4+4",
-    "_brand": "itel-FP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -25171,7 +25077,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 49
+      "Good": 47
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -25257,8 +25163,6 @@
   },
   "14301289": {
     "_desc": "IC:PA-RF,TXM,GGE/T/TL+14TRX,NZ5596G",
-    "_model": "CC7 64+4",
-    "_brand": "TECNO-SP",
     "_material_group": "143",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -25752,8 +25656,6 @@
   },
   "21102272": {
     "_desc": "R hsg asm it5606 hot yellow PC+ABS AFR",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "211",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -26476,8 +26378,6 @@
   },
   "15001211": {
     "_desc": "IC TRANS:BJT-NPN,BRT,SC75,SBT143ZET1G",
-    "_model": "A12 8+512",
-    "_brand": "itel-SP",
     "_material_group": "150",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -26496,8 +26396,6 @@
   },
   "37000239": {
     "_desc": "LCD lens it2165 0.65 BLACK VX PC",
-    "_model": "it2165 8+4",
-    "_brand": "itel-FP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -26727,8 +26625,6 @@
   },
   "37301505": {
     "_desc": "Composite back cover assembly T530 TITANIUM GOLD V0 JXHS TECNO N",
-    "_model": "T530 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -27141,6 +27037,9 @@
     "ASRP-T.Comm Surulere": {
       "Good": 1
     },
+    "ASC-M-Femtech Offa": {
+      "Good": 4
+    },
     "Carlcare-CV(Computer Village)": {
       "Good": 3
     },
@@ -27488,7 +27387,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 14
+      "Good": 9
     },
     "Carlcare-Onitsha": {
       "Good": 7
@@ -27630,8 +27529,6 @@
   },
   "12207607": {
     "_desc": "Homemade PF 3in1 X6891 RED BLAZE",
-    "_model": "X6891 512+12",
-    "_brand": "Infinix-SP",
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -27669,8 +27566,6 @@
   },
   "15201155": {
     "_desc": "BTB:50PIN,WP27D-S050VA3-r15000",
-    "_model": "P32 8+1",
-    "_brand": "itel-SP",
     "_material_group": "152",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -27867,7 +27762,7 @@
   },
   "38106142": {
     "_desc": "Front housing assembly KN4 BLACK V0 GZ N",
-    "_material_group": "235",
+    "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 90
@@ -27884,8 +27779,6 @@
   },
   "15600396": {
     "_desc": "MTK wireless transceiver QFN40",
-    "_model": "X6857B 128+6",
-    "_brand": "Infinix-SP",
     "_material_group": "156",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -27912,8 +27805,6 @@
   },
   "25101842": {
     "_desc": "USB charge UK TECNO-U180TKA-CE 18W Wh",
-    "_model": "CK6 256+8",
-    "_brand": "TECNO-SP",
     "_material_group": "251",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -27931,8 +27822,6 @@
   },
   "25201208": {
     "_desc": "headset itel 3.5MM EW 31AIwhite magnetic",
-    "_model": "A667L 64+2",
-    "_brand": "itel-SP",
     "_material_group": "252",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -27980,8 +27869,6 @@
   },
   "21002094": {
     "_desc": "F hsg asm it5606 city blue PC+ABS IN DX",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -28267,9 +28154,6 @@
     "ASC-M-Device Hub Limited": {
       "Good": 1
     },
-    "ASC-Ets Technology World": {
-      "Good": 1
-    },
     "Carlcare-Ibadan": {
       "Good": 1
     },
@@ -28453,8 +28337,6 @@
   },
   "37200577": {
     "_desc": "Glass Camera lens CN7c BLACK 0.5 main V0 RO CN",
-    "_model": "CN7c 256+12",
-    "_brand": "TECNO-SP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -28820,8 +28702,6 @@
   },
   "38106893": {
     "_desc": "Middle housing X6895 GREEN TEXTURE V1 GZ GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -28833,8 +28713,6 @@
   },
   "35200101": {
     "_desc": "2in1 CONN SIM+T Flat 9.95*7.45*0.6mm",
-    "_model": "A667LP 64+3",
-    "_brand": "itel-SP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -29048,8 +28926,6 @@
   },
   "12207608": {
     "_desc": "Homemade PF Bat cov asm X6891 RED BLAZE",
-    "_model": "X6891 512+12",
-    "_brand": "Infinix-SP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -29453,8 +29329,6 @@
   },
   "37200706": {
     "_desc": "Glass Camera lens X6895 BLACK 0.5 R CAM V0 HP P1",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -30612,8 +30486,6 @@
   },
   "15700117": {
     "_desc": "IC-PMU,MT6365VPW/BZK",
-    "_model": "CI7n 128+8",
-    "_brand": "TECNO-SP",
     "_material_group": "157",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -30710,7 +30582,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -30939,7 +30811,7 @@
       "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 4
+      "Good": 3
     },
     "ASC-M-Matga Service Oye": {
       "Good": 1
@@ -31060,8 +30932,6 @@
   },
   "15600411": {
     "_desc": "MTK main chip 5G 2.6GHz VFBGA948",
-    "_model": "X6876 256+8",
-    "_brand": "Infinix-SP",
     "_material_group": "156",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -31258,9 +31128,6 @@
     },
     "ASC-M-Device Hub Limited": {
       "Good": 2
-    },
-    "ASC-Ets Technology World": {
-      "Good": 1
     },
     "Carlcare-Ibadan": {
       "Good": 1
@@ -32064,7 +31931,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 10
+      "Good": 9
     },
     "ASC-M-Great Mind Telecom Service": {
       "Good": 4
@@ -32843,7 +32710,7 @@
   },
   "38203367": {
     "_desc": "Cardboard box General 490*395*210mm&3481",
-    "_material_group": "271",
+    "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 1
@@ -32892,7 +32759,7 @@
     "_material_group": "170",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 1
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 2
@@ -32993,8 +32860,6 @@
   },
   "15301381": {
     "_desc": "BATT,3.0P,8.4*3.9*3.5,3PIN,With column",
-    "_model": "it6330 8+8",
-    "_brand": "itel-FP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -34125,8 +33990,6 @@
   },
   "25101621": {
     "_desc": "Charger Infinix UK U100XKB White Direct",
-    "_model": "X6511B 32+2",
-    "_brand": "Infinix-SP",
     "_material_group": "251",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -34576,8 +34439,6 @@
   },
   "25002332": {
     "_desc": "AL Bat BL-38CI 3850mAh CB",
-    "_model": "A669L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -35039,8 +34900,6 @@
   },
   "14201513": {
     "_desc": "EMMC 128G 153B 1.0 FO01",
-    "_model": "X6826C 128+8",
-    "_brand": "Infinix-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -36011,9 +35870,6 @@
     "ASC-M-Device Hub Limited": {
       "Good": 1
     },
-    "ASC-Ets Technology World": {
-      "Good": 2
-    },
     "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 3
     },
@@ -36137,8 +35993,6 @@
   },
   "38106697": {
     "_desc": "Protective cover X6895 THERMO ORANGE V0 KP N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "256",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -36386,7 +36240,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Matga Service": {
       "Good": 3
@@ -36668,8 +36522,6 @@
   },
   "38106184": {
     "_desc": "Mi hsg X6840 SHADOW BLACK V0 ZY GK N",
-    "_model": "X6840 64+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -37072,7 +36924,7 @@
       "Good": 1
     },
     "ASC-M-Femtech Offa": {
-      "Good": 3
+      "Good": 2
     },
     "Carlcare-Kano": {
       "Good": 6
@@ -37500,8 +37352,6 @@
   },
   "37000514": {
     "_desc": "LCD lens T486 0.8 BLACK V0 PC",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -37536,8 +37386,6 @@
   },
   "25101839": {
     "_desc": "USB charge EU U100TEA 10W Wh",
-    "_model": "BF7 64+3",
-    "_brand": "TECNO-SP",
     "_material_group": "251",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -37661,8 +37509,6 @@
   },
   "25002341": {
     "_desc": "Aluminium shell battery BL-5C 1000mAh CB NA VX",
-    "_model": "it2165 8+4",
-    "_brand": "itel-FP",
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -38462,8 +38308,6 @@
   },
   "38106588": {
     "_desc": "Rear housing assembly T530 Black+Titanium Gold V0 DX",
-    "_model": "A676L 128+3",
-    "_brand": "itel-SP",
     "_material_group": "211",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -38852,7 +38696,7 @@
     "_material_group": "174",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 147
+      "Good": 140
     },
     "ASC-M-Matga Service": {
       "Good": 5
@@ -38945,7 +38789,7 @@
       "Good": 1
     },
     "ASC-M-MMS Dot Global Ventures Limited": {
-      "Good": 5
+      "Good": 4
     },
     "ASC-M-Adehero Service": {
       "Good": 6
@@ -38981,7 +38825,7 @@
       "Good": 3
     },
     "ASC-M-Ifix Repair Hub": {
-      "Good": 5
+      "Good": 4
     },
     "ASRP-Kal care Service": {
       "Good": 3
@@ -39031,8 +38875,6 @@
   },
   "19401478": {
     "_desc": "Square speaker 15*11*2.5 Spring W06",
-    "_model": "A676L 128+3",
-    "_brand": "itel-SP",
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -39136,8 +38978,6 @@
   },
   "14201363": {
     "_desc": "IC:LPDDR4X,32Gb,200B,H1.0,CX",
-    "_model": "X662 64+4",
-    "_brand": "Infinix-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -39386,8 +39226,6 @@
   },
   "37000168": {
     "_desc": "Lens E2130 1.5 GOOD GREY UP V0 N",
-    "_model": "E2130 4+4",
-    "_brand": "Philips-FP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -39884,8 +39722,6 @@
   },
   "14601216": {
     "_desc": "LED-Flash,MH-S2016FLWC-CY01",
-    "_model": "it6350 4+4",
-    "_brand": "itel-FP",
     "_material_group": "146",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -40009,9 +39845,7 @@
   },
   "38203449": {
     "_desc": "Book box X6891 Bundle&OP",
-    "_model": "X6891 512+12",
-    "_brand": "Infinix-SP",
-    "_material_group": "273",
+    "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 10
@@ -40470,8 +40304,6 @@
   },
   "38106894": {
     "_desc": "Middle housing X6895 GREEN TEXTURE V1 YH GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -40527,7 +40359,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 1
     },
     "Carlcare-Onitsha": {
       "Good": 3
@@ -40922,8 +40754,6 @@
   },
   "19401299": {
     "_desc": "Squr SPK 15*11*2.5mm Spring",
-    "_model": "A667L 64+2",
-    "_brand": "itel-SP",
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -40970,8 +40800,6 @@
   },
   "14201336": {
     "_desc": "IC:SPI-NOR,128Mb,WINBOND",
-    "_model": "T528 16+8",
-    "_brand": "TECNO-FP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -41254,8 +41082,6 @@
   },
   "14201377": {
     "_desc": "IC:eMMC5.1,153B,32GB,H0.8,HO1",
-    "_model": "X6511E 32+2",
-    "_brand": "Infinix-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -41539,8 +41365,6 @@
   },
   "23310938": {
     "_desc": "SPK Con Foams 6.5*4.5*0.5 T486 V0",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -41953,8 +41777,6 @@
   },
   "38106889": {
     "_desc": "Middle housing X6895 DIVE BLUE V1 GZ GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -42084,7 +41906,7 @@
   },
   "17201894": {
     "_desc": "COB module AF 13M GC13A0 A 5P BG B 1.0 ST",
-    "_material_group": "17202",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 27
@@ -42544,7 +42366,7 @@
   },
   "17201930": {
     "_desc": "COB FF 13M GC13A0-WA1NA A 5P BG B",
-    "_material_group": "17201",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 71
@@ -42627,8 +42449,6 @@
   },
   "38107076": {
     "_desc": "Main Key T486 MOONLIT VIOLET+CHAMPAGNE GOLD EN P+R",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "213",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -42713,7 +42533,7 @@
   },
   "17202021": {
     "_desc": "COB OIS 50M SC532HS A 6P BG B",
-    "_material_group": "17202",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 23
@@ -42733,8 +42553,6 @@
   },
   "38106403": {
     "_desc": "Prot cover X6840 SHADOW BLACK V0 TKS TPU",
-    "_model": "X6840 64+4",
-    "_brand": "Infinix-SP",
     "_material_group": "256",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -44427,7 +44245,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 1
     },
     "Carlcare-Kano": {
       "Good": 5
@@ -44736,8 +44554,6 @@
   },
   "37600956": {
     "_desc": "Composite card holder X6895 SILVER DANCER V0 JEM N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -45178,7 +44994,7 @@
     }
   },
   "12117924": {
-    "_desc": "FLASH SUB A681L SM386 1 A1 V1.0",
+    "_desc": "Homemade FLASH SUB A681L SM386 1 A1 V1.0",
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -45396,8 +45212,6 @@
   },
   "23201963": {
     "_desc": "LCMLens it2163 PC 0.65 black",
-    "_model": "it2163 4+4",
-    "_brand": "itel-FP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -46175,8 +45989,6 @@
   },
   "17601400": {
     "_desc": "CAP FP GSL6195 18 SAGE GREEN",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -46939,7 +46751,7 @@
   },
   "17202110": {
     "_desc": "COM AF 8M GC08A3-MAFD0 A 4P BG B",
-    "_material_group": "17202",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 30
@@ -47080,9 +46892,6 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
-    },
-    "ASC-Ets Technology World": {
       "Good": 2
     }
   },
@@ -47808,8 +47617,6 @@
   },
   "14201584": {
     "_desc": "EMMC 128G 153B 1.0 HO01",
-    "_model": "KJ5n 128+8",
-    "_brand": "TECNO-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -48403,8 +48210,6 @@
   },
   "25002767": {
     "_desc": "AL Bat BL-25BI-L 1800mAh CB",
-    "_model": "it5606L 4+4",
-    "_brand": "itel-FP",
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -48415,6 +48220,9 @@
     },
     "ASC-M-Jenzabar Limited": {
       "Good": 1
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 3
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 14
@@ -49028,9 +48836,7 @@
   },
   "38201755": {
     "_desc": "Pit box it2165 it2165&AFR",
-    "_model": "it2165 8+4",
-    "_brand": "itel-FP",
-    "_material_group": "271",
+    "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 1
@@ -49324,7 +49130,7 @@
       "Good": 1
     },
     "ASC-M-Femtech Offa": {
-      "Good": 34
+      "Good": 32
     },
     "Carlcare-Kano": {
       "Good": 243
@@ -49441,7 +49247,7 @@
       "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 125
+      "Good": 118
     },
     "Carlcare-Port-harcourt": {
       "Good": 359
@@ -49680,7 +49486,7 @@
     }
   },
   "19201065": {
-    "_desc": "MIC-Si,200Ω,-38±1dB,2.75*1.85*0.9,Goer",
+    "_desc": "MIC-Si,200惟,-38卤1dB,2.75*1.85*0.9,Goer",
     "_material_group": "192",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -49944,7 +49750,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 60
+      "Good": 57
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -50136,8 +49942,6 @@
   },
   "23002383": {
     "_desc": "FPCA SIDEKEY 1L A669L",
-    "_model": "A669L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -50228,7 +50032,7 @@
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 14
+      "Good": 12
     },
     "Carlcare-Ibadan": {
       "Good": 1
@@ -50650,7 +50454,7 @@
   },
   "38107621": {
     "_desc": "Protective cover A681L MIDNIGHT BLACK V1 TKS N W06",
-    "_material_group": "214",
+    "_material_group": "256",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 7
@@ -50959,8 +50763,6 @@
   },
   "14201164": {
     "_desc": "SPI,NOR,64M,VSOP8,GD25LQ64CVIG",
-    "_model": "it5081N 8+8",
-    "_brand": "itel-FP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -51483,8 +51285,6 @@
   },
   "19401470": {
     "_desc": "BOX speaker 42.4*16.6*4.5 151165 CONN X6895",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -51702,8 +51502,6 @@
   },
   "34300162": {
     "_desc": "RF Switch SP8T 2*2*0.6mm",
-    "_model": "C671L 256+4",
-    "_brand": "itel-SP",
     "_material_group": "143",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -52514,7 +52312,7 @@
   },
   "37301947": {
     "_desc": "C-lens X6843 BLACK R V CAM V1 HP",
-    "_material_group": "235",
+    "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 35
@@ -53133,7 +52931,7 @@
   },
   "17201969": {
     "_desc": "COB AF 8M GC08A8 A 5 BG B",
-    "_material_group": "17201",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 15
@@ -53150,8 +52948,6 @@
   },
   "17601146": {
     "_desc": "CAP FP ICNF7339AL 5 DARK BLACK",
-    "_model": "A669L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -53528,8 +53324,6 @@
   },
   "14101024": {
     "_desc": "IC PMU;SC2720;BGA5.5*5.5*0.85",
-    "_model": "A14 8+512",
-    "_brand": "itel-SP",
     "_material_group": "141",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -53595,8 +53389,6 @@
   },
   "19401153": {
     "_desc": "SPK 2415 16 3.8 E",
-    "_model": "it6131 8+8",
-    "_brand": "itel-FP",
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -53648,8 +53440,6 @@
   },
   "38107718": {
     "_desc": "Mi hsg P681N ENERGY PURPLE V1 ZY N",
-    "_model": "P681N 128+6",
-    "_brand": "itel-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -54819,8 +54609,6 @@
   },
   "23002830": {
     "_desc": "FPCA LFX 2L X6895",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -54926,8 +54714,6 @@
   },
   "14201613": {
     "_desc": "EMMC 64G 153B 0.8 FO02",
-    "_model": "KL4 64+3",
-    "_brand": "TECNO-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -54970,9 +54756,7 @@
   },
   "38601675": {
     "_desc": "Warranty card TECNO 13M English&2024",
-    "_model": "KM5 256+8",
-    "_brand": "TECNO-SP",
-    "_material_group": "276",
+    "_material_group": "277",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 45
@@ -55054,7 +54838,7 @@
     }
   },
   "12116328": {
-    "_desc": "PCBA SUB H581 1 A1 V1.2",
+    "_desc": "Homemade PCBA SUB H581 1 A1 V1.2",
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -55524,8 +55308,6 @@
   },
   "19001113": {
     "_desc": "BT ANT 0.8*21 it5605N",
-    "_model": "it5605N 4+4",
-    "_brand": "itel-FP",
     "_material_group": "190",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -56092,7 +55874,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 22
+      "Good": 21
     },
     "Carlcare-Kano": {
       "Good": 3
@@ -56222,9 +56004,7 @@
   },
   "38203950": {
     "_desc": "Pit box it5606T it5606&mini&BF",
-    "_model": "it5606T 4+4",
-    "_brand": "itel-FP",
-    "_material_group": "271",
+    "_material_group": "277",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 60
@@ -56377,8 +56157,6 @@
   },
   "23308952": {
     "_desc": "SPK con fb 12.5*9.7*0.10 T315 V0",
-    "_model": "T315 4+4",
-    "_brand": "TECNO-FP",
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -56661,8 +56439,6 @@
   },
   "19501126": {
     "_desc": "REC 0.9*0.8*2.05 Spring",
-    "_model": "KN8 256+8",
-    "_brand": "TECNO-SP",
     "_material_group": "195",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -56848,7 +56624,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Kraaft Technology & services": {
       "Good": 1
@@ -57614,8 +57390,6 @@
   },
   "35200097": {
     "_desc": "SIM CONN nano Hinge 13.05*11*1.5mm",
-    "_model": "E2230 8+8",
-    "_brand": "Philips-FP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -58125,8 +57899,6 @@
   },
   "19301088": {
     "_desc": "motor COIN 1027 L10 M",
-    "_model": "A676L 128+3",
-    "_brand": "itel-SP",
     "_material_group": "193",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -58177,8 +57949,6 @@
   },
   "35200033": {
     "_desc": "3in1 CONN Other Other 8.22*8*0.85mm",
-    "_model": "A662L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -58591,6 +58361,9 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 9
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 2
     }
   },
   "23002684": {
@@ -59215,7 +58988,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 2
     },
     "Benin-MWH": {
       "Good": 1
@@ -60699,7 +60472,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 47
+      "Good": 46
     },
     "Carlcare-Warri": {
       "Good": 5
@@ -61322,7 +61095,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 7
+      "Good": 6
     },
     "Carlcare-Abuja": {
       "Good": 2
@@ -61651,8 +61424,6 @@
   },
   "14201514": {
     "_desc": "EMMC 128G 153B 1.0 HI01",
-    "_model": "KI7 128+8",
-    "_brand": "TECNO-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -62322,8 +62093,6 @@
   },
   "37600958": {
     "_desc": "Composite card holder X6895 DIVE BLUE V0 JEM N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -63159,8 +62928,6 @@
   },
   "23310942": {
     "_desc": "Bat fill Foam 74.0*45.0*0.5 T486 V0",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -63759,8 +63526,6 @@
   },
   "23002779": {
     "_desc": "FPCA Main 2L X6891",
-    "_model": "X6891 512+12",
-    "_brand": "Infinix-SP",
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -64117,8 +63882,6 @@
   },
   "37301543": {
     "_desc": "Composite back cover assembly X6895 GREEN TEXTURE V0 JRXC GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -64434,8 +64197,6 @@
   },
   "19501149": {
     "_desc": "Square receiver 12*6*2.7mm Wires",
-    "_model": "X1103 128+8",
-    "_brand": "Infinix-SP",
     "_material_group": "195",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -64469,8 +64230,6 @@
   },
   "38107155": {
     "_desc": "Back cover assembly it5606T DEEP BLUE V0 DX itel N",
-    "_model": "it5606T 4+4",
-    "_brand": "itel-FP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -64577,8 +64336,6 @@
   },
   "23310040": {
     "_desc": "Battery Adhesive 34*6*0.17 it5235 V0",
-    "_model": "it5235 4+4",
-    "_brand": "itel-FP",
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -65061,7 +64818,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Great Mind Telecom Service": {
       "Good": 1
@@ -65371,9 +65128,6 @@
     "ASC-M-Beecasual Ventures": {
       "Good": 2
     },
-    "ASC-Ets Technology World": {
-      "Good": 3
-    },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 1
     },
@@ -65407,9 +65161,6 @@
     },
     "Carlcare-Onitsha": {
       "Good": 1
-    },
-    "ASC-Ets Technology World": {
-      "Good": 4
     },
     "ASC-M-Adehero Service": {
       "Good": 1
@@ -65497,8 +65248,6 @@
   },
   "38100858": {
     "_desc": "R hsg asm it2163N BLACK V0 EH",
-    "_model": "it2163N 8+4",
-    "_brand": "itel-FP",
     "_material_group": "211",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -65644,8 +65393,6 @@
   },
   "38103429": {
     "_desc": "Front housing assembly it2165 CITY BLUE V0 WR plan2",
-    "_model": "it2165 8+4",
-    "_brand": "itel-FP",
     "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -65775,8 +65522,6 @@
   },
   "38106506": {
     "_desc": "Middle housing X6895 SILVER DANCER V0 GZ GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -65960,7 +65705,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-KONAMI": {
       "Good": 0
@@ -66869,8 +66614,6 @@
   },
   "38106292": {
     "_desc": "Mi hsg X6840 SUNLIKE ORANGE V0 XG GK N",
-    "_model": "X6840 64+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -67149,8 +66892,6 @@
   },
   "25301535": {
     "_desc": "Type C Cab C010-A Au-30u 0.85 4 Bl wrap",
-    "_model": "A663L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "253",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -67218,7 +66959,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Matga Service": {
       "Good": 2
@@ -67692,7 +67433,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 7
+      "Good": 5
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -67926,8 +67667,6 @@
   },
   "38107274": {
     "_desc": "Main Key it5606T Black+Champagne Gold EN N",
-    "_model": "it5606T 4+4",
-    "_brand": "itel-FP",
     "_material_group": "213",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -68298,8 +68037,6 @@
   },
   "15301474": {
     "_desc": "SIM,S,NANO,03-06211-007",
-    "_model": "it9010 128+48",
-    "_brand": "itel-FP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -68528,8 +68265,6 @@
   },
   "15301467": {
     "_desc": "TFLASH,SINGLE,TRAY,S251-0B10F23F",
-    "_model": "LF7n 128+6",
-    "_brand": "TECNO-SP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -69301,8 +69036,6 @@
   },
   "19401471": {
     "_desc": "BOX speaker 42.4*16.6*4.5 151122 CONN X6895",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -69493,7 +69226,7 @@
     }
   },
   "12116045": {
-    "_desc": "ANT SUB H581 1 A1 V1.1",
+    "_desc": "Homemade ANT SUB H581 1 A1 V1.1",
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -69514,8 +69247,6 @@
   },
   "14001032": {
     "_desc": "IC CPU SC9863A1",
-    "_model": "S661L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "140",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -69863,8 +69594,6 @@
   },
   "38106507": {
     "_desc": "Middle housing X6895 SILVER DANCER V0 YH GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -70096,8 +69825,6 @@
   },
   "37301450": {
     "_desc": "Composite back cover assembly X6895 NIGHT PULSE V0 JRXC GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -70132,7 +69859,7 @@
     "_material_group": "170",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 6
+      "Good": 5
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 4
@@ -70366,8 +70093,6 @@
   },
   "37301866": {
     "_desc": "Cp b-cov asm T486 MVIOLET V0 JPC TECNO N",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -70753,8 +70478,6 @@
   },
   "38107277": {
     "_desc": "Back cover assembly it5606T BLACK V0 DX itel N",
-    "_model": "it5606T 4+4",
-    "_brand": "itel-FP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -70792,8 +70515,6 @@
   },
   "14301389": {
     "_desc": "IC-Switch,DPDT,WS7822LE",
-    "_model": "X6731B 256+8",
-    "_brand": "Infinix-SP",
     "_material_group": "143",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -71292,8 +71013,6 @@
   },
   "25201495": {
     "_desc": "EP half in-ear TYPE C 31ET-1 WHITE",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "252",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -71427,10 +71146,10 @@
   },
   "17201890": {
     "_desc": "COM FF 8M GC08A8-MADD0 A 4P BG B",
-    "_material_group": "17201",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 38
+      "Good": 37
     },
     "Carlcare-Onitsha": {
       "Good": 3
@@ -71603,8 +71322,6 @@
   },
   "38106892": {
     "_desc": "Middle housing X6895 QUIET VIOLET V1 YH GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -71830,7 +71547,7 @@
   },
   "17201980": {
     "_desc": "COM module AF 8M GC08A8-MADF0 A 4P BG B 1.0 SJ",
-    "_material_group": "17202",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 5
@@ -72035,8 +71752,6 @@
   },
   "23500096": {
     "_desc": "retrieve card pin V1.0",
-    "_model": "CL7 512+12",
-    "_brand": "TECNO-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -72536,7 +72251,7 @@
   },
   "38204083": {
     "_desc": "Pit box X6843 OP W12",
-    "_material_group": "271",
+    "_material_group": "277",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 1
@@ -72574,8 +72289,6 @@
   },
   "37200634": {
     "_desc": "Glass Camera lens CN7c BLACK 0.5 main V1 RO BD",
-    "_model": "CN7c 256+12",
-    "_brand": "TECNO-SP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -72685,8 +72398,6 @@
   },
   "37200662": {
     "_desc": "Glass Camera lens X6895 BLACK 0.5 B CAM V0 DT N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -72740,9 +72451,6 @@
       "Good": 3
     },
     "ASC-M-Device Hub Limited": {
-      "Good": 1
-    },
-    "ASC-Ets Technology World": {
       "Good": 1
     },
     "Carlcare-Ibadan": {
@@ -73080,7 +72788,7 @@
   },
   "38107689": {
     "_desc": "Side fun key Vol Key X6843 CHERRY V1 GYN",
-    "_material_group": "235",
+    "_material_group": "213",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 95
@@ -73564,8 +73272,6 @@
   },
   "15301505": {
     "_desc": "SIM,S,MICRO,S186-1B02F13F W12",
-    "_model": "BE7 32+2",
-    "_brand": "TECNO-SP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -73795,8 +73501,6 @@
   },
   "21001988": {
     "_desc": "F hsg asm it5606 dark blue PC+ABS AFR",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -73982,7 +73686,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 2
     },
     "Carlcare-Port-harcourt": {
       "Good": 2
@@ -74088,8 +73792,6 @@
   },
   "15600391": {
     "_desc": "MTK PMIC MFC WFBGA",
-    "_model": "LJ8 256+12",
-    "_brand": "TECNO-SP",
     "_material_group": "156",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -74196,8 +73898,6 @@
   },
   "37200663": {
     "_desc": "Glass Camera lens X6895 BLACK 0.5 B CAM V0 HP N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -74713,8 +74413,6 @@
   },
   "35200080": {
     "_desc": "SIM CONN nano Other 8*7.95*0.94",
-    "_model": "A665L 64+4",
-    "_brand": "itel-SP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -75101,7 +74799,7 @@
     }
   },
   "15001090": {
-    "_desc": "TVS-polar,2-Lines,5V,1.4pF,0402",
+    "_desc": "TVS-polar 2-Lines 5V 1.4pF 0402",
     "_material_group": "150",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -75237,8 +74935,6 @@
   },
   "38105962": {
     "_desc": "Mi hsg CN7c MOONSHADOW BLACK V0 GZ GK N",
-    "_model": "CN7c 256+8",
-    "_brand": "TECNO-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -75490,8 +75186,6 @@
   },
   "14401357": {
     "_desc": "IC-Charge,3A,SGM41516DYG/TR",
-    "_model": "LE6h 64+4",
-    "_brand": "TECNO-SP",
     "_material_group": "144",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -75681,7 +75375,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 2
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -75690,6 +75384,9 @@
       "Good": 1
     },
     "ASC-M-Don-Yellow Tech": {
+      "Good": 3
+    },
+    "ASC-M-Femtech Offa": {
       "Good": 3
     },
     "Carlcare-Kano": {
@@ -75987,8 +75684,6 @@
   },
   "23304158": {
     "_desc": "LCD In mylar 26.52*19*0.05 it5606",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -76045,9 +75740,6 @@
     "ASC-M-Kraaft Technology & services": {
       "Good": 2
     },
-    "ASC-M-Femtech Offa": {
-      "Good": 1
-    },
     "Carlcare-Kano": {
       "Good": 11
     },
@@ -76061,7 +75753,7 @@
       "Good": 2
     },
     "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 4
@@ -76157,17 +75849,12 @@
     "Nigeria-MWH": {
       "Good": 1
     },
-    "ASC-Ets Technology World": {
-      "Good": 1
-    },
     "ASC-M-Triple Sea Integrated Services Ltd": {
       "Good": 0
     }
   },
   "38106586": {
     "_desc": "Front housing assembly T530 TITANIUM GOLD V0 DX PVD",
-    "_model": "A676L 128+3",
-    "_brand": "itel-SP",
     "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -76291,8 +75978,6 @@
   },
   "38106183": {
     "_desc": "Mi hsg X6840 SHADOW BLACK V0 XG GK N",
-    "_model": "X6840 64+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -76413,7 +76098,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 68
+      "Good": 66
     },
     "ASC-M-Matga Service": {
       "Good": 5
@@ -76428,7 +76113,7 @@
       "Good": 2
     },
     "ASC-M-Femtech Offa": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Kano": {
       "Good": 23
@@ -76896,7 +76581,7 @@
   },
   "17201526": {
     "_desc": "CAM STDP FF 8W GC6133 it2160 V1.0",
-    "_material_group": "17201",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 304
@@ -76934,8 +76619,6 @@
   },
   "25002291": {
     "_desc": "AL Bat BL-15HP 1500mAh CB",
-    "_model": "E2130 4+4",
-    "_brand": "Philips-FP",
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -77054,8 +76737,6 @@
   },
   "38101466": {
     "_desc": "R hsg asm it2165 BLACK V0 WR",
-    "_model": "it2165 4+4",
-    "_brand": "itel-FP",
     "_material_group": "211",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -77145,6 +76826,9 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 0
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 2
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 2
@@ -77358,8 +77042,6 @@
   },
   "37000344": {
     "_desc": "Lens A669L 46.15*46.15 BLACK R MCAM V2 N",
-    "_model": "A669L 64+2",
-    "_brand": "itel-SP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -77578,9 +77260,7 @@
     }
   },
   "12110642": {
-    "_desc": "PCBA SUB MA2432 1 A1 V1.0",
-    "_model": "Flip1 8+8",
-    "_brand": "itel-FP",
+    "_desc": "Homemade PCBA SUB MA2432 1 A1 V1.0",
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -77811,9 +77491,6 @@
       "Good": 3
     },
     "ASC-M-Femtech Offa": {
-      "Good": 1
-    },
-    "ASC-Ets Technology World": {
       "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
@@ -78414,8 +78091,6 @@
   },
   "25102089": {
     "_desc": "USB charge UK U180TKC-CE-OB-KT 18W Wh",
-    "_model": "KM4k 128+4",
-    "_brand": "TECNO-SP",
     "_material_group": "251",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -78470,8 +78145,6 @@
   },
   "37500490": {
     "_desc": "MIM widget Pick pin P10005L SILVER V1 CX",
-    "_model": "P10005L 128+4",
-    "_brand": "itel-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -78600,8 +78273,6 @@
   },
   "25002727": {
     "_desc": "PL Bat BL-49NT 4900mAh CB",
-    "_model": "KM4 64+3",
-    "_brand": "TECNO-SP",
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -78764,8 +78435,6 @@
   },
   "15700119": {
     "_desc": "IC-PMU,MT6360UP/AHD",
-    "_model": "X671B 128+8",
-    "_brand": "Infinix-SP",
     "_material_group": "157",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -78784,7 +78453,7 @@
   },
   "17202033": {
     "_desc": "COB module AF 50M GC50F6A-WA12A A 5P BG B 1.0 ST",
-    "_material_group": "17202",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 9
@@ -78854,8 +78523,6 @@
   },
   "37601132": {
     "_desc": "C-Holder P681N ENERGY PURPLE V1 SL N",
-    "_model": "P681N 128+6",
-    "_brand": "itel-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -79508,7 +79175,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 13
+      "Good": 11
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -80272,8 +79939,6 @@
   },
   "25102037": {
     "_desc": "Wired charger EU itel-IML06 1.75W Bl VX",
-    "_model": "CX02 4+4",
-    "_brand": "itel-FP",
     "_material_group": "251",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -82467,8 +82132,6 @@
   },
   "35200062": {
     "_desc": "SIM CONN micro Push-Push 34.5*16.8*1.35",
-    "_model": "A663L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -83723,8 +83386,6 @@
   },
   "37600935": {
     "_desc": "Composite card holder X6895 NIGHT PULSE V0 JEM N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -83907,7 +83568,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 28
+      "Good": 25
     },
     "ASC-M-Matga Service": {
       "Good": 12
@@ -84307,8 +83968,6 @@
   },
   "23002781": {
     "_desc": "FPCA Flash LED 2L X6891",
-    "_model": "X6891 512+12",
-    "_brand": "Infinix-SP",
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -84576,8 +84235,6 @@
   },
   "25002402": {
     "_desc": "Aluminium shell battery BL-20NP 2000mAh CB HT",
-    "_model": "E2830 8+8",
-    "_brand": "Philips-FP",
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -84592,8 +84249,6 @@
   },
   "19401393": {
     "_desc": "BOX SPK 17*12*2.05&Down1 FPC X1102",
-    "_model": "X1102B 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -84643,8 +84298,6 @@
   },
   "23308727": {
     "_desc": "SPK Con foam 5*8*0.5 S501 V0",
-    "_model": "X1103 128+8",
-    "_brand": "Infinix-SP",
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -84894,9 +84547,7 @@
     }
   },
   "12116425": {
-    "_desc": "ANT SUB H992 1 A1 V1.1",
-    "_model": "X6891 256+12",
-    "_brand": "Infinix-SP",
+    "_desc": "Homemade ANT SUB H992 1 A1 V1.1",
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -85008,7 +84659,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 34
+      "Good": 32
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -85259,8 +84910,6 @@
   },
   "15301325": {
     "_desc": "TFLASH-SIMPL-D,11.25x7.0x1.45,9PIN,GND",
-    "_model": "W5006X 16+1",
-    "_brand": "itel-SP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -85737,8 +85386,6 @@
   },
   "37301747": {
     "_desc": "Composite back cover assembly X6895 DIVE BLUE V1 JRXC GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -86011,8 +85658,6 @@
   },
   "38106832": {
     "_desc": "Rear housing assembly T486 BLACK V0 YJ",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "211",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -86473,8 +86118,6 @@
   },
   "37000515": {
     "_desc": "Camera lens T486 31.04*27.49*1.2 BLACK up V0 PC",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -86483,8 +86126,6 @@
   },
   "38107602": {
     "_desc": "Middle housing P681N SHIELD SILVER V1 ZY GK N W06",
-    "_model": "P681N 128+4",
-    "_brand": "itel-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -86593,8 +86234,6 @@
   },
   "19501174": {
     "_desc": "Square receiver 10*12*3 FPC W06",
-    "_model": "P681N 128+6",
-    "_brand": "itel-SP",
     "_material_group": "195",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -86903,8 +86542,6 @@
   },
   "19101409": {
     "_desc": "Coa cable 1 0.81mm 93.7mm Black V1",
-    "_model": "X1102B 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "191",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -86928,7 +86565,7 @@
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 10
+      "Good": 9
     },
     "ASC-M-7village": {
       "Good": 1
@@ -87092,7 +86729,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 14
+      "Good": 9
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 1
@@ -87493,7 +87130,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 77
+      "Good": 76
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -87866,8 +87503,6 @@
   },
   "23310941": {
     "_desc": "Battery Cover Ads 144.2*62.7*0.3 T486 V0",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -88204,7 +87839,7 @@
       "Good": 2
     },
     "ASC-M-Monday Mega Enterprise": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Crescita Global Resources Ltd": {
       "Good": 4
@@ -88268,7 +87903,7 @@
   },
   "37200610": {
     "_desc": "Glass Camera lens KN4 BLACK 0.5 M CAM V0 RO BD",
-    "_material_group": "212",
+    "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 1
@@ -88426,8 +88061,6 @@
   },
   "38100856": {
     "_desc": "R hsg asm it2163N DARK GREY V0 DX",
-    "_model": "it2163N 8+4",
-    "_brand": "itel-FP",
     "_material_group": "211",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -88843,7 +88476,7 @@
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 26
+      "Good": 25
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -89496,8 +89129,6 @@
   },
   "17601399": {
     "_desc": "CAP FP GSL6195 18 LIGHT PURPLE",
-    "_model": "X6895B 256+8",
-    "_brand": "Infinix-SP",
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -89538,8 +89169,6 @@
   },
   "23002878": {
     "_desc": "FPC Flash LED 2L T486",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -89650,8 +89279,6 @@
   },
   "23309157": {
     "_desc": "LCD solder pad mylar 30*8*0.05 it5627 V0",
-    "_model": "A676L 128+3",
-    "_brand": "itel-SP",
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -89660,8 +89287,6 @@
   },
   "38501668": {
     "_desc": "Ad film X6887 BOPP allcoated&1cell&OP&V2",
-    "_model": "X6887 128+6",
-    "_brand": "Infinix-SP",
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -89819,8 +89444,6 @@
   },
   "38106339": {
     "_desc": "Rear housing assembly T530 BLACK V0 DX PC",
-    "_model": "A676L 128+3",
-    "_brand": "itel-SP",
     "_material_group": "211",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -89929,7 +89552,7 @@
   },
   "17202049": {
     "_desc": "COB module FF 8M GC08A3-WA1XA A 4P BG B 1.0 TXD",
-    "_material_group": "17201",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 28
@@ -90394,8 +90017,6 @@
   },
   "25201434": {
     "_desc": "Earphone TYPE C 31ET 1200mm WHITE",
-    "_model": "S681LN 128+4",
-    "_brand": "itel-SP",
     "_material_group": "252",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -90745,9 +90366,7 @@
   },
   "38203542": {
     "_desc": "Lid-base box X6895 1cell&OP",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
-    "_material_group": "271",
+    "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 102
@@ -90785,7 +90404,7 @@
   },
   "38107620": {
     "_desc": "Prot cover A681L MIDNIGHT BLACK V1 KP N",
-    "_material_group": "255",
+    "_material_group": "256",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 7
@@ -91452,8 +91071,6 @@
   },
   "15301507": {
     "_desc": "SIM,S,NANO,S186-1B01F13F W12",
-    "_model": "BE7 32+2",
-    "_brand": "TECNO-SP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -91467,7 +91084,7 @@
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 85
+      "Good": 83
     },
     "Carlcare-Ibadan": {
       "Good": 2
@@ -91531,7 +91148,7 @@
   },
   "17201941": {
     "_desc": "COB AF 13M OV13B10-GA5A A 5P BG B",
-    "_material_group": "17202",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 5
@@ -91625,8 +91242,6 @@
   },
   "15301431": {
     "_desc": "Single SIM,S,NANO,S126-5B06F13A",
-    "_model": "W5006X 16+1",
-    "_brand": "itel-SP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -92012,8 +91627,6 @@
   },
   "37301492": {
     "_desc": "Composite back cover assembly X6895 SILVER DANCER V0 JRXC GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -92054,8 +91667,6 @@
   },
   "38107462": {
     "_desc": "Protective cover KO2 TRANSLUCENT V1 KP TPU W06",
-    "_model": "KO2 64+4",
-    "_brand": "TECNO-SP",
     "_material_group": "256",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -92404,8 +92015,6 @@
   },
   "23502639": {
     "_desc": "SPK frame asm it5606 black ABS",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -93405,8 +93014,6 @@
   },
   "12207219": {
     "_desc": "PF Bat cov asm CN7c MOONSHADOW BLACK",
-    "_model": "CN7c 256+8",
-    "_brand": "TECNO-SP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -93586,8 +93193,6 @@
   },
   "38103248": {
     "_desc": "Main Key it2165 Black+Black EN P+R",
-    "_model": "it2165 8+4",
-    "_brand": "itel-FP",
     "_material_group": "213",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -93664,8 +93269,6 @@
   },
   "21302711": {
     "_desc": "Mainkey it5606 black+champgold P+REN AFR",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "213",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -93726,8 +93329,6 @@
   },
   "37600974": {
     "_desc": "Composite card holder X6895 GREEN TEXTURE V0 JEM N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -93771,8 +93372,6 @@
   },
   "38106826": {
     "_desc": "Main Key T486 ShadowBlack+ChampagneGold EN P+R",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "213",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -94129,8 +93728,6 @@
   },
   "19401138": {
     "_desc": "SPK 0020 L15 H5.0 vib SE",
-    "_model": "it2190 4+4",
-    "_brand": "itel-FP",
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -94407,8 +94004,6 @@
   },
   "37301870": {
     "_desc": "Composite back cover assembly X6895 DIVE BLUE V2 JPC GK N",
-    "_model": "X6895B 256+6",
-    "_brand": "Infinix-SP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -94583,8 +94178,6 @@
   },
   "38106891": {
     "_desc": "Middle housing X6895 QUIET VIOLET V1 GZ GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -95188,8 +94781,6 @@
   },
   "25002957": {
     "_desc": "Polymer battery BL-58JX 5800mAh CB ATL Air Freight",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -95197,6 +94788,9 @@
     },
     "ASC-M-Great Mind Telecom Service": {
       "Good": 2
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 3
     },
     "Carlcare-Kano": {
       "Good": 33
@@ -95478,8 +95072,6 @@
   },
   "33600022": {
     "_desc": "2GPA GSM LGA32",
-    "_model": "SG600N 8+8",
-    "_brand": "itel-FP",
     "_material_group": "143",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -95667,8 +95259,6 @@
   },
   "15301380": {
     "_desc": "USB-B,T/ON，5.3x7.25x2.45,5PIN,DIP；",
-    "_model": "it5626N 8+8",
-    "_brand": "itel-FP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -96332,8 +95922,6 @@
   },
   "19001117": {
     "_desc": "Bluetooth Antenna_0.8*25_it5607_Black",
-    "_model": "it5331N 4+4",
-    "_brand": "itel-FP",
     "_material_group": "190",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -96438,7 +96026,7 @@
       "Good": 3
     },
     "ASC-M-Monday Mega Enterprise": {
-      "Good": 2
+      "Good": 1
     }
   },
   "21400097": {
@@ -96537,7 +96125,7 @@
   },
   "17201874": {
     "_desc": "CSP FF AI CDPT-B0805-Y8-A6 A 1P NA B",
-    "_material_group": "17201",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 164
@@ -96969,8 +96557,6 @@
   },
   "19401392": {
     "_desc": "BOX SPK 17*12*2.05&UP1 FPC X1102",
-    "_model": "X1102B 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -97037,7 +96623,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -97212,8 +96798,6 @@
   },
   "15700092": {
     "_desc": "IC-PMU,MT6315NP/B",
-    "_model": "X671 64+6",
-    "_brand": "Infinix-SP",
     "_material_group": "157",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -97631,8 +97215,6 @@
   },
   "37200578": {
     "_desc": "Glass Camera lens CN7c BLACK 0.5 Tele V0 RO CN",
-    "_model": "CN7c 256+12",
-    "_brand": "TECNO-SP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -98279,7 +97861,7 @@
     }
   },
   "17201986": {
-    "_desc": "COB FF 8M GC08A8-WA1XA A 4P BG B",
+    "_desc": "COB module FF 8M GC08A8-WA1XA A 4P BG B 1.0 TXD",
     "_material_group": "17201",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -98985,8 +98567,6 @@
   },
   "35200100": {
     "_desc": "2in1 CONN SIM+T Flat 8*3.4*0.5mm",
-    "_model": "A667LP 64+3",
-    "_brand": "itel-SP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -99174,8 +98754,6 @@
   },
   "25002938": {
     "_desc": "PL Bat BL-63AX 6340mAh CB AIR",
-    "_model": "X6887 256+8",
-    "_brand": "Infinix-SP",
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -99188,7 +98766,7 @@
       "Good": 1
     },
     "ASC-M-Femtech Offa": {
-      "Good": 1
+      "Good": 2
     },
     "ASC-M-Zikniks Suleja": {
       "Good": 4
@@ -99379,8 +98957,6 @@
   },
   "37600489": {
     "_desc": "C-Holder A669L DAWN BLUE V1 HXD N",
-    "_model": "A669L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -99467,8 +99043,6 @@
   },
   "21102271": {
     "_desc": "R hsg asm it5606 city blue PC+ABS AFR",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "211",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -99732,7 +99306,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 11
+      "Good": 8
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -99967,7 +99541,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 10
+      "Good": 6
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -100439,9 +100013,7 @@
   },
   "38203274": {
     "_desc": "Lid and base box X6887 OP",
-    "_model": "X6887 128+8",
-    "_brand": "Infinix-SP",
-    "_material_group": "271",
+    "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 100
@@ -100552,8 +100124,6 @@
   },
   "15600180": {
     "_desc": "IC-CPU,MT6769V/CZ",
-    "_model": "LF7n 128+6",
-    "_brand": "TECNO-SP",
     "_material_group": "156",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -100731,7 +100301,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 16
+      "Good": 15
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 4
@@ -100797,8 +100367,6 @@
   },
   "23002837": {
     "_desc": "FPCA LFX 2L X6895",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -101228,8 +100796,6 @@
   },
   "21002033": {
     "_desc": "F hsg asm it5606 black PC+ABS AFR",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -101497,7 +101063,7 @@
       "Good": 6
     },
     "ASC-Ets Technology World": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 1
@@ -102075,8 +101641,6 @@
   },
   "19401185": {
     "_desc": "SPK 0020 L27 H5.0 vib TL",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -102087,6 +101651,9 @@
     },
     "ASC-M-Kraaft Technology & services": {
       "Good": 1
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 9
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
@@ -102435,8 +102002,6 @@
   },
   "19001148": {
     "_desc": "Bluetooth ANT 0.8*23 it9010 Black",
-    "_model": "A676L 128+3",
-    "_brand": "itel-SP",
     "_material_group": "190",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -102650,8 +102215,6 @@
   },
   "19401467": {
     "_desc": "Square speaker 15*11*2.5 Spring W06",
-    "_model": "A6611L 64+2",
-    "_brand": "itel-SP",
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -102694,7 +102257,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 2
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -102841,7 +102404,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 55
+      "Good": 54
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -103104,8 +102667,6 @@
   },
   "23800141": {
     "_desc": "IMEI label 26*15MM",
-    "_model": "it5081N 8+8",
-    "_brand": "itel-FP",
     "_material_group": "238",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -103395,8 +102956,6 @@
   },
   "23502643": {
     "_desc": "Torch M 1LED 14.88*6.2*8.2 L40 QXY V2",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -104095,9 +103654,6 @@
     "Carlcare-Benin": {
       "Good": 1
     },
-    "ASC-Ets Technology World": {
-      "Good": 2
-    },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 1
     },
@@ -104791,7 +104347,7 @@
     }
   },
   "35200104": {
-    "_desc": "USB CONN Type-C F of PCB 1.18mm 16PIN",
+    "_desc": "USB  connector Type-C F of PCB 1.18mm 16PIN",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -105133,8 +104689,6 @@
   },
   "37301493": {
     "_desc": "Composite back cover assembly X6895 SILVER DANCER V0 JPC GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -105515,7 +105069,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 42
+      "Good": 41
     },
     "Carlcare-Kano": {
       "Good": 1
@@ -106365,7 +105919,7 @@
   },
   "38106407": {
     "_desc": "F hsg asm X6895 BLACK V0 YH N",
-    "_material_group": "235",
+    "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 50
@@ -106973,8 +106527,6 @@
   },
   "21002272": {
     "_desc": "F hsg asm it2163 dark blue PC+ABS",
-    "_model": "it2163 4+4",
-    "_brand": "itel-FP",
     "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -107205,8 +106757,6 @@
   },
   "25101988": {
     "_desc": "USB charge EU U050IEA 5W Bl",
-    "_model": "A667L 64+2",
-    "_brand": "itel-SP",
     "_material_group": "251",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -107365,7 +106915,7 @@
       "Good": 49
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 4
+      "Good": 2
     },
     "Carlcare-Port-harcourt": {
       "Good": 52
@@ -107405,8 +106955,6 @@
   },
   "35200034": {
     "_desc": "3in1 CONN Other Other 9.75*6.15*0.84mm",
-    "_model": "A662L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -108463,8 +108011,6 @@
   },
   "38106186": {
     "_desc": "Mi hsg X6840 POLARIS TITANIUM V0 ZY GK N",
-    "_model": "X6840 64+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -108754,8 +108300,6 @@
   },
   "25002900": {
     "_desc": "PL Bat BL-51EX 5100mAh CB",
-    "_model": "X6840 64+4",
-    "_brand": "Infinix-SP",
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -108800,9 +108344,7 @@
   },
   "17202043": {
     "_desc": "COB AF 13MP OV13855 A 3 IR B",
-    "_model": "S6320T 128+6",
-    "_brand": "Philips-SP",
-    "_material_group": "17202",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 6
@@ -108876,8 +108418,6 @@
   },
   "19101441": {
     "_desc": "Coa cable 3 0.64mm 131.6mm Blue V1",
-    "_model": "X6891 512+12",
-    "_brand": "Infinix-SP",
     "_material_group": "191",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -109708,7 +109248,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 19
+      "Good": 11
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -109897,8 +109437,6 @@
   },
   "34000054": {
     "_desc": "Charger Switch 4.5V 2.5A FCQFN 20pin",
-    "_model": "A662LM 64+2",
-    "_brand": "itel-SP",
     "_material_group": "144",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -110271,8 +109809,6 @@
   },
   "34000008": {
     "_desc": "Charger Switch 4.44V 3A CSP-20",
-    "_model": "A665L 64+4",
-    "_brand": "itel-SP",
     "_material_group": "144",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -110485,8 +110021,6 @@
   },
   "25002483": {
     "_desc": "AL Bat BL-38CI 3850mAh CB",
-    "_model": "A669L 64+2",
-    "_brand": "itel-SP",
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -110589,7 +110123,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 20
+      "Good": 18
     },
     "ASC-M-Great Mind Telecom Service": {
       "Good": 1
@@ -111446,8 +110980,6 @@
   },
   "37301690": {
     "_desc": "Composite back cover assembly T486 SHADOW BLACK V0 JPC TECNO PC",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -111674,8 +111206,6 @@
   },
   "14201564": {
     "_desc": "EMMC 256G 153B 1.0 FO01",
-    "_model": "X6836 256+8",
-    "_brand": "Infinix-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -112064,6 +111594,9 @@
     "ASC-M-Kraaft Technology & services": {
       "Good": 1
     },
+    "ASC-M-Femtech Offa": {
+      "Good": 2
+    },
     "Carlcare-Kano": {
       "Good": 16
     },
@@ -112089,9 +111622,6 @@
       "Good": 8
     },
     "ASC-Ets Technology World": {
-      "Good": 1
-    },
-    "ASC-M-MMS Dot Global Ventures Limited": {
       "Good": 1
     },
     "ASC-M-Breva Enterprises Limited Ilorin": {
@@ -112305,8 +111835,6 @@
   },
   "37000167": {
     "_desc": "LCD lens E2130 0.8 BLACK V0 N",
-    "_model": "E2130 4+4",
-    "_brand": "Philips-FP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -112867,7 +112395,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 17
+      "Good": 16
     },
     "Carlcare-Kano": {
       "Good": 1
@@ -113055,8 +112583,6 @@
   },
   "38106584": {
     "_desc": "Main Key T530 Titanium Gold+Champagne Gold EN N",
-    "_model": "A676L 128+3",
-    "_brand": "itel-SP",
     "_material_group": "213",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -113511,7 +113037,7 @@
     "_material_group": "170",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 166
+      "Good": 163
     },
     "ASC-M-Matga Service": {
       "Good": 10
@@ -113533,6 +113059,9 @@
     },
     "ASC-M-Yisab Communication Nigeria": {
       "Good": 1
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 5
     },
     "Carlcare-Kano": {
       "Good": 221
@@ -114081,9 +113610,6 @@
     "Nigeria-MWH": {
       "Good": 90
     },
-    "ASC-Ets Technology World": {
-      "Good": 1
-    },
     "Carlcare-Ibadan": {
       "Good": 1
     }
@@ -114605,7 +114131,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 8
+      "Good": 6
     },
     "ASC-M-Great Mind Telecom Service": {
       "Good": 2
@@ -114741,8 +114267,6 @@
   },
   "14201518": {
     "_desc": "EMMC 64G 153B 1.0 HI01",
-    "_model": "BF7 64+3",
-    "_brand": "TECNO-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -114950,8 +114474,6 @@
   },
   "38107211": {
     "_desc": "Main Key it5606T Deep Blue EN N",
-    "_model": "it5606T 4+4",
-    "_brand": "itel-FP",
     "_material_group": "213",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -114965,7 +114487,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 47
+      "Good": 45
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -115291,8 +114813,6 @@
   },
   "23310940": {
     "_desc": "Thermistor fixed Mylar 40*8*0.05 T486 V0",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -115431,8 +114951,6 @@
   },
   "23310827": {
     "_desc": "Battery Adhesive 40*6*0.15 T530 V0",
-    "_model": "A676L 128+3",
-    "_brand": "itel-SP",
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -115496,9 +115014,7 @@
     }
   },
   "12116750": {
-    "_desc": "PCBA SUB H992 1 A1 V1.2",
-    "_model": "X6891 256+12",
-    "_brand": "Infinix-SP",
+    "_desc": "Homemade PCBA SUB H992 1 A1 V1.2",
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -115595,8 +115111,6 @@
   },
   "38106887": {
     "_desc": "Middle housing X6895 SILVER DANCER V1 GZ GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -115618,8 +115132,6 @@
   },
   "19401078": {
     "_desc": "SPK 0020 L15 H5.0 vib TL",
-    "_model": "it2090 4+4",
-    "_brand": "itel-FP",
     "_material_group": "194",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -115794,9 +115306,6 @@
     "Nigeria-MWH": {
       "Good": 10
     },
-    "ASC-Ets Technology World": {
-      "Good": 1
-    },
     "Carlcare-Ibadan": {
       "Good": 4
     }
@@ -115869,8 +115378,6 @@
   },
   "23805032": {
     "_desc": "Ad label Paper VILLAON&IMEI&40*34mm",
-    "_model": "S6320T 128+6",
-    "_brand": "Philips-SP",
     "_material_group": "238",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -116312,7 +115819,7 @@
       "Good": 1
     },
     "ASC-Ets Technology World": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Delinks Matrix Ikorodu": {
       "Good": 4
@@ -116694,8 +116201,6 @@
   },
   "19501152": {
     "_desc": "REC 8*9*2.1mm Spring",
-    "_model": "C681L 128+6",
-    "_brand": "itel-SP",
     "_material_group": "195",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -116720,9 +116225,7 @@
   },
   "38204066": {
     "_desc": "Lid-base box A681L A300+&Lid&Cherry&AFR",
-    "_model": "A681L 128+4",
-    "_brand": "itel-SP",
-    "_material_group": "271",
+    "_material_group": "277",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 4
@@ -116780,6 +116283,9 @@
     "ASC-M-Kraaft Technology & services": {
       "Good": 1
     },
+    "ASC-M-Femtech Offa": {
+      "Good": 3
+    },
     "Carlcare-Kano": {
       "Good": 5
     },
@@ -116835,8 +116341,6 @@
   },
   "37000311": {
     "_desc": "LCD lens it5606 0.8 BLACK VX N",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -116986,8 +116490,6 @@
   },
   "37000493": {
     "_desc": "Camera lens T530 φ12.9*1.5 BLACK After V0 PMMA",
-    "_model": "A676L 128+3",
-    "_brand": "itel-SP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -117789,7 +117291,7 @@
     "_material_group": "170",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 4
+      "Good": 3
     },
     "Carlcare-Onitsha": {
       "Good": 1
@@ -117830,7 +117332,7 @@
   },
   "37301394": {
     "_desc": "C-lens X6840 BLACK IR V0 JXHS",
-    "_material_group": "235",
+    "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 48
@@ -117912,7 +117414,7 @@
     }
   },
   "12118022": {
-    "_desc": "FLASH SUB X6843 V635AA 1 B1 V1.0",
+    "_desc": "Homemade FLASH SUB X6843 V635AA 1 B1 V1.0",
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -117985,8 +117487,6 @@
   },
   "37601091": {
     "_desc": "C-Holder KO2 BREEZE BLUE V1 HXD PC+GF",
-    "_model": "KO2 64+4",
-    "_brand": "TECNO-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -118015,7 +117515,7 @@
   },
   "17202111": {
     "_desc": "COB FF 5M MT510-0RR15 A 3P BG B",
-    "_material_group": "17201",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 30
@@ -118873,9 +118373,7 @@
   },
   "38203287": {
     "_desc": "Inner tray X6887 plasic&OP",
-    "_model": "X6887 128+8",
-    "_brand": "Infinix-SP",
-    "_material_group": "272",
+    "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 50
@@ -118988,12 +118486,10 @@
   },
   "19201037": {
     "_desc": "MIC 4015 L10 R XHT",
-    "_model": "V200 8+4",
-    "_brand": "VILLAON-FP",
     "_material_group": "192",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 17
+      "Good": 14
     },
     "Carlcare-Warri": {
       "Good": 4
@@ -119144,8 +118640,6 @@
   },
   "38106695": {
     "_desc": "Protective cover X6895 GREEN TEXTURE V0 KP N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "256",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -120524,8 +120018,6 @@
   },
   "19501135": {
     "_desc": "REC 9*8*2.35mm Spring",
-    "_model": "A667L 64+2",
-    "_brand": "itel-SP",
     "_material_group": "195",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -121469,8 +120961,6 @@
   },
   "37601090": {
     "_desc": "C-Holder KO2 SUNSET ORANGE V1 HXD PC+GF",
-    "_model": "KO2 64+4",
-    "_brand": "TECNO-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -121534,8 +121024,6 @@
   },
   "23310675": {
     "_desc": "Prot film X6879 T-layer",
-    "_model": "CN5 256+8",
-    "_brand": "TECNO-SP",
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -121601,7 +121089,7 @@
     "_material_group": "12202",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Warri": {
       "Good": 3
@@ -122148,8 +121636,6 @@
   },
   "38501869": {
     "_desc": "Ad film KO2 BOPP ALL coated",
-    "_model": "KO2 64+4",
-    "_brand": "TECNO-SP",
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -122481,7 +121967,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 5
+      "Good": 2
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -124514,8 +124000,6 @@
   },
   "38106185": {
     "_desc": "Mi hsg X6840 POLARIS TITANIUM V0 XG GK N",
-    "_model": "X6840 64+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -124947,8 +124431,6 @@
   },
   "38102687": {
     "_desc": "SPK Frame asm E2130 BLACK V0 EH",
-    "_model": "E2130 4+4",
-    "_brand": "Philips-FP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -125690,7 +125172,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 2
     }
   },
   "38501018": {
@@ -125770,8 +125252,6 @@
   },
   "38107075": {
     "_desc": "Main Key T486 Titanium Gold+Champagne Gold EN P+R",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "213",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -127720,8 +127200,6 @@
   },
   "25002329": {
     "_desc": "AL Bat BL-38CI 3850mAh CB",
-    "_model": "A669L 64+2",
-    "_brand": "itel-SP",
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -127999,8 +127477,6 @@
   },
   "17001428": {
     "_desc": "FP 1.77 QQVGA a-Si HKC",
-    "_model": "it2163N 8+4",
-    "_brand": "itel-FP",
     "_material_group": "170",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -128498,8 +127974,6 @@
   },
   "38501682": {
     "_desc": "Ad film X6895 BOPP allcoated&1cell&OP",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -128692,8 +128166,6 @@
   },
   "37601089": {
     "_desc": "C-Holder KO2 LUNAR TITANIUM V1 HXD PC+GF",
-    "_model": "KO2 64+4",
-    "_brand": "TECNO-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -129099,8 +128571,6 @@
   },
   "12207218": {
     "_desc": "Homemade PF 3in1 CN7c MOONSHADOW BLACK",
-    "_model": "CN7c 256+12",
-    "_brand": "TECNO-SP",
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -129587,9 +129057,7 @@
   },
   "17201853": {
     "_desc": "COM FF 5M GC05A2 A 4P IR B",
-    "_model": "A667L 64+2",
-    "_brand": "itel-SP",
-    "_material_group": "17201",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 61
@@ -129998,7 +129466,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 7
+      "Good": 6
     },
     "Carlcare-Onitsha": {
       "Good": 2
@@ -130132,12 +129600,10 @@
   },
   "12205224": {
     "_desc": "PF 3in1 A669L BLACK JT",
-    "_model": "A669L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 8
+      "Good": 6
     },
     "ASC-M-Matga Service": {
       "Good": 8
@@ -130239,8 +129705,6 @@
   },
   "17001425": {
     "_desc": "FP 1.77 QQVGA a-Si BOE",
-    "_model": "V2160 8+4",
-    "_brand": "VILLAON-FP",
     "_material_group": "170",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -130580,8 +130044,6 @@
   },
   "19101469": {
     "_desc": "Coaxial cable 1 0.64mm 131.3mm Black V1 W06",
-    "_model": "P681N 128+6",
-    "_brand": "itel-SP",
     "_material_group": "191",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -130873,8 +130335,6 @@
   },
   "15201036": {
     "_desc": "RF-COAXIAL,2.0x2.0x1.0,ECT",
-    "_model": "AC8 256+8",
-    "_brand": "TECNO-SP",
     "_material_group": "152",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -131193,7 +130653,7 @@
   },
   "37500448": {
     "_desc": "CircularCardPin KM4 26.05*11.7*0.9 V0 JY",
-    "_material_group": "212",
+    "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 13
@@ -131315,6 +130775,9 @@
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 10
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 3
     },
     "Carlcare-Ibadan": {
       "Good": 3
@@ -131592,8 +131055,6 @@
   },
   "23201742": {
     "_desc": "CAM lens it5606 PMMA 8.9*8.9*1.5 black",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -131786,8 +131247,6 @@
   },
   "17001461": {
     "_desc": "Feature Phone screen 3 QVGA a-Si CTC GC9307C",
-    "_model": "T528New 16+8",
-    "_brand": "TECNO-FP",
     "_material_group": "170",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -131907,7 +131366,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 3
+      "Good": 1
     },
     "Carlcare-Warri": {
       "Good": 2
@@ -132016,7 +131475,7 @@
     }
   },
   "12116272": {
-    "_desc": "Senser SUB H8924 1 A1 V1.1",
+    "_desc": "Homemade Senser SUB H8924 1 A1 V1.1",
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -132300,7 +131759,7 @@
     "_material_group": "174",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-M-Kraaft Technology & services": {
       "Good": 2
@@ -132593,9 +132052,7 @@
   },
   "38204064": {
     "_desc": "Lid-base box A681L A300+&Lid&Black&AFR",
-    "_model": "A681L 128+4",
-    "_brand": "itel-SP",
-    "_material_group": "271",
+    "_material_group": "277",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 3
@@ -132782,7 +132239,7 @@
   },
   "38107688": {
     "_desc": "Side fun key Vol Key X6843 BLUE V1 GYN",
-    "_material_group": "235",
+    "_material_group": "213",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 98
@@ -132808,7 +132265,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 60
+      "Good": 58
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -133831,8 +133288,6 @@
   },
   "25002728": {
     "_desc": "PL Bat BL-49NT 4900mAh CB",
-    "_model": "KM4 64+3",
-    "_brand": "TECNO-SP",
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -133969,7 +133424,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 254
+      "Good": 252
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -134154,8 +133609,6 @@
   },
   "37601133": {
     "_desc": "C-Holder P681N TURBO BLUE V1 SL N",
-    "_model": "P681N 128+6",
-    "_brand": "itel-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -134203,7 +133656,7 @@
       "Good": 2
     },
     "ASC-M-MMS Dot Global Ventures Limited": {
-      "Good": 3
+      "Good": 2
     },
     "Carlcare-Ibadan": {
       "Good": 1
@@ -134304,7 +133757,7 @@
     }
   },
   "12207739": {
-    "_desc": "PF 3in1 X6895 BLACK GZ",
+    "_desc": "Homemade PF 3in1 X6895 BLACK GZ",
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -134389,8 +133842,6 @@
   },
   "15001348": {
     "_desc": "TVS-Nonpolar,ESDBL5V0AH1",
-    "_model": "P200 4+4",
-    "_brand": "itel-FP",
     "_material_group": "150",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -134710,6 +134161,9 @@
     "Nigeria-MWH": {
       "Good": 4
     },
+    "ASC-M-Femtech Offa": {
+      "Good": 1
+    },
     "L4 Device Repair": {
       "Good": 1
     },
@@ -134825,8 +134279,6 @@
   },
   "25102223": {
     "_desc": "USB charger UK U450XKC-CE-NX-CY 45W Wh",
-    "_model": "X6895B 256+6",
-    "_brand": "Infinix-SP",
     "_material_group": "251",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -135072,8 +134524,6 @@
   },
   "17601429": {
     "_desc": "CAP FP GF3986 19 BURGUNDY RED",
-    "_model": "KO3 64+4",
-    "_brand": "TECNO-SP",
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -135135,8 +134585,6 @@
   },
   "38106188": {
     "_desc": "F hsg asm X6840 BLACK V0 ZY N",
-    "_model": "X6840 64+4",
-    "_brand": "Infinix-SP",
     "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -135645,8 +135093,6 @@
   },
   "37601088": {
     "_desc": "C-Holder KO2 MIDNIGHT BLACK V1 HXD PC+GF",
-    "_model": "KO2 64+4",
-    "_brand": "TECNO-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -135822,7 +135268,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 10
+      "Good": 9
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -136048,8 +135494,6 @@
   },
   "23310937": {
     "_desc": "Cam fpc mylar 16*10*0.1 T486 V0",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -136386,9 +135830,7 @@
   },
   "38203615": {
     "_desc": "Box T486 Cardboard middle package&EU",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
-    "_material_group": "271",
+    "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 60
@@ -136468,6 +135910,9 @@
       "Good": 1
     },
     "Benin-MWH": {
+      "Good": 1
+    },
+    "ASC-M-Femtech Offa": {
       "Good": 1
     },
     "Carlcare-Kano": {
@@ -136643,8 +136088,6 @@
   },
   "38107157": {
     "_desc": "Rear housing assembly it5606T CITY BLUE V0 DX",
-    "_model": "it5606T 4+4",
-    "_brand": "itel-FP",
     "_material_group": "211",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -136691,7 +136134,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 123
+      "Good": 121
     },
     "ASC-M-Greenfield Gadgets Solution Aba": {
       "Good": 2
@@ -136854,7 +136297,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 1
+      "Good": 0
     },
     "ASC-Ets Technology World": {
       "Good": 1
@@ -137269,8 +136712,6 @@
   },
   "35200102": {
     "_desc": "2in1 CONN 2of3 Flat 37.35*16.44*1.35mm",
-    "_model": "A667LP 64+3",
-    "_brand": "itel-SP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -138328,8 +137769,6 @@
   },
   "12207707": {
     "_desc": "Homemade PF 3in1 X6891 SILVER GLACIER",
-    "_model": "X6891 512+12",
-    "_brand": "Infinix-SP",
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -138651,7 +138090,7 @@
     }
   },
   "15001158": {
-    "_desc": "PNP N-MOS Charge,0.6A,DFN2脳2,MC2539",
+    "_desc": "PNP N-MOS Charge,0.6A,DFN2鑴?,MC2539",
     "_material_group": "150",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -138782,7 +138221,7 @@
     "_material_group": "176",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 7
+      "Good": 6
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
@@ -139519,8 +138958,6 @@
   },
   "37301865": {
     "_desc": "Cp b-cov asm T486 TI GOLD V0 JPC TECNO N",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -139552,7 +138989,7 @@
     "_material_group": "121",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 42
+      "Good": 40
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -140036,8 +139473,6 @@
   },
   "23310939": {
     "_desc": "Bat Ads 70*50*0.15 T486 V0",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -140122,8 +139557,6 @@
   },
   "23002836": {
     "_desc": "FPCA IR LED 2L X6895",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -140617,9 +140050,6 @@
     "ASC-M-Carosammy Concept Ltd": {
       "Good": 2
     },
-    "ASC-Ets Technology World": {
-      "Good": 4
-    },
     "ASC-M-Maxwell Telecoms Nig Ents.": {
       "Good": 1
     },
@@ -140967,8 +140397,6 @@
   },
   "23101403": {
     "_desc": "DOME M but 21K 160g E2130 LGF",
-    "_model": "E2130 4+4",
-    "_brand": "Philips-FP",
     "_material_group": "231",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -141007,8 +140435,6 @@
   },
   "15201023": {
     "_desc": "USS RF CONN,T/H1.3,2.0x2.0x0.7,ECT",
-    "_model": "A666LN 128+8",
-    "_brand": "itel-SP",
     "_material_group": "152",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -141603,8 +141029,6 @@
   },
   "14201389": {
     "_desc": "IC:UFS2.2+LPDDR4X,256GB+64Gb,H1.2,SA2",
-    "_model": "CH9n 256+8",
-    "_brand": "TECNO-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -141786,8 +141210,6 @@
   },
   "12207388": {
     "_desc": "Homemade PF Bat cov asm X6891 BLACK ABYSS",
-    "_model": "X6891 512+12",
-    "_brand": "Infinix-SP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -141899,8 +141321,6 @@
   },
   "23805068": {
     "_desc": "Ad label PET Ntype&memory&128+6+6&V5",
-    "_model": "X6887 128+6",
-    "_brand": "Infinix-SP",
     "_material_group": "238",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -142251,7 +141671,7 @@
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 77
+      "Good": 75
     },
     "Carlcare-Warri": {
       "Good": 8
@@ -142308,7 +141728,7 @@
   },
   "17202077": {
     "_desc": "COM module FF 5M GC05A3 A 3P BG Z SNX W19",
-    "_material_group": "17201",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 48
@@ -142436,8 +141856,6 @@
   },
   "38107156": {
     "_desc": "Front housing assembly it5606T DEEP BLUE V0 DX N",
-    "_model": "it5606T 4+4",
-    "_brand": "itel-FP",
     "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -142962,7 +142380,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 21
+      "Good": 17
     },
     "Benin-MWH": {
       "Good": 5
@@ -143154,8 +142572,6 @@
   },
   "38102690": {
     "_desc": "R hsg asm E2130 BLACK V0 EH",
-    "_model": "E2130 4+4",
-    "_brand": "Philips-FP",
     "_material_group": "211",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -143412,8 +142828,6 @@
   },
   "15600196": {
     "_desc": "IC-CPU,MT6833V/PNZA",
-    "_model": "X671 64+6",
-    "_brand": "Infinix-SP",
     "_material_group": "156",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -143585,7 +142999,7 @@
   },
   "37200618": {
     "_desc": "Gla Cam lens KN3 BLACK R CAM V1 DT N",
-    "_material_group": "212",
+    "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 16
@@ -143824,9 +143238,7 @@
   },
   "38203442": {
     "_desc": "Lid and base box X6891 OP",
-    "_model": "X6891 512+12",
-    "_brand": "Infinix-SP",
-    "_material_group": "271",
+    "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 10
@@ -144084,8 +143496,6 @@
   },
   "23101219": {
     "_desc": "DOME Main key it5606",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "231",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -144136,8 +143546,6 @@
   },
   "93100219": {
     "_desc": "Battery cell PL FHPK635688P 4920mAh 4.35V 2.45A",
-    "_model": "T486 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -144290,8 +143698,6 @@
   },
   "38106468": {
     "_desc": "Prot cover X6840 POL TITANIUM V0 TKS TPU",
-    "_model": "X6840 64+4",
-    "_brand": "Infinix-SP",
     "_material_group": "256",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -144477,8 +143883,6 @@
   },
   "37301435": {
     "_desc": "Composite back cover assembly T530 SHADOW BLACK V0 JXHS TECNO N",
-    "_model": "T530 8+8",
-    "_brand": "TECNO-FP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -144622,7 +144026,7 @@
   },
   "17201960": {
     "_desc": "COB FF 8M GC08A8-WA1XA A 4P BG B",
-    "_material_group": "17201",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 68
@@ -145149,7 +144553,7 @@
     "_material_group": "236",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 17
+      "Good": 16
     },
     "Carlcare-Warri": {
       "Good": 13
@@ -145169,8 +144573,6 @@
   },
   "23101383": {
     "_desc": "DOME M but 21K 160g it2165 plan1",
-    "_model": "it2165 4+4",
-    "_brand": "itel-FP",
     "_material_group": "231",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -145300,8 +144702,6 @@
   },
   "37601083": {
     "_desc": "Composite card holder P681N ARMOR BLACK V1 SL N W06",
-    "_model": "P681N 128+4",
-    "_brand": "itel-SP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -145313,8 +144713,6 @@
   },
   "14201539": {
     "_desc": "LPDDR LP4X 8G 200B 1.0 SA01",
-    "_model": "X6826C 128+8",
-    "_brand": "Infinix-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -146973,10 +146371,13 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 281
+      "Good": 273
     },
     "ASC-M-Jenzabar Limited": {
       "Good": 1
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 2
     },
     "Carlcare-Kano": {
       "Good": 1
@@ -148668,8 +148069,6 @@
   },
   "23502642": {
     "_desc": "Torch M 1LED 14.88*6.2*8.2 L40 LD V1",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -148796,7 +148195,7 @@
     "_material_group": "121",
     "_material_grade": "B",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 0
     },
     "ASC-M-Matga Service": {
       "Good": 1
@@ -148893,8 +148292,6 @@
   },
   "15201094": {
     "_desc": "BTB,H0.6,PLUG,3.57*2*0.5,6PIN",
-    "_model": "AD10 256+12",
-    "_brand": "TECNO-SP",
     "_material_group": "152",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -149027,8 +148424,6 @@
   },
   "12112287": {
     "_desc": "Homemade PCBA SUB A669L SQ375 1 A1 V1.0",
-    "_model": "A669L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -149198,8 +148593,6 @@
   },
   "37000338": {
     "_desc": "Lens A669L 46.15*46.15 DAWBLUE DECO V2 N",
-    "_model": "A669L 64+2",
-    "_brand": "itel-SP",
     "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -149208,8 +148601,6 @@
   },
   "21302712": {
     "_desc": "Mainkey it5606cityblue+darkblueP+REN AFR",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "213",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -149591,8 +148982,6 @@
   },
   "23401128": {
     "_desc": "st screw T1.6*L4.5*D2.7*H0.8 black RoHS",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "234",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -150325,8 +149714,6 @@
   },
   "15301279": {
     "_desc": "USB-B ，T/ON，5.3x7.5x2.45，5PIN；",
-    "_model": "it2320 4+4",
-    "_brand": "itel-FP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -150441,8 +149828,6 @@
   },
   "38107457": {
     "_desc": "Middle housing KO2 BREEZE BLUE V1 ZY PC W06",
-    "_model": "KO2 128+4",
-    "_brand": "TECNO-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -150625,8 +150010,6 @@
   },
   "21303430": {
     "_desc": "Key asm it2163 Deep Blue P+R EN AFR",
-    "_model": "it2163 4+4",
-    "_brand": "itel-FP",
     "_material_group": "213",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -150648,8 +150031,6 @@
   },
   "14201585": {
     "_desc": "EMMC 256G 153B 1.0 HO01",
-    "_model": "X6836 256+8",
-    "_brand": "Infinix-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -150709,8 +150090,6 @@
   },
   "38107280": {
     "_desc": "Front housing assembly it5606T BLACK V0 DX N",
-    "_model": "it5606T 4+4",
-    "_brand": "itel-FP",
     "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -150825,8 +150204,6 @@
   },
   "34000119": {
     "_desc": "OVP -0.3~29V 6.8V 30.7mΩ QFNFC 12pin",
-    "_model": "A667LP 64+3",
-    "_brand": "itel-SP",
     "_material_group": "144",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -151096,8 +150473,6 @@
   },
   "37301784": {
     "_desc": "Composite back cover assembly X6895 THERMO ORANGE V1 JRXC GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -151122,9 +150497,7 @@
   },
   "17201979": {
     "_desc": "COB AF 8M SC820 A 4P BG B",
-    "_model": "X1102B 128+4",
-    "_brand": "Infinix-SP",
-    "_material_group": "17202",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 30
@@ -151193,8 +150566,6 @@
   },
   "19101440": {
     "_desc": "Coa cable 3 0.64mm 155.3mm White V1",
-    "_model": "X6891 512+12",
-    "_brand": "Infinix-SP",
     "_material_group": "191",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -151442,8 +150813,6 @@
   },
   "21002095": {
     "_desc": "F hsg asm it5606 dark blue PC+ABS IN DX",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -151597,8 +150966,6 @@
   },
   "15201044": {
     "_desc": "BTB T/H=0.8 4.5*2.2*0.77 10PIN LCN",
-    "_model": "AC8 256+8",
-    "_brand": "TECNO-SP",
     "_material_group": "152",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -151946,7 +151313,7 @@
     }
   },
   "12207740": {
-    "_desc": "PF 3in1 X6895 BLACK YH",
+    "_desc": "Homemade PF 3in1 X6895 BLACK YH",
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -152092,8 +151459,6 @@
   },
   "12207387": {
     "_desc": "Homemade PF 3in1 X6891 BLACK ABYSS",
-    "_model": "X6891 512+12",
-    "_brand": "Infinix-SP",
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -152301,7 +151666,7 @@
     }
   },
   "14201400": {
-    "_desc": "IC:LPDDR4X,4G,200B,H1.0,HY1",
+    "_desc": "IC:LPDDR4X,32Gb,200B,H1.0,HY1",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -152503,7 +151868,7 @@
   },
   "38106406": {
     "_desc": "F hsg asm X6895 BLACK V0 GZ N",
-    "_material_group": "235",
+    "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 68
@@ -152613,9 +151978,6 @@
       "Good": 1
     },
     "ASC-M-Carosammy Concept Ltd": {
-      "Good": 1
-    },
-    "ASC-Ets Technology World": {
       "Good": 1
     },
     "ASC-M-Breva Enterprises Limited Ilorin": {
@@ -153883,7 +153245,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 2
+      "Good": 1
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -154033,8 +153395,6 @@
   },
   "14201343": {
     "_desc": "IC:LPDDR4X,16Gb,3733,H1.0,CX2",
-    "_model": "X6823 64+2",
-    "_brand": "Infinix-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -154198,8 +153558,6 @@
   },
   "17001483": {
     "_desc": "Feature Phone screen 3.5 QVGA a-Si CTC ST7789PV3A",
-    "_model": "A676L 128+3",
-    "_brand": "itel-SP",
     "_material_group": "170",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -154598,12 +153956,10 @@
   },
   "17001437": {
     "_desc": "FP 2 QQVGA a-Si BOE",
-    "_model": "it2166 4+4",
-    "_brand": "itel-FP",
     "_material_group": "170",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 15
+      "Good": 11
     },
     "ASC-M-Matga Service": {
       "Good": 2
@@ -155177,7 +154533,7 @@
     }
   },
   "14800002": {
-    "_desc": "IC-LNA for FM ANT SOT363-6L H1.1",
+    "_desc": "IC-LNA,for FM ANT,SOT363-6L,H1.1",
     "_material_group": "148",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -156235,7 +155591,7 @@
     "_material_group": "122",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 14
+      "Good": 13
     },
     "Carlcare-Warri": {
       "Good": 5
@@ -156474,8 +155830,6 @@
   },
   "14201441": {
     "_desc": "IC:EMMC,64GB,153B,H0.9,BW1",
-    "_model": "X6816C 64+4",
-    "_brand": "Infinix-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -156484,8 +155838,6 @@
   },
   "38106337": {
     "_desc": "Main Key T530 ShadowBlack+ChampagneGold EN P+R",
-    "_model": "X1103 128+8",
-    "_brand": "Infinix-SP",
     "_material_group": "213",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -157174,7 +156526,7 @@
     }
   },
   "12116487": {
-    "_desc": "PCBA SUB H6941 2 B1 V1.1",
+    "_desc": "Homemade PCBA SUB H6941 2 B1 V1.1",
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -157946,8 +157298,6 @@
   },
   "21203694": {
     "_desc": "Bat cover asm it2163 dark blue PC+ABS",
-    "_model": "it2050V 4+4",
-    "_brand": "itel-FP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -159147,7 +158497,7 @@
     }
   },
   "23310809": {
-    "_desc": "Prot film KN4 T-layer",
+    "_desc": "Protective film KN4 T-layer",
     "_material_group": "233",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -159307,8 +158657,6 @@
   },
   "38106885": {
     "_desc": "Middle housing X6895 NIGHT PULSE V1 GZ GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -159363,8 +158711,6 @@
   },
   "38103645": {
     "_desc": "Prot cover A669L BLACK V1 KP N",
-    "_model": "A669L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "256",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -160120,8 +159466,6 @@
   },
   "35200081": {
     "_desc": "TF CONN Tray 9.6*8.41*0.82mm",
-    "_model": "A665L 64+4",
-    "_brand": "itel-SP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -160208,8 +159552,6 @@
   },
   "15600405": {
     "_desc": "Unisoc wireless transceiver BGA152",
-    "_model": "S686LN 128+8",
-    "_brand": "itel-SP",
     "_material_group": "156",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -160732,7 +160074,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 553
+      "Good": 548
     },
     "Carlcare-Warri": {
       "Good": 11
@@ -160748,6 +160090,9 @@
     },
     "ASC-M-Kraaft Technology & services": {
       "Good": 1
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 2
     },
     "Carlcare-Kano": {
       "Good": 55
@@ -160881,7 +160226,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 75
+      "Good": 73
     },
     "Carlcare-Warri": {
       "Good": 3
@@ -161077,8 +160422,6 @@
   },
   "21002271": {
     "_desc": "F hsg asm it2163 black PC+ABS",
-    "_model": "it2163 4+4",
-    "_brand": "itel-FP",
     "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -161129,8 +160472,6 @@
   },
   "21203693": {
     "_desc": "Bat cover asm it2163 black PC+ABS",
-    "_model": "ACE 2N 4+4",
-    "_brand": "itel-FP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -161238,8 +160579,6 @@
   },
   "25101086": {
     "_desc": "Charger itel EU CABLE 5PIN IML06",
-    "_model": "it2173N 4+4",
-    "_brand": "itel-FP",
     "_material_group": "251",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -161380,8 +160719,6 @@
   },
   "23002838": {
     "_desc": "FPCA SIDE KEY 2L X6895",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -161588,8 +160925,6 @@
   },
   "19301174": {
     "_desc": "ERM 10Φ 3mm FPC",
-    "_model": "A662L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "193",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -161652,8 +160987,6 @@
   },
   "35200035": {
     "_desc": "3in1 CONN Other Other 34.5*16.8*1.35mm",
-    "_model": "A662L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "153",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -161905,8 +161238,6 @@
   },
   "23502663": {
     "_desc": "Torch Φ5mm Stepless LC43.3",
-    "_model": "it2166 4+4",
-    "_brand": "itel-FP",
     "_material_group": "235",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -162435,7 +161766,7 @@
     "_material_group": "250",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 9
+      "Good": 7
     },
     "Carlcare-Warri": {
       "Good": 4
@@ -163093,8 +162424,6 @@
   },
   "14201598": {
     "_desc": "LPDDR LP4X 3G 200B 1.0 SA02",
-    "_model": "KL8 128+6",
-    "_brand": "TECNO-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -163478,8 +162807,6 @@
   },
   "38106394": {
     "_desc": "Mi hsg X6840 CLOUDLINE BLUE V0 XG GK N",
-    "_model": "X6840 64+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -163982,8 +163309,6 @@
   },
   "14201591": {
     "_desc": "EMMC 64G 153B 1.0 HO01",
-    "_model": "X6525 64+3",
-    "_brand": "Infinix-SP",
     "_material_group": "142",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -164320,8 +163645,6 @@
   },
   "21203907": {
     "_desc": "Bat cover asm it2163 Black PC+ABS EH",
-    "_model": "it2163A 4+4",
-    "_brand": "itel-FP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -164423,8 +163746,6 @@
   },
   "21203908": {
     "_desc": "Bat cover asm it2163 Deep Blue PC+ABS EH",
-    "_model": "it2163A 4+4",
-    "_brand": "itel-FP",
     "_material_group": "212",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -164716,8 +164037,6 @@
   },
   "19101439": {
     "_desc": "Coa cable 3 0.64mm 151.6mm Black V1",
-    "_model": "X6891 512+12",
-    "_brand": "Infinix-SP",
     "_material_group": "191",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -164941,8 +164260,6 @@
   },
   "23002829": {
     "_desc": "FPCA IR LED 2L X6895",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "230",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -165458,7 +164775,7 @@
   },
   "17201889": {
     "_desc": "CSP FF AI YPD170-C700 A 1P NA B",
-    "_material_group": "17201",
+    "_material_group": "172",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 185
@@ -165942,7 +165259,7 @@
   },
   "37200750": {
     "_desc": "Gla Cam lens X6843 BLACK M R CAM V1 HP N",
-    "_material_group": "212",
+    "_material_group": "232",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 39
@@ -166353,8 +165670,6 @@
   },
   "25101958": {
     "_desc": "Wired charger EU TECNO-L25ZTEA 2.5W Bl",
-    "_model": "S501 16+8",
-    "_brand": "TECNO-FP",
     "_material_group": "251",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -166581,7 +165896,7 @@
   },
   "38204063": {
     "_desc": "Lid-base box A681L A300+&basebox&pap&AFR",
-    "_material_group": "271",
+    "_material_group": "277",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 6
@@ -167319,13 +166634,11 @@
     }
   },
   "12116835": {
-    "_desc": "PCBA SUB H8925 2 A1 V1.1",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
+    "_desc": "Homemade PCBA SUB H8925 2 A1 V1.1",
     "_material_group": "196",
     "_material_grade": "A",
     "Nigeria-MWH": {
-      "Good": 207
+      "Good": 206
     },
     "Carlcare-Warri": {
       "Good": 3
@@ -167770,7 +167083,7 @@
   },
   "38106187": {
     "_desc": "F hsg asm X6840 BLACK V0 XG N",
-    "_material_group": "235",
+    "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 96
@@ -167995,7 +167308,7 @@
   },
   "38107643": {
     "_desc": "Side fun key V X6843 SILVER V1 GYN",
-    "_material_group": "235",
+    "_material_group": "213",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 96
@@ -168201,8 +167514,6 @@
   },
   "38107283": {
     "_desc": "Rear housing assembly it5606T HOT YELLOW V0 DX",
-    "_model": "it5606T 4+4",
-    "_brand": "itel-FP",
     "_material_group": "211",
     "_material_grade": "A",
     "Nigeria-MWH": {
@@ -168353,8 +167664,6 @@
   },
   "38106293": {
     "_desc": "Mi hsg X6840 SUNLIKE ORANGE V0 ZY GK N",
-    "_model": "X6840 64+4",
-    "_brand": "Infinix-SP",
     "_material_group": "214",
     "_material_grade": "A",
     "ASC-M-Matga Service": {
@@ -168734,7 +168043,7 @@
       "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 15
+      "Good": 14
     },
     "Carlcare-Port-harcourt": {
       "Good": 5
@@ -169088,7 +168397,7 @@
       "Good": 7
     },
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 2
+      "Good": 1
     },
     "ESS-MWH": {
       "Good": 7
@@ -169141,7 +168450,7 @@
       "Good": 2
     },
     "ESS-MWH": {
-      "Good": 2
+      "Good": 58
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
@@ -169605,6 +168914,9 @@
     "ESS-OSC-Lagos Ikeja Office": {
       "Good": 21
     },
+    "ESS-MWH": {
+      "Good": 195
+    },
     "Carlcare-Kano": {
       "Good": 10
     },
@@ -169640,7 +168952,7 @@
       "Good": 677
     },
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 91
+      "Good": 88
     },
     "ESS-MWH": {
       "Good": 80
@@ -169800,7 +169112,7 @@
       "Good": 255
     },
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 46
+      "Good": 44
     },
     "Carlcare-Warri": {
       "Good": 22
@@ -169949,6 +169261,9 @@
     "_material_grade": "A",
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 3
+    },
+    "ASC-M-Femtech Offa": {
+      "Good": 1
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 4
@@ -170107,6 +169422,9 @@
     "ESS-OSC-Lagos Ikeja Office": {
       "Good": 5
     },
+    "ESS-MWH": {
+      "Good": 324
+    },
     "L4 Solar Repair": {
       "Good": 16
     }
@@ -170218,7 +169536,7 @@
     "_material_group": "75231",
     "_material_grade": "A",
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 16
+      "Good": 15
     },
     "ESS-MWH": {
       "Good": 24
@@ -170249,7 +169567,7 @@
       "Good": 3
     },
     "ESS-MWH": {
-      "Good": 1
+      "Good": 11
     },
     "L4 Solar Repair": {
       "Good": 2
@@ -170262,7 +169580,7 @@
     "_material_group": "75231",
     "_material_grade": "A",
     "ESS-OSC-Lagos Ikeja Office": {
-      "Good": 2
+      "Good": 1
     },
     "ESS-MWH": {
       "Good": 1
@@ -170535,7 +169853,7 @@
       "Good": 2
     },
     "ASC-M-Femtech Offa": {
-      "Good": 29
+      "Good": 27
     },
     "Carlcare-CV(Computer Village)": {
       "Good": 42
@@ -170695,8 +170013,6 @@
   },
   "25001346": {
     "_desc": "BAT TECNO BL 24ET 2400mAh HT NTC",
-    "_model": "X1103 128+8",
-    "_brand": "Infinix-SP",
     "_material_group": "250",
     "_material_grade": "A",
     "Carlcare-Warri": {
@@ -170836,7 +170152,7 @@
       "Good": 2
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 8
+      "Good": 7
     }
   },
   "23002514": {
@@ -171298,9 +170614,6 @@
     "ASC-Ets Technology World": {
       "Good": 2
     },
-    "ASC-M-MMS Dot Global Ventures Limited": {
-      "Good": 1
-    },
     "ASC-M-Sgv Ict Ltd": {
       "Good": 3
     },
@@ -171515,7 +170828,7 @@
     }
   },
   "14201497": {
-    "_desc": "LPDDR LP4X 4G 200B 1.0 SA01",
+    "_desc": "LPDDR LP4X 4GB 200B 1.0 SA01",
     "_material_group": "142",
     "_material_grade": "A",
     "Carlcare-Warri": {
@@ -173142,9 +172455,6 @@
     "Carlcare-Warri": {
       "Good": 1
     },
-    "ASC-Ets Technology World": {
-      "Good": 1
-    },
     "ASC-M-Zedglobal Services": {
       "Good": 1
     },
@@ -173945,9 +173255,6 @@
     },
     "ASC-M-Innive Technologies Alaba": {
       "Good": 4
-    },
-    "ASC-M-Monday Mega Enterprise": {
-      "Good": 1
     }
   },
   "10062270": {
@@ -175903,6 +175210,34 @@
       "Good": 1
     }
   },
+  "87110000087": {
+    "_desc": "Outsourcing control PCBA IPX-51200SPT-G1",
+    "_material_group": "8711",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 10
+    }
+  },
+  "87110000045": {
+    "_desc": "PCBA IHY-12KL1C HDAB",
+    "_model": "IHY-12KL1C_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "75231",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 5
+    }
+  },
+  "87110000058": {
+    "_desc": "Outsourcing filter board IHY-6K6L1C",
+    "_model": "IHY-6K6L1C_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "75233",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 5
+    }
+  },
   "87300000009": {
     "_desc": "charger FC595 UK",
     "_model": "FC595_0",
@@ -175951,6 +175286,16 @@
     "_material_grade": "A",
     "ESS-MWH": {
       "Good": 40
+    }
+  },
+  "87110000050": {
+    "_desc": "control PCBA IHY-12KL1C",
+    "_model": "IHY-12KL1C_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "75231",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 5
     }
   },
   "87110000042": {
@@ -176002,6 +175347,16 @@
       "Good": 1
     }
   },
+  "87110000059": {
+    "_desc": "Outsourcing console PCBA IHY-6K6L1C",
+    "_model": "IHY-6K6L1C_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "75233",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 6
+    }
+  },
   "87030000014": {
     "_desc": "Dummy AIE IESS-320ACT G1",
     "_model": "IESS-320ACT_0",
@@ -176037,6 +175392,36 @@
     "_material_grade": "A",
     "ESS-MWH": {
       "Good": 100
+    }
+  },
+  "87310000094": {
+    "_desc": "connector IHY-12KL1C HT100",
+    "_model": "IHY-12KL1C_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "8700",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 10
+    }
+  },
+  "87110000057": {
+    "_desc": "Outsourcing console PCBA IHY-6K6L1C IP66",
+    "_model": "IHY-6K6L1C_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "75233",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 5
+    }
+  },
+  "87110000049": {
+    "_desc": "console PCBA IHY-12KL1C",
+    "_model": "IHY-12KL1C_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "75231",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 5
     }
   },
   "71006470130": {
@@ -176175,6 +175560,16 @@
       "Good": 10
     }
   },
+  "87210000007": {
+    "_desc": "screen ASM IHY-12KL1C",
+    "_model": "IHY-12KL1C_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "8700",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 5
+    }
+  },
   "71007470010": {
     "_desc": "ESE Gateway DGW-Max-SP",
     "_model": "DGW-Max-SP_0",
@@ -176198,6 +175593,16 @@
       "Good": 2
     }
   },
+  "87110000056": {
+    "_desc": "Outsourcing WIFI PCBA IHY-6K6L1C",
+    "_model": "IHY-6K6L1C_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "75233",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 5
+    }
+  },
   "87110000048": {
     "_desc": "PCBA IHY-12KL1C",
     "_model": "IHY-12KL1C_0",
@@ -176205,7 +175610,7 @@
     "_material_group": "75231",
     "_material_grade": "A",
     "ESS-MWH": {
-      "Good": 28
+      "Good": 38
     }
   },
   "87320000017": {
@@ -176226,6 +175631,16 @@
     "_material_grade": "A",
     "ESS-MWH": {
       "Good": 4
+    }
+  },
+  "87110000062": {
+    "_desc": "Outsourcing control PCBA IHY-6K6L1C",
+    "_model": "IHY-6K6L1C_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "75233",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 5
     }
   },
   "71007470009": {
@@ -176276,6 +175691,16 @@
       "Good": 2
     }
   },
+  "87110000096": {
+    "_desc": "Outsourcing balance PCBA IPX-51314SPT",
+    "_model": "IPX-51314SPT_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "75231",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 16
+    }
+  },
   "87000000068": {
     "_desc": "BPK IPX-51314SPT G2 M2",
     "_model": "IPX-51314SPT_0",
@@ -176287,6 +175712,16 @@
     },
     "Carlcare-Port-harcourt": {
       "Good": 1
+    }
+  },
+  "87110000017": {
+    "_desc": "PCBA IPV-6K648T",
+    "_model": "IPV-6K648T_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "75231",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 6
     }
   },
   "71006470095": {
@@ -176319,6 +175754,16 @@
     "_material_grade": "A",
     "ESS-MWH": {
       "Good": 3
+    }
+  },
+  "87110000093": {
+    "_desc": "Outsourcing BMS IPX-51314SPT",
+    "_model": "IPX-51314SPT_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "75231",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 14
     }
   },
   "71006470094": {
@@ -176374,6 +175819,14 @@
       "Good": 1
     }
   },
+  "87110000084": {
+    "_desc": "Outsourcing BMS IPX-51200SPT-G1",
+    "_material_group": "8711",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 9
+    }
+  },
   "87000000055": {
     "_desc": "WME IC-WFUB-T-G2",
     "_model": "IC-WFUB-T-G2_0",
@@ -176382,6 +175835,26 @@
     "_material_grade": "A",
     "ESS-MWH": {
       "Good": 4
+    }
+  },
+  "87110000044": {
+    "_desc": "PCBA IHY-12KL1C LDAB",
+    "_model": "IHY-12KL1C_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "75231",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 5
+    }
+  },
+  "87210000008": {
+    "_desc": "Outsourcing screen ASM IHY-6K6L1C",
+    "_model": "IHY-6K6L1C_0",
+    "_brand": "itel-ESE Hybrid Inverter",
+    "_material_group": "7264",
+    "_material_grade": "A",
+    "ESS-MWH": {
+      "Good": 8
     }
   },
   "10313405": {
@@ -179427,7 +178900,7 @@
   },
   "17202039": {
     "_desc": "COB AF 50M OV50D40-2B A 5P BG B",
-    "_material_group": "17202",
+    "_material_group": "172",
     "_material_grade": "A",
     "ASC-M-Femtech Offa": {
       "Good": 1
@@ -179462,9 +178935,6 @@
     },
     "ASC-M-Innive Technologies Ikotun": {
       "Good": 1
-    },
-    "ASC-Ets Technology World": {
-      "Good": 2
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 1
@@ -179504,8 +178974,6 @@
   },
   "21302710": {
     "_desc": "Main key it5606 dark blue P+R EN AFR",
-    "_model": "it5606 4+4",
-    "_brand": "itel-FP",
     "_material_group": "213",
     "_material_grade": "A",
     "Carlcare-Kano": {
@@ -179536,8 +179004,6 @@
   },
   "25002894": {
     "_desc": "PL Bat BL-51ET 5100mAh CB",
-    "_model": "KO3 64+4",
-    "_brand": "TECNO-SP",
     "_material_group": "250",
     "_material_grade": "A",
     "Carlcare-Kano": {
@@ -179780,8 +179246,6 @@
   },
   "12208508": {
     "_desc": "Homemade PF 3in1 KO2 BLACK TXD",
-    "_model": "KO2 64+4",
-    "_brand": "TECNO-SP",
     "_material_group": "122",
     "_material_grade": "A",
     "Carlcare-Kano": {
@@ -185692,8 +185156,6 @@
   },
   "25002932": {
     "_desc": "PL Bat BL-68FT 6800mAh CB AIR",
-    "_model": "KN4n 128+6",
-    "_brand": "TECNO-SP",
     "_material_group": "250",
     "_material_grade": "A",
     "Carlcare-CV(Computer Village)": {
@@ -186024,7 +185486,7 @@
       "Good": 13
     },
     "ASC-Ets Technology World": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Abuja": {
       "Good": 1
@@ -186546,8 +186008,6 @@
   },
   "37301748": {
     "_desc": "Composite back cover assembly X6895 DIVE BLUE V1 JPC GK N",
-    "_model": "X6895 128+4",
-    "_brand": "Infinix-SP",
     "_material_group": "212",
     "_material_grade": "A",
     "ASC-M-Haven Buddy Integrated Concept": {
@@ -188230,8 +187690,6 @@
   },
   "17001426": {
     "_desc": "FP 1.77 QQVGA a-Si BOE",
-    "_model": "it2163 4+4",
-    "_brand": "itel-FP",
     "_material_group": "170",
     "_material_grade": "A",
     "L4 Device Repair": {
@@ -189397,8 +188855,6 @@
   },
   "25002800": {
     "_desc": "PL Bat BL-60AX 5990mAh CB",
-    "_model": "X6887 256+8",
-    "_brand": "Infinix-SP",
     "_material_group": "250",
     "_material_grade": "A",
     "ASC-M-Device Hub Limited": {
@@ -189562,8 +189018,6 @@
   },
   "25002905": {
     "_desc": "PL Bat BL-58JX 5800mAh CB",
-    "_model": "X6895 128+4",
-    "_brand": "itel-FP",
     "_material_group": "250",
     "_material_grade": "A",
     "ASC-M-Carosammy Concept Ltd": {
@@ -189607,7 +189061,7 @@
     }
   },
   "12116395": {
-    "_desc": "PCBA SUB H6940 1 A2 V1.1",
+    "_desc": "Homemade PCBA SUB H6940 1 A2 V1.1",
     "_material_group": "196",
     "_material_grade": "A",
     "ASC-Ets Technology World": {
@@ -189642,16 +189096,6 @@
     "_material_grade": "A",
     "ASC-Ets Technology World": {
       "Good": 2
-    }
-  },
-  "17401803": {
-    "_desc": "Oncell 6.67 FHD+ TM H AMOLED 95°BLACK",
-    "_model": "X6710 256+12",
-    "_brand": "Infinix-SP",
-    "_material_group": "174",
-    "_material_grade": "A",
-    "ASC-Ets Technology World": {
-      "Good": 1
     }
   },
   "12202859": {
@@ -190624,8 +190068,6 @@
   },
   "17601401": {
     "_desc": "Capacitive Fingerprint GF3986 18 SAGE GREEN",
-    "_model": "X6895B 256+6",
-    "_brand": "Infinix-SP",
     "_material_group": "176",
     "_material_grade": "A",
     "Carlcare-Ibadan": {
@@ -191113,8 +190555,6 @@
   },
   "34000135": {
     "_desc": "Display Bias 150mA 80mA WLcsp 15pin",
-    "_model": "A671L 128+4",
-    "_brand": "itel-SP",
     "_material_group": "144",
     "_material_grade": "A",
     "L4 PCBA Repair": {
@@ -191332,8 +190772,6 @@
   },
   "34300107": {
     "_desc": "RF Switch SP8T 2*2*0.6mm",
-    "_model": "A669L 32+2",
-    "_brand": "itel-SP",
     "_material_group": "143",
     "_material_grade": "A",
     "L4 PCBA Repair": {
@@ -193289,8 +192727,6 @@
   },
   "15700091": {
     "_desc": "IC-PMU,MT6360UP/A",
-    "_model": "X671 64+6",
-    "_brand": "Infinix-SP",
     "_material_group": "157",
     "_material_grade": "A",
     "Carlcare Assembly warehouse": {
@@ -193640,8 +193076,6 @@
   },
   "25002098": {
     "_desc": "AL Bat BL-5C 1000mAh CB",
-    "_model": "it2163 4+4",
-    "_brand": "itel-FP",
     "_material_group": "250",
     "_material_grade": "A",
     "ASC-M-TELEPHONE STORE": {
