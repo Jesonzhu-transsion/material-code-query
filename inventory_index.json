@@ -228,7 +228,7 @@
       "Good": 3
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 5
+      "Good": 4
     },
     "NGSI03772-Klanyjay Services Brand(Giwa)": {
       "Good": 2
@@ -568,7 +568,7 @@
       "Good": 1
     },
     "ASC-M-Device Hub Limited": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Orlu": {
       "Good": 1
@@ -1084,7 +1084,7 @@
       "Good": 2
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 2
+      "Good": 1
     }
   },
   "21002577": {
@@ -5499,9 +5499,6 @@
     "Carlcare-Ibadan": {
       "Good": 9
     },
-    "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 1
-    },
     "Carlcare-Port-harcourt": {
       "Good": 1
     },
@@ -9896,7 +9893,7 @@
   },
   "17202067": {
     "_desc": "COB FF 8M IMX355 A 4P IR B",
-    "_material_group": "172",
+    "_material_group": "17201",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 65
@@ -13164,7 +13161,7 @@
       "Good": 3
     },
     "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 5
+      "Good": 3
     },
     "ASC-M-Beecasual Ventures": {
       "Good": 5
@@ -17564,7 +17561,7 @@
   },
   "17201903": {
     "_desc": "COB AF 8M SC820CS-02 A 4P BG B",
-    "_material_group": "172",
+    "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 17
@@ -18092,7 +18089,7 @@
       "Good": 32
     },
     "ASC-M-Femtech Offa": {
-      "Good": 69
+      "Good": 66
     },
     "Carlcare-Kano": {
       "Good": 112
@@ -18185,7 +18182,7 @@
       "Good": 10
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 175
+      "Good": 170
     },
     "Carlcare-Port-harcourt": {
       "Good": 10
@@ -19701,7 +19698,7 @@
       "Good": 3
     },
     "ASC-M-Zikniks Suleja": {
-      "Good": 2
+      "Good": 3
     },
     "ASC-M-Greenfield Gadgets Solution Enugu": {
       "Good": 2
@@ -19858,7 +19855,7 @@
   },
   "17202109": {
     "_desc": "CSP AF 0 MK-PB2012D-010ALS A 1P BG B",
-    "_material_group": "172",
+    "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 30
@@ -23932,7 +23929,7 @@
   },
   "38203431": {
     "_desc": "Pit box X6840 OP",
-    "_material_group": "236",
+    "_material_group": "271",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 116
@@ -26261,7 +26258,7 @@
       "Good": 3
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Port-harcourt": {
       "Good": 2
@@ -27056,7 +27053,7 @@
       "Good": 1
     },
     "ASC-M-Ifix Repair Hub": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 2
@@ -28991,6 +28988,9 @@
       "Good": 2
     },
     "Carlcare-Port-harcourt": {
+      "Good": 2
+    },
+    "ASC-M-Crescita Global Resources Ltd": {
       "Good": 2
     }
   },
@@ -32813,9 +32813,6 @@
       "Good": 2
     },
     "ASC-M-Switrat Limited": {
-      "Good": 1
-    },
-    "ASC-M-MMS Dot Global Ventures Limited": {
       "Good": 1
     },
     "ASC-M-Adehero Service": {
@@ -38789,7 +38786,7 @@
       "Good": 1
     },
     "ASC-M-MMS Dot Global Ventures Limited": {
-      "Good": 4
+      "Good": 3
     },
     "ASC-M-Adehero Service": {
       "Good": 6
@@ -38825,7 +38822,7 @@
       "Good": 3
     },
     "ASC-M-Ifix Repair Hub": {
-      "Good": 4
+      "Good": 3
     },
     "ASRP-Kal care Service": {
       "Good": 3
@@ -38867,7 +38864,7 @@
       "Good": 1
     },
     "ASC-M-Monday Mega Enterprise": {
-      "Good": 3
+      "Good": 5
     },
     "ASC-M-Crescita Global Resources Ltd": {
       "Good": 2
@@ -41906,7 +41903,7 @@
   },
   "17201894": {
     "_desc": "COB module AF 13M GC13A0 A 5P BG B 1.0 ST",
-    "_material_group": "172",
+    "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 27
@@ -42366,7 +42363,7 @@
   },
   "17201930": {
     "_desc": "COB FF 13M GC13A0-WA1NA A 5P BG B",
-    "_material_group": "172",
+    "_material_group": "17201",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 71
@@ -42533,7 +42530,7 @@
   },
   "17202021": {
     "_desc": "COB OIS 50M SC532HS A 6P BG B",
-    "_material_group": "172",
+    "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 23
@@ -46751,7 +46748,7 @@
   },
   "17202110": {
     "_desc": "COM AF 8M GC08A3-MAFD0 A 4P BG B",
-    "_material_group": "172",
+    "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 30
@@ -49199,7 +49196,7 @@
       "Good": 2
     },
     "ASC-M-Breva Enterprises Limited Ilorin": {
-      "Good": 53
+      "Good": 43
     },
     "ASC-M-K.Divine Technology Limited": {
       "Good": 1
@@ -49247,7 +49244,7 @@
       "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 118
+      "Good": 106
     },
     "Carlcare-Port-harcourt": {
       "Good": 359
@@ -52931,7 +52928,7 @@
   },
   "17201969": {
     "_desc": "COB AF 8M GC08A8 A 5 BG B",
-    "_material_group": "172",
+    "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 15
@@ -63508,7 +63505,7 @@
   },
   "38107301": {
     "_desc": "F hsg asm V215C DEEP SPRING V0 YJ N",
-    "_material_group": "235",
+    "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 8
@@ -71146,7 +71143,7 @@
   },
   "17201890": {
     "_desc": "COM FF 8M GC08A8-MADD0 A 4P BG B",
-    "_material_group": "172",
+    "_material_group": "17201",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 37
@@ -71547,7 +71544,7 @@
   },
   "17201980": {
     "_desc": "COM module AF 8M GC08A8-MADF0 A 4P BG B 1.0 SJ",
-    "_material_group": "172",
+    "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 5
@@ -75387,7 +75384,7 @@
       "Good": 3
     },
     "ASC-M-Femtech Offa": {
-      "Good": 3
+      "Good": 2
     },
     "Carlcare-Kano": {
       "Good": 21
@@ -76581,7 +76578,7 @@
   },
   "17201526": {
     "_desc": "CAM STDP FF 8W GC6133 it2160 V1.0",
-    "_material_group": "172",
+    "_material_group": "17201",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 304
@@ -77552,7 +77549,7 @@
       "Good": 2
     },
     "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 1
+      "Good": 3
     }
   },
   "37000301": {
@@ -78287,9 +78284,6 @@
     "ASRP-T.Comm": {
       "Good": 1
     },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
-    },
     "ASC-M-Greenfield Gadgets Solution Orlu": {
       "Good": 1
     },
@@ -78453,7 +78447,7 @@
   },
   "17202033": {
     "_desc": "COB module AF 50M GC50F6A-WA12A A 5P BG B 1.0 ST",
-    "_material_group": "172",
+    "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 9
@@ -83613,7 +83607,7 @@
       "Good": 2
     },
     "ASC-M-Delinks Matrix Ikorodu": {
-      "Good": 3
+      "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Calabar": {
       "Good": 1
@@ -84455,7 +84449,7 @@
       "Good": 1
     },
     "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 1
+      "Good": 2
     }
   },
   "19201012": {
@@ -87561,7 +87555,7 @@
   },
   "38105523": {
     "_desc": "F hsg asm X6725 BLACK V1 XG N",
-    "_material_group": "235",
+    "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 9
@@ -88546,6 +88540,9 @@
       "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Uyo": {
+      "Good": 1
+    },
+    "ASC-M-Crescita Global Resources Ltd": {
       "Good": 1
     }
   },
@@ -89552,7 +89549,7 @@
   },
   "17202049": {
     "_desc": "COB module FF 8M GC08A3-WA1XA A 4P BG B 1.0 TXD",
-    "_material_group": "172",
+    "_material_group": "17201",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 28
@@ -91148,7 +91145,7 @@
   },
   "17201941": {
     "_desc": "COB AF 13M OV13B10-GA5A A 5P BG B",
-    "_material_group": "172",
+    "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 5
@@ -93643,9 +93640,6 @@
     "Carlcare-Benin": {
       "Good": 1
     },
-    "ASC-M-MMS Dot Global Ventures Limited": {
-      "Good": 1
-    },
     "Carlcare-Ibadan": {
       "Good": 9
     },
@@ -96125,7 +96119,7 @@
   },
   "17201874": {
     "_desc": "CSP FF AI CDPT-B0805-Y8-A6 A 1P NA B",
-    "_material_group": "172",
+    "_material_group": "17201",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 164
@@ -98766,7 +98760,7 @@
       "Good": 1
     },
     "ASC-M-Femtech Offa": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Zikniks Suleja": {
       "Good": 4
@@ -104270,7 +104264,7 @@
   },
   "38107613": {
     "_desc": "F hsg asm V215C CITY BLUE V0 YJ N",
-    "_material_group": "235",
+    "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 20
@@ -106900,7 +106894,7 @@
       "Good": 1
     },
     "ASC-M-Breva Enterprises Limited Ilorin": {
-      "Good": 8
+      "Good": 7
     },
     "Carlcare-Ibadan": {
       "Good": 122
@@ -108192,6 +108186,9 @@
     },
     "ASC-M-Tonijam Nig.Ltd": {
       "Good": 1
+    },
+    "ASC-M-Crescita Global Resources Ltd": {
+      "Good": 8
     }
   },
   "21205617": {
@@ -108344,7 +108341,7 @@
   },
   "17202043": {
     "_desc": "COB AF 13MP OV13855 A 3 IR B",
-    "_material_group": "172",
+    "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 6
@@ -110399,7 +110396,7 @@
       "Good": 22
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 7
+      "Good": 6
     },
     "Carlcare-Port-harcourt": {
       "Good": 4
@@ -116302,7 +116299,7 @@
       "Good": 3
     },
     "ASC-Ets Technology World": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Delinks Matrix Ikorodu": {
       "Good": 1
@@ -117515,7 +117512,7 @@
   },
   "17202111": {
     "_desc": "COB FF 5M MT510-0RR15 A 3P BG B",
-    "_material_group": "172",
+    "_material_group": "17201",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 30
@@ -118596,7 +118593,7 @@
       "Good": 4
     },
     "ASC-M-Matga Service": {
-      "Good": 23
+      "Good": 20
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 2
@@ -127106,7 +127103,7 @@
       "Good": 1
     },
     "ASC-M-Ifix Repair Hub": {
-      "Good": 6
+      "Good": 5
     },
     "ASC-M-Reedlim Global Enterprise Bauchi": {
       "Good": 1
@@ -127867,7 +127864,7 @@
       "Good": 1
     },
     "ASC-M-Delinks Matrix Ikorodu": {
-      "Good": 29
+      "Good": 27
     },
     "ASRP-Ajele Communication(Yaba Tech)": {
       "Good": 2
@@ -129057,7 +129054,7 @@
   },
   "17201853": {
     "_desc": "COM FF 5M GC05A2 A 4P IR B",
-    "_material_group": "172",
+    "_material_group": "17201",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 61
@@ -131253,7 +131250,7 @@
       "Good": 2
     },
     "ASC-M-Matga Service": {
-      "Good": 5
+      "Good": 4
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -137437,7 +137434,7 @@
       "Good": 4
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 5
+      "Good": 4
     },
     "Carlcare-Port-harcourt": {
       "Good": 10
@@ -138663,7 +138660,7 @@
       "Good": 1
     },
     "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 3
+      "Good": 4
     }
   },
   "12203807": {
@@ -141558,7 +141555,7 @@
       "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Innive Technologies (Itel Homes)": {
       "Good": 4
@@ -141728,7 +141725,7 @@
   },
   "17202077": {
     "_desc": "COM module FF 5M GC05A3 A 3P BG Z SNX W19",
-    "_material_group": "172",
+    "_material_group": "17201",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 48
@@ -144001,7 +143998,7 @@
       "Good": 1
     },
     "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 2
+      "Good": 6
     }
   },
   "21205564": {
@@ -144026,7 +144023,7 @@
   },
   "17201960": {
     "_desc": "COB FF 8M GC08A8-WA1XA A 4P BG B",
-    "_material_group": "172",
+    "_material_group": "17201",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 68
@@ -148777,7 +148774,7 @@
   },
   "38106332": {
     "_desc": "Front housing assembly KO5 BLACK V1 CQXY N",
-    "_material_group": "235",
+    "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 50
@@ -150497,7 +150494,7 @@
   },
   "17201979": {
     "_desc": "COB AF 8M SC820 A 4P BG B",
-    "_material_group": "172",
+    "_material_group": "17202",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 30
@@ -151925,9 +151922,6 @@
     "Carlcare-Abuja": {
       "Good": 2
     },
-    "ASC-M-Ifix Repair Hub": {
-      "Good": 1
-    },
     "Carlcare-Lagos Victoria Island(3chub)": {
       "Good": 2
     },
@@ -152931,9 +152925,6 @@
       "Good": 1
     },
     "ASC-M-Next Care Sabo": {
-      "Good": 1
-    },
-    "ASC-Ets Technology World": {
       "Good": 1
     },
     "ASC-M-Midas touch Jos": {
@@ -153962,7 +153953,7 @@
       "Good": 11
     },
     "ASC-M-Matga Service": {
-      "Good": 2
+      "Good": 1
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 1
@@ -156132,7 +156123,7 @@
       "Good": 1
     },
     "ASC-M-Ifix Repair Hub": {
-      "Good": 3
+      "Good": 2
     },
     "ASRP-Kal care Service": {
       "Good": 1
@@ -156574,9 +156565,6 @@
     "ASC-M-Midas Touch Sokoto": {
       "Good": 4
     },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
-      "Good": 1
-    },
     "ASC-M-Zikniks Enterprises Limited": {
       "Good": 1
     },
@@ -156644,7 +156632,7 @@
       "Good": 2
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 3
+      "Good": 2
     },
     "ASC-M-Innive Technologies (Itel Homes)": {
       "Good": 1
@@ -160169,9 +160157,6 @@
     "NGSI03772-Klanyjay Services Brand(Giwa)": {
       "Good": 6
     },
-    "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 1
-    },
     "ASC-M-Sulit Hub": {
       "Good": 1
     },
@@ -162583,7 +162568,7 @@
       "Good": 5
     },
     "ASC-Ets Technology World": {
-      "Good": 2
+      "Good": 1
     },
     "ASC-M-Zedglobal Services": {
       "Good": 1
@@ -164775,7 +164760,7 @@
   },
   "17201889": {
     "_desc": "CSP FF AI YPD170-C700 A 1P NA B",
-    "_material_group": "172",
+    "_material_group": "17201",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 185
@@ -165229,7 +165214,7 @@
   },
   "38107612": {
     "_desc": "F hsg asm V215C DARK BLUE V0 YJ N",
-    "_material_group": "235",
+    "_material_group": "210",
     "_material_grade": "A",
     "Nigeria-MWH": {
       "Good": 20
@@ -169736,7 +169721,7 @@
       "Good": 4
     },
     "Carlcare-Warri": {
-      "Good": 5
+      "Good": 4
     },
     "ESS-MWH": {
       "Good": 19
@@ -171588,9 +171573,6 @@
       "Good": 6
     },
     "ASC-M-Haven Buddy Integrated Concept": {
-      "Good": 1
-    },
-    "ASRP-T.Comm": {
       "Good": 1
     },
     "ASC-M-Innive Technologies Ikotun": {
@@ -177224,7 +177206,7 @@
       "Good": 2
     },
     "ASC-M-Crescita Global Resources Ltd": {
-      "Good": 7
+      "Good": 5
     }
   },
   "12708441": {
@@ -178900,7 +178882,7 @@
   },
   "17202039": {
     "_desc": "COB AF 50M OV50D40-2B A 5P BG B",
-    "_material_group": "172",
+    "_material_group": "17202",
     "_material_grade": "A",
     "ASC-M-Femtech Offa": {
       "Good": 1
@@ -183105,22 +183087,6 @@
       "Good": 34
     }
   },
-  "10087317": {
-    "_desc": "TECNO KN4 V1 INK BLACK NG 128+4 UK",
-    "_model": "KN4 128+4",
-    "_brand": "TECNO-SP",
-    "_material_group": "100",
-    "_material_grade": "A",
-    "Carlcare-CV(Computer Village)": {
-      "Good": 1
-    },
-    "ASC-M-Bluegate Bamboo Ajah-TypeB": {
-      "Good": 1
-    },
-    "ASC-M-Triple Sea Integrated Services Ltd": {
-      "Good": 1
-    }
-  },
   "75231030315": {
     "_desc": "button board 65Q51 BOE TV",
     "_model": "55U51_55",
@@ -185484,9 +185450,6 @@
     },
     "ASC-M-Device Hub Limited": {
       "Good": 13
-    },
-    "ASC-Ets Technology World": {
-      "Good": 1
     },
     "Carlcare-Abuja": {
       "Good": 1
@@ -188052,6 +188015,19 @@
     "_material_grade": "A",
     "ASC-M-Bluegate Bamboo Ajah-TypeB": {
       "Good": 0
+    }
+  },
+  "10087317": {
+    "_desc": "TECNO KN4 V1 INK BLACK NG 128+4 UK",
+    "_model": "KN4 128+4",
+    "_brand": "TECNO-SP",
+    "_material_group": "100",
+    "_material_grade": "A",
+    "ASC-M-Bluegate Bamboo Ajah-TypeB": {
+      "Good": 1
+    },
+    "ASC-M-Triple Sea Integrated Services Ltd": {
+      "Good": 1
     }
   },
   "12039928": {
@@ -193584,6 +193560,16 @@
     "_material_grade": "B",
     "ASC-M-Crescita Global Resources Ltd": {
       "Good": 0
+    }
+  },
+  "12709273": {
+    "_desc": "121B PCBA MB X6728B V633B U1 128+4 V1.0",
+    "_model": "X6728B 128+4",
+    "_brand": "Infinix-SP",
+    "_material_group": "121",
+    "_material_grade": "B",
+    "ASC-M-Crescita Global Resources Ltd": {
+      "Good": 1
     }
   },
   "17401681": {
