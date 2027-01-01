@@ -5139,7 +5139,7 @@
       "Good": 128
     },
     "ASC-M-Matga Service": {
-      "Good": 4
+      "Good": 3
     },
     "Carlcare-Warri": {
       "Good": 5
@@ -18083,7 +18083,7 @@
       "Good": 32
     },
     "ASC-M-Femtech Offa": {
-      "Good": 64
+      "Good": 63
     },
     "Carlcare-Kano": {
       "Good": 112
@@ -18176,7 +18176,7 @@
       "Good": 10
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 153
+      "Good": 147
     },
     "Carlcare-Port-harcourt": {
       "Good": 10
@@ -35817,7 +35817,7 @@
       "Good": 11
     },
     "ASC-M-Matga Service": {
-      "Good": 14
+      "Good": 13
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -38834,7 +38834,7 @@
       "Good": 1
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 4
+      "Good": 3
     },
     "ASC-M-Greenfield Gadgets Solution Uyo": {
       "Good": 4
@@ -39449,9 +39449,6 @@
       "Good": 1
     },
     "ASC-M-Bluegate Bamboo Ajah-TypeB": {
-      "Good": 1
-    },
-    "ASC-M-Zikniks Enterprises Maiduguri": {
       "Good": 1
     },
     "ASC-M-Beecasual Ventures": {
@@ -49127,7 +49124,7 @@
       "Good": 1
     },
     "ASC-M-Femtech Offa": {
-      "Good": 32
+      "Good": 31
     },
     "Carlcare-Kano": {
       "Good": 243
@@ -49244,7 +49241,7 @@
       "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 92
+      "Good": 91
     },
     "Carlcare-Port-harcourt": {
       "Good": 359
@@ -75384,7 +75381,7 @@
       "Good": 3
     },
     "ASC-M-Femtech Offa": {
-      "Good": 2
+      "Good": 1
     },
     "Carlcare-Kano": {
       "Good": 21
@@ -75813,7 +75810,7 @@
       "Good": 1
     },
     "ASC-M-Breva Enterprises Limited Lagos": {
-      "Good": 3
+      "Good": 1
     },
     "ASC-M-Greenfield Gadgets Solution Uyo": {
       "Good": 2
@@ -99400,7 +99397,7 @@
       "Good": 0
     },
     "ASC-M-Matga Service": {
-      "Good": 4
+      "Good": 3
     },
     "Carlcare-Warri": {
       "Good": 1
@@ -118584,7 +118581,7 @@
       "Good": 4
     },
     "ASC-M-Matga Service": {
-      "Good": 17
+      "Good": 14
     },
     "NGSI03851- ASC-M-Topnotch Tech Hub": {
       "Good": 2
@@ -167764,9 +167761,6 @@
     "Carlcare-Onitsha": {
       "Good": 1
     },
-    "ASC-M-Femtech Offa": {
-      "Good": 1
-    },
     "Carlcare-CV(Computer Village)": {
       "Good": 1
     },
@@ -168006,7 +168000,7 @@
       "Good": 1
     },
     "ASC-M-Femtech Information Technology Ltd": {
-      "Good": 13
+      "Good": 12
     },
     "Carlcare-Port-harcourt": {
       "Good": 5
